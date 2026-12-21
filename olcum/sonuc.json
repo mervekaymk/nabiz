@@ -1,0 +1,170 @@
+{
+  "tarih": "2026-12-21",
+  "test_yorumu": 14089,
+  "demo_yorumu": 697,
+  "yanlilik_cumlesi": 108,
+  "modeller": [
+    {
+      "ad": "BERTurk (bizim ince ayarımız)",
+      "test": {
+        "makro_f1": 0.8345,
+        "sinif_f1": {
+          "olumsuz": 0.8667,
+          "nötr": 0.7605,
+          "olumlu": 0.8764
+        },
+        "matris": [
+          [
+            4072,
+            585,
+            104
+          ],
+          [
+            522,
+            3438,
+            626
+          ],
+          [
+            42,
+            432,
+            4268
+          ]
+        ]
+      },
+      "demo": {
+        "makro_f1": 0.7467,
+        "sinif_f1": {
+          "olumsuz": 0.6797,
+          "nötr": 0.6854,
+          "olumlu": 0.875
+        },
+        "matris": [
+          [
+            87,
+            5,
+            0
+          ],
+          [
+            4,
+            61,
+            0
+          ],
+          [
+            73,
+            47,
+            420
+          ]
+        ]
+      },
+      "yanlilik": {
+        "makro_f1": 0.8382,
+        "sinif_f1": {
+          "olumsuz": 0.9351,
+          "nötr": 0.7797,
+          "olumlu": 0.8
+        },
+        "matris": [
+          [
+            36,
+            0,
+            0
+          ],
+          [
+            1,
+            23,
+            0
+          ],
+          [
+            4,
+            12,
+            32
+          ]
+        ]
+      }
+    },
+    {
+      "ad": "Hazır model",
+      "test": {
+        "makro_f1": 0.8603,
+        "sinif_f1": {
+          "olumsuz": 0.8888,
+          "nötr": 0.8016,
+          "olumlu": 0.8904
+        },
+        "matris": [
+          [
+            4120,
+            543,
+            98
+          ],
+          [
+            360,
+            3704,
+            522
+          ],
+          [
+            30,
+            409,
+            4303
+          ]
+        ]
+      },
+      "demo": {
+        "makro_f1": 0.5327,
+        "sinif_f1": {
+          "olumsuz": 0.4451,
+          "nötr": 0.4569,
+          "olumlu": 0.6963
+        },
+        "matris": [
+          [
+            81,
+            10,
+            1
+          ],
+          [
+            18,
+            45,
+            2
+          ],
+          [
+            173,
+            77,
+            290
+          ]
+        ]
+      },
+      "yanlilik": {
+        "makro_f1": 0.7705,
+        "sinif_f1": {
+          "olumsuz": 0.8276,
+          "nötr": 0.7308,
+          "olumlu": 0.7532
+        },
+        "matris": [
+          [
+            36,
+            0,
+            0
+          ],
+          [
+            5,
+            19,
+            0
+          ],
+          [
+            10,
+            9,
+            29
+          ]
+        ]
+      }
+    }
+  ],
+  "hiz": {
+    "yorum": 5000,
+    "saniye": 15.2,
+    "cihaz": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "konu": null
+}
