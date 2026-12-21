@@ -4,7 +4,7 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 sınıflandıran, olumsuz yorumlardaki ani artışı uyaran ve haftalık "bu hafta neyi
 düzeltmeliyim" özeti üreten demo uygulama.
 
-> **Durum:** Geliştiriliyor. Şu an veri yükleme, linkten toplama ve maskeleme çalışıyor.
+> **Durum:** Geliştiriliyor. Şu an veri yükleme, linkten toplama, maskeleme ve analiz çalışıyor.
 > Demo verileri temsilîdir, gerçek ürün ya da kişilere ait değildir.
 
 BİL 4009 Girişimcilik Odaklı İş Planı dersi için hazırlanmaktadır.
@@ -69,6 +69,13 @@ yorumdaki telefon ve e-postalar `[TELEFON]` ve `[E-POSTA]` olur. Kontrol etmek i
 yalnızca herkese açık yorum sayfasında hazır gelen fotoğraflı yorumlar okunur (ürün başına
 en fazla 30), robots.txt'e uyulur, istekler arasında en az 2 saniye beklenir, kullanıcı adı
 alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.
+
+## Analiz
+
+- **Duygu:** `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased` (ilk
+  çalıştırmada yaklaşık 700 MB iner). Bu model giyim yorumlarında henüz güvenilir değildir;
+  kendi ince ayarlı modelimiz hazırlanıyor.
+- **Konu:** `nabiz/konu_sozlugu.json` içindeki kelimeler. Sonu `*` olan kelime ek alabilir.
 
 ## Klasör yapısı
 

@@ -1,0 +1,32 @@
+{
+  "beden-kalıp": [
+    "beden*", "kalıp*", "kalıb*", "dar", "dardı", "daracık", "çok bol", "bol kesim", "bol geldi",
+    "küçük geldi*", "küçük geliyor*", "büyük geldi*", "büyük geliyor*", "kısa geldi*", "uzun geldi*",
+    "oturmadı", "tam oldu*", "olmadı bana", "bana olmadı", "içine giremedim", "üstüme girmedi",
+    "kapanmadı", "sıkıyor", "sıkmıyor", "boyu", "ölçü*"
+  ],
+  "kumaş-kalite": [
+    "kumaş*", "kalite*", "pamuk*", "polyester*", "naylon*", "tüylen*", "dikiş*", "sökül*", "fermuar*",
+    "yumuşa*", "terlet*", "kaşındır*", "esnek*", "ince", "incecik", "kalın", "örgü*", "dokusu",
+    "yıkayınca çekti", "ipleri", "iç göstermiyor", "içini göstermiyor"
+  ],
+  "renk-görünüm": [
+    "renk*", "reng*", "soldu*", "solmadı*", "soluk*", "fotoğraf*", "görseldeki*", "desen*", "sarımsı",
+    "bej", "krem", "kırık beyaz", "bembeyaz", "parlak*", "şık*", "zarif", "duruşu", "göründüğü gibi"
+  ],
+  "paketleme": [
+    "paket*", "kutu*", "poşet*", "ambalaj*", "ezik*", "ezil*", "yırtık*", "yırtıl*", "kırık geldi*",
+    "kırık ulaştı*"
+  ],
+  "kargo-teslimat": [
+    "kargo*", "teslimat*", "teslim edil*", "kurye*", "geç geldi*", "gecikti*", "gecikme*", "geç ulaş*",
+    "erken geldi*", "hızlı geldi*", "ertesi gün"
+  ],
+  "fiyat-değer": [
+    "fiyat*", "ucuz*", "pahalı*", "indirim*", "kupon*", "parasının", "paramın", "değmez", "uyguna"
+  ],
+  "satıcı iletişimi": [
+    "satıcı*", "cevap ver*", "cevap yaz*", "cevap bile*", "ilgilenm*", "müşteri hizmet*",
+    "mağaza güven*", "yardımcı ol*"
+  ]
+}

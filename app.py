@@ -4,9 +4,11 @@ Uygulama buradan başlar: streamlit run app.py
 Dosyanın sonundaki menü, pages/ klasöründeki sayfaları Türkçe adlarıyla listeler.
 """
 
+import time
+
 import streamlit as st
 
-from nabiz import toplayici, veri
+from nabiz import analiz, toplayici, veri
 
 # Sayfa ayarı tek yerde durur ve bütün sayfalar için geçerlidir.
 st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
@@ -176,6 +178,47 @@ def kayitli_veri():
                 st.text(f"{yorum.urun_adi}: {yorum.yorum_metni}")
 
 
+def analiz_bolumu():
+    """Kayıtlı yorumları analiz eder; süreyi ve duygu dağılımını gösterir."""
+    yorumlar = veri.yorumlari_yukle()
+    if yorumlar is None:
+        return
+
+    st.header("Analiz")
+    st.write("Her yorumun duygusu ve konuları bulunur. Daha önce analiz edilen yorumlar atlanır.")
+    if st.button("Analiz et", type="primary"):
+        cubuk = st.progress(0.0, "Model hazırlanıyor. İlk çalıştırmada biraz sürebilir...")
+        baslangic = time.perf_counter()
+        try:
+            _, yeni = analiz.analiz_et(
+                yorumlar, lambda oran: cubuk.progress(oran, f"Yorumlar okunuyor: %{100 * oran:.0f}")
+            )
+        except OSError:  # model indirilemedi ya da dosyası eksik
+            st.error("Duygu modeli yüklenemedi. İlk çalıştırmada internet bağlantısı gerekir.")
+            return
+        finally:
+            cubuk.empty()
+        sure = time.perf_counter() - baslangic
+        if yeni:
+            st.success(f"{yeni} yorum {sure:.1f} saniyede analiz edildi.".replace(".", ",", 1))
+        else:
+            st.info("Bütün yorumlar zaten analiz edilmiş; yeniden analiz gerekmedi.")
+
+    sonuc = analiz.analizi_oku()
+    if sonuc is None:
+        return
+    sonuc = sonuc[sonuc["yorum_id"].isin(yorumlar["yorum_id"])]
+    if len(sonuc) < len(yorumlar):
+        st.warning(f"{len(yorumlar) - len(sonuc)} yorum henüz analiz edilmedi.")
+    if sonuc.empty:
+        return
+    kutular = st.columns(3)
+    for kutu, duygu in zip(kutular, ["olumlu", "nötr", "olumsuz"]):
+        adet = int((sonuc["duygu"] == duygu).sum())
+        kutu.metric(duygu.capitalize(), f"{adet} yorum", f"%{100 * adet / len(sonuc):.0f}",
+                    delta_color="off", delta_arrow="off")
+
+
 def ana_sayfa():
     """Nabız'ı tanıtır ve veri yükleme alanını gösterir."""
     st.title("Nabız")
@@ -205,6 +248,7 @@ def ana_sayfa():
 
     st.divider()
     kayitli_veri()
+    analiz_bolumu()
 
 
 # Soldaki menü. Dosya adlarında Türkçe harf kullanmıyoruz (Windows'ta sorun

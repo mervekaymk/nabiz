@@ -48,6 +48,7 @@ nabiz/
 │   ├── konu_etiketli.csv     Elle etiketli konu kümesi (isteğe bağlı)
 │   └── sonuc.json            Ölçüm sonuçları
 ├── testler/
+│   ├── test_analiz.py        Konu bulma ve yorum bölme testi
 │   ├── test_demo_veri.py     Demo verisi planlanan hikâyeyi taşıyor mu?
 │   ├── test_maskeleme.py     Telefon ve e-posta maskeleme testi
 │   └── test_toplayici.py     Toplayıcının internetsiz testi
@@ -71,6 +72,10 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 ## Alan kuralları
 
 **Duygu:** olumlu / olumsuz / nötr. `models/berturk-nabiz` varsa o kullanılır (temel model `dbmdz/bert-base-turkish-cased`, veri `maydogan/Turkish_SentimentAnalysis_TRSAv1`). Yoksa hazır model: `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased`. CUDA varsa ekran kartı, yoksa işlemci. Grup 32, en fazla 128 token.
+
+**Karışık yorumlar:** Yorum cümle sonlarından ve "ama / fakat / ancak / lakin" bağlaçlarından bölünür; bir konu yalnızca kendi parçası olumsuzsa `olumsuz_konular` sütununa girer. Olumsuz oran bu sütundan hesaplanır.
+
+**Analiz önbelleği:** `analiz.csv` içindeki `surum`, model adı ve sözlükten üretilir; ikisinden biri değişince yorumlar yeniden analiz edilir. `USE_HUB_KERNELS=NO` kalmalı: transformers aksi hâlde internetten kod indirir.
 
 **Konu (7):** beden-kalıp, kumaş-kalite, renk-görünüm, paketleme, kargo-teslimat, fiyat-değer, satıcı iletişimi. Sözlükle bulunur; bir yorum birden fazla konuya girebilir, hiçbirine girmezse "diğer". Eşleşen kelime saklanır. Küçük harfe çevirmeden önce `İ→i`, `I→ı` dönüşümü yapılır; düz `lower()` Türkçede yanlış sonuç verir.
 
@@ -122,5 +127,5 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 ## Açık noktalar
 
-- **Karışık yorumlar:** "Kumaşı güzel ama kargo geç geldi" yorumu tek duygu alırsa kumaş da olumsuz sayılır. Öneri: yorumu "ama / fakat / ancak" ve noktalamadan bölüp duyguyu parça bazında bulmak. Adım 4'te karar verilmeli.
+- **Duygu modeli giyimde güvenilir değil (4b'de çözülecek):** TRSAv1 ağırlıkla kozmetik yorumudur; giyim kelimesi geçen 6.406 yorumun 6.372'si olumsuz. Hazır model bu yüzden "Kumaşı çok güzel, bayıldım" cümlesine olumsuz diyor (demo verisinde makro F1 0,53). İnce ayarda eğitim kümesi dengelenmeli: olumlu ve nötr yorumlarda kozmetik kelimeleri giyim kelimeleriyle değiştirilir, giyim geçen olumsuzlar azaltılır. 1 dakikalık denemede demo F1 0,53 → 0,65 oldu. Demo cümleleri eğitime asla girmez.
 - **Konu ölçümü:** İş planı 300, geliştirme planı 100 elle etiketli yorum diyor. Kaç yorum etiketlenirse sayfada o sayı yazılır.
