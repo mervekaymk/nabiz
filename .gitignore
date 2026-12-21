@@ -9,6 +9,7 @@ models/
 # Uygulama çalışırken oluşan veriler (temsilî demo verisi hariç)
 data/*
 !data/demo_yorumlar.csv
+!data/.gitkeep
 
 # Başkasının veri setinden ayrılan test kümesi (ince_ayar.py yeniden üretir)
 olcum/test.csv

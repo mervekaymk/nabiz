@@ -1,0 +1,12 @@
+# Ekran kartı (CUDA) kullanılacaksa önce README'deki torch komutunu çalıştırın.
+streamlit==1.68.0
+pandas==3.1.2
+plotly==7.2.0
+openpyxl==3.1.5
+transformers==5.27.1
+torch==2.14.1
+datasets==5.2.0
+accelerate==1.16.0
+scikit-learn==1.10.0
+requests==2.34.2
+beautifulsoup4==4.15.0
