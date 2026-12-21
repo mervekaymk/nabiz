@@ -49,7 +49,8 @@ nabiz/
 │   └── sonuc.json            Ölçüm sonuçları
 ├── testler/
 │   ├── test_demo_veri.py     Demo verisi planlanan hikâyeyi taşıyor mu?
-│   └── test_maskeleme.py     Telefon ve e-posta maskeleme testi
+│   ├── test_maskeleme.py     Telefon ve e-posta maskeleme testi
+│   └── test_toplayici.py     Toplayıcının internetsiz testi
 ├── data/
 │   ├── demo_yorumlar.csv     Üretilen temsilî veri
 │   ├── yorumlar.csv          Temizlenmiş, maskelenmiş yorumlar
@@ -87,7 +88,7 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **"Bugün":** Bilgisayarın tarihi değil, verideki en son yorum tarihidir. Böylece "son 7 gün" hesabı sunum günü de aynı sonucu verir.
 
-**Trendyol toplama:** İş planına göre yalnızca satıcının kendi ürünleri, günde bir kez. Yalnızca herkese açık yorumlar; istekler arası en az 2 saniye; ürün başına en fazla 300 yorum; mağaza başına en fazla 20 ürün; kullanıcı adı ve profil alınmaz. Site engellerse engeli aşmaya çalışma: Türkçe mesaj göster ve "Son toplanan veriyi kullan" düğmesini sun.
+**Trendyol toplama:** Yalnızca `/yorumlar` sayfasının içindeki hazır JSON okunur: ürün başına en fazla 30 fotoğraflı yorum. robots.txt'e uyulur; `apigw.trendyol.com` (kalan yorumlar) ve mağaza ürün listesi (`?sst=`) otomatik erişime kapalı olduğu için kullanılmaz. Mağaza linki yerine birden fazla ürün linki yapıştırılır (en fazla 20). İstekler arası en az 2 saniye; kullanıcı adı okunmaz; varsayılan olarak yalnızca linkteki satıcının yorumları alınır. Site engellerse engeli aşmaya çalışma: Türkçe mesaj göster, "Son toplanan veriyi kullan" düğmesi önbelleği (`data/toplanan/`) açar. İş planındaki gerçek ürün yalnızca satıcının kendi ürünlerini toplar; demodaki kullanım teknik denemedir.
 
 **Dil modeli API'si:** İsteğe bağlı. `ANTHROPIC_API_KEY` yoksa şablon kullanılır ve uygulama eksiksiz çalışır. API'ye yalnızca maskelenmiş yorum ve hesaplanmış sayı gider.
 
@@ -123,4 +124,3 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 - **Karışık yorumlar:** "Kumaşı güzel ama kargo geç geldi" yorumu tek duygu alırsa kumaş da olumsuz sayılır. Öneri: yorumu "ama / fakat / ancak" ve noktalamadan bölüp duyguyu parça bazında bulmak. Adım 4'te karar verilmeli.
 - **Konu ölçümü:** İş planı 300, geliştirme planı 100 elle etiketli yorum diyor. Kaç yorum etiketlenirse sayfada o sayı yazılır.
-- **Canlı toplama:** İş planı yalnızca satıcının kendi ürünlerini kapsıyor; sahnede hangi ürün linkinin kullanılacağı belli değil.

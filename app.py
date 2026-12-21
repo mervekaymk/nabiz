@@ -6,7 +6,7 @@ Dosyanın sonundaki menü, pages/ klasöründeki sayfaları Türkçe adlarıyla 
 
 import streamlit as st
 
-from nabiz import veri
+from nabiz import toplayici, veri
 
 # Sayfa ayarı tek yerde durur ve bütün sayfalar için geçerlidir.
 st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
@@ -85,6 +85,60 @@ def dosya_yukleme():
         temizle_ve_kaydet(ham, eslestirme)
 
 
+def linkten_toplama():
+    """Trendyol ürün linklerinden yorum toplar; olmazsa önceki toplamayı kullandırır."""
+    st.write("Trendyol ürün sayfasının adresini yapıştırın. Birden fazla ürün için her satıra bir link yazın.")
+    metin = st.text_area(
+        "Ürün linkleri", placeholder="https://www.trendyol.com/marka/urun-adi-p-123456789",
+    )
+    yalniz_bu_satici = st.checkbox("Yalnızca linkteki satıcının yorumlarını al", value=True)
+    st.caption(
+        "Yalnızca herkese açık, fotoğraflı yorumlar alınır (ürün başına en fazla 30). "
+        "Kullanıcı adları alınmaz; istekler arasında en az 2 saniye beklenir."
+    )
+
+    if st.button("Yorumları topla", type="primary"):
+        urunler, hatalar = toplayici.linkleri_coz(metin)
+        if not urunler and not hatalar:
+            hatalar.append("Önce bir ürün linki yapıştırın.")
+        sonuclar = []
+        cubuk = st.progress(0.0, "Başlıyor...")
+        for sira, urun in enumerate(urunler, start=1):
+            cubuk.progress((sira - 1) / len(urunler), f"{sira}. ürün toplanıyor ({len(urunler)} ürün)...")
+            try:
+                sonuclar.append(toplayici.urunu_topla(urun, yalniz_bu_satici))
+            except toplayici.SiteEngeli as hata:
+                hatalar.append(str(hata))
+                break  # site izin vermiyorsa ısrar etme
+            except toplayici.ToplamaHatasi as hata:
+                hatalar.append(f"{urun['urun_id']} numaralı ürün: {hata}")
+        cubuk.empty()
+        st.session_state["toplama"] = {"sonuclar": sonuclar, "hatalar": hatalar}
+
+    toplama = st.session_state.get("toplama", {"sonuclar": [], "hatalar": []})
+    for hata in toplama["hatalar"]:
+        st.warning(hata)
+    for sonuc in toplama["sonuclar"]:
+        st.success(
+            f"{sonuc['urun_adi']} ({sonuc['kaynak']}): "
+            f"{sonuc['toplanan']} yorum toplandı, {sonuc['yeni']} tanesi yeni."
+        )
+        st.dataframe(
+            sonuc["yorumlar"][["tarih", "puan", "yorum_metni"]],
+            column_config={"tarih": "Tarih", "puan": "Puan", "yorum_metni": "Yorum"},
+            hide_index=True,
+        )
+
+    # Canlı toplama çalışmasa da daha önce toplananlar kullanılabilir.
+    onbellek = toplayici.onbellegi_oku()
+    if onbellek is not None:
+        st.write(f"Önbellekte **{len(onbellek)} yorum** var. Son toplama: {toplayici.son_toplama_zamani()}")
+        if st.button("Son toplanan veriyi kullan"):
+            veri.kaydet(onbellek)
+            st.session_state.pop("rapor", None)
+            st.success(f"Toplanan {len(onbellek)} yorum yüklendi.")
+
+
 def yukleme_raporu():
     """Son yüklemenin sayılarını ve maskelenen yorumları gösterir."""
     rapor = st.session_state.get("rapor")
@@ -138,13 +192,18 @@ def ana_sayfa():
         "Yüklediğiniz veri öncekinin yerine geçer. Kullanıcı adları kaydedilmez; "
         "yorumların içindeki telefon ve e-postalar maskelenir."
     )
-    sol, sag = st.columns(2)
-    with sol:
-        demo_yukleme()
-    with sag:
-        dosya_yukleme()
+    dosya_sekmesi, link_sekmesi = st.tabs(["Dosyadan yükle", "Linkten topla"])
+    with dosya_sekmesi:
+        sol, sag = st.columns(2)
+        with sol:
+            demo_yukleme()
+        with sag:
+            dosya_yukleme()
+        yukleme_raporu()
+    with link_sekmesi:
+        linkten_toplama()
 
-    yukleme_raporu()
+    st.divider()
     kayitli_veri()
 
 
