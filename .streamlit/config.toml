@@ -1,0 +1,7 @@
+[client]
+# Sağ üstteki İngilizce "Deploy" düğmesini ve menüyü gizler
+toolbarMode = "minimal"
+
+[browser]
+# Streamlit'e kullanım istatistiği gönderilmesin
+gatherUsageStats = false

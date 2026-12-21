@@ -4,7 +4,7 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 sınıflandıran, olumsuz yorumlardaki ani artışı uyaran ve haftalık "bu hafta neyi
 düzeltmeliyim" özeti üreten demo uygulama.
 
-> **Durum:** Geliştiriliyor. Şu an yalnızca uygulama iskeleti çalışıyor.
+> **Durum:** Geliştiriliyor. Şu an veri yükleme ve kişisel veri maskeleme çalışıyor.
 > Demo verileri temsilîdir, gerçek ürün ya da kişilere ait değildir.
 
 BİL 4009 Girişimcilik Odaklı İş Planı dersi için hazırlanmaktadır.
@@ -51,6 +51,16 @@ Verinin planlanan hikâyeyi taşıdığını kontrol etmek için:
 
 ```powershell
 .venv\Scripts\python -m testler.test_demo_veri
+```
+
+## Kendi dosyanı yükleme
+
+CSV ya da Excel (.xlsx) dosyasında yorum metni, tarih, puan (1-5) ve ürün adı sütunları
+olmalı; sütun adları farklıysa sayfada eşleştirilir. Kullanıcı adları kaydedilmez,
+yorumdaki telefon ve e-postalar `[TELEFON]` ve `[E-POSTA]` olur. Kontrol etmek için:
+
+```powershell
+.venv\Scripts\python -m testler.test_maskeleme
 ```
 
 ## Klasör yapısı

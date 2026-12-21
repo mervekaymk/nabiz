@@ -25,6 +25,7 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 
 ```
 nabiz/
+├── .streamlit/config.toml    Streamlit ayarları
 ├── app.py                    Ana sayfa: veri yükleme, linkten toplama, "Analiz et"
 ├── pages/
 │   ├── 1_Pano.py             Uyarı şeridi, 4 kutu, ısı haritası, haftalık grafik, yorum listesi
@@ -77,6 +78,8 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 **Uyarı:** Son 7 günün olumsuz oranı, önceki 30 günün oranının 2 katını geçerse ve son 7 günde o konuda en az 5 yorum varsa. Geçmişi 30 günden kısa üründe karşılaştırma değeri, tüm ürünlerin o konudaki ortalamasıdır.
 
 **Haftalık özet:** En önemli 5 bulgu. Puan = olumsuz yorum sayısı × (bu haftaki oran / önceki 4 haftanın oranı), en az 3 yorum. Önceki oran 0 ise sıfıra bölme ayrıca ele alınır.
+
+**Yorum kimliği:** `yorum_id` = ürün + tarih + maskelenmiş metnin özeti; dosyadaki kimlik kullanılmaz. Tekrar eleme ve "yeniden analiz etme" kontrolü buna dayanır. Yeni yükleme `yorumlar.csv`'nin yerine geçer.
 
 **Demo verisi:** 2 Kasım - 27 Aralık 2026, 703 yorum; 6'sı tekrar elemeyi göstermek için bilerek kopyalanmıştır. Tekrar = aynı ürün + tarih + metin. Uyarı kuralı gerçek etiketlerle tam 3 uyarı verir: saten × beden, nevresim × paketleme, keten gömlek × renk (ilk 2 günde 4, 27 Aralık'a kadar 6 şikâyet).
 

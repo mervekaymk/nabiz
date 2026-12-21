@@ -6,8 +6,120 @@ Dosyanın sonundaki menü, pages/ klasöründeki sayfaları Türkçe adlarıyla 
 
 import streamlit as st
 
+from nabiz import veri
+
 # Sayfa ayarı tek yerde durur ve bütün sayfalar için geçerlidir.
 st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
+
+# Streamlit'in dosya yükleme kutusundaki yazılar İngilizce ve ayarla değişmiyor;
+# bu yüzden asıl yazıyı gizleyip yerine Türkçesini yazdırıyoruz.
+st.html("""
+<style>
+[data-testid="stFileUploaderDropzone"] [data-testid="stBaseButton-secondary"] p { font-size: 0; }
+[data-testid="stFileUploaderDropzone"] [data-testid="stBaseButton-secondary"] p::after {
+    content: "Dosya seç"; font-size: 1rem;
+}
+[data-testid="stFileUploaderDropzoneInstructions"] span { display: none; }
+[data-testid="stFileUploaderDropzoneInstructions"]::after {
+    content: "En fazla 200 MB • CSV, XLSX"; font-size: 0.875rem; opacity: 0.7;
+}
+</style>
+""")
+
+
+def temizle_ve_kaydet(ham, eslestirme):
+    """Ham veriyi temizler, kaydeder ve raporu ekranda göstermek için saklar."""
+    temiz, rapor = veri.yorumlari_temizle(ham, eslestirme)
+    if temiz.empty:
+        st.error("Bu dosyada kullanılabilir yorum bulunamadı. Tarih ve puan sütunlarını kontrol edin.")
+        return
+    veri.kaydet(temiz)
+    st.session_state["rapor"] = rapor
+
+
+def demo_yukleme():
+    """Tek tıkla demo verisini yükler."""
+    st.markdown("**Demo verisi**")
+    st.write("Temsilî yorumlarla uygulamayı hemen deneyin.")
+    if st.button("Demo verisini yükle", type="primary"):
+        with open(veri.DEMO_DOSYASI, "rb") as dosya:
+            ham = veri.dosya_oku(dosya, veri.DEMO_DOSYASI.name)
+        temizle_ve_kaydet(ham, veri.sutunlari_tahmin_et(ham.columns))
+
+
+def dosya_yukleme():
+    """Kullanıcının dosyasını alır, sütunlarını eşleştirir ve yükler."""
+    st.markdown("**Kendi dosyanız**")
+    dosya = st.file_uploader("CSV ya da Excel (.xlsx) dosyası", type=["csv", "xlsx"])
+    if dosya is None:
+        return
+
+    try:
+        ham = veri.dosya_oku(dosya, dosya.name)
+    except Exception:  # bozuk dosya, yanlış uzantı, boş dosya...
+        st.error("Dosya okunamadı. Dosyanın bozuk olmadığından ve CSV ya da Excel olduğundan emin olun.")
+        return
+
+    # Sütunları tahmin et; kullanıcı yanlış tahmini listeden düzeltebilir.
+    st.write("Dosyanızdaki sütunları eşleştirin. Yıldızlı alanlar zorunludur.")
+    tahmin = veri.sutunlari_tahmin_et(ham.columns)
+    secenekler = [None] + list(ham.columns)
+    eslestirme = {}
+    for alan, etiket in {**veri.ZORUNLU, **veri.ISTEGE_BAGLI}.items():
+        eslestirme[alan] = st.selectbox(
+            etiket + (" *" if alan in veri.ZORUNLU else ""),
+            secenekler,
+            index=secenekler.index(tahmin[alan]),
+            format_func=lambda sutun: "Seçilmedi" if sutun is None else str(sutun),
+            placeholder="Seçilmedi",
+            key=f"{dosya.file_id}-{alan}",
+        )
+
+    secilenler = [sutun for sutun in eslestirme.values() if sutun]
+    eksikler = [etiket for alan, etiket in veri.ZORUNLU.items() if not eslestirme[alan]]
+    if eksikler:
+        st.warning("Eşleştirilmesi gereken alanlar: " + ", ".join(eksikler))
+    elif len(secilenler) != len(set(secilenler)):
+        st.warning("Aynı sütunu iki alan için seçtiniz. Her alana farklı bir sütun seçin.")
+    elif st.button("Temizle ve yükle", type="primary"):
+        temizle_ve_kaydet(ham, eslestirme)
+
+
+def yukleme_raporu():
+    """Son yüklemenin sayılarını ve maskelenen yorumları gösterir."""
+    rapor = st.session_state.get("rapor")
+    if rapor is None:
+        return
+
+    st.success(f"{rapor['kaydedilen']} yorum temizlendi ve kaydedildi.")
+    kutular = st.columns(3)
+    kutular[0].metric("Yüklenen yorum", rapor["okunan"])
+    kutular[1].metric("Elenen tekrar", rapor["tekrar"])
+    kutular[2].metric("Maskelenen telefon ve e-posta", rapor["maskelenen"])
+
+    if rapor["gecersiz"]:
+        st.warning(f"{rapor['gecersiz']} satır atlandı: metni boş, tarihi ya da puanı okunamadı.")
+    if rapor["silinen_sutunlar"]:
+        st.caption("Kaydedilmeyen sütunlar: " + ", ".join(rapor["silinen_sutunlar"]))
+
+
+def kayitli_veri():
+    """Şu an kayıtlı olan veriyi özetler."""
+    tablo = veri.yorumlari_yukle()
+    if tablo is None:
+        st.info("Henüz veri yok. Demo verisini ya da kendi dosyanızı yükleyin.")
+        return
+
+    ilk, son = (gun.split("-") for gun in (tablo["tarih"].min(), tablo["tarih"].max()))
+    st.write(
+        f"Kayıtlı veri: **{len(tablo)} yorum**, {tablo['urun_adi'].nunique()} ürün, "
+        f"{'.'.join(reversed(ilk))} – {'.'.join(reversed(son))}"
+    )
+    maskeli = tablo[tablo["yorum_metni"].str.contains(r"\[TELEFON\]|\[E-POSTA\]")]
+    if not maskeli.empty:
+        with st.expander(f"Kişisel verisi maskelenen yorumlar ({len(maskeli)})"):
+            for yorum in maskeli.itertuples():
+                st.text(f"{yorum.urun_adi}: {yorum.yorum_metni}")
 
 
 def ana_sayfa():
@@ -21,23 +133,19 @@ def ana_sayfa():
     )
 
     st.divider()
-
-    # Düğmeler Adım 3'te çalışır hâle gelecek. O zamana kadar kapalı duruyorlar
-    # ki çalışıyormuş gibi görünmesinler.
     st.header("Veri yükleme")
+    st.caption(
+        "Yüklediğiniz veri öncekinin yerine geçer. Kullanıcı adları kaydedilmez; "
+        "yorumların içindeki telefon ve e-postalar maskelenir."
+    )
     sol, sag = st.columns(2)
-
     with sol:
-        st.markdown("**Demo verisi**")
-        st.write("Temsilî yorumlarla uygulamayı hemen deneyin.")
-        st.button("Demo verisini yükle", disabled=True)
-
+        demo_yukleme()
     with sag:
-        st.markdown("**Kendi dosyanız**")
-        st.write("CSV ya da Excel dosyanızı yükleyin.")
-        st.button("Dosya seç", disabled=True)
+        dosya_yukleme()
 
-    st.info("Veri yükleme yakında açılacak.")
+    yukleme_raporu()
+    kayitli_veri()
 
 
 # Soldaki menü. Dosya adlarında Türkçe harf kullanmıyoruz (Windows'ta sorun
