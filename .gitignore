@@ -21,3 +21,6 @@ olcum/*konu_etiketleme*.xlsx
 
 # Plan belgeleri (kişisel bilgi içerebilir)
 *.pdf
+
+# Sunum: öğrenci numarası içerir
+*.pptx
