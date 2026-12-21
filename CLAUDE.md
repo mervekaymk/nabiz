@@ -139,4 +139,4 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 ## Açık noktalar
 
-- **Konu ölçümü:** İş planı 300, geliştirme planı 100 elle etiketli yorum diyor. Kaç yorum etiketlenirse sayfada o sayı yazılır.
+- **Konu hedefi tutmadı:** 21 Aralık 2026'da elle işaretlenmiş 100 yorumda makro F1 0,49 (hedef 0,70). İş planı 300 yorum diyor; sunumda "100 yorum" denir. Sözlük geliştirilirse örnekler eğitim bölümünden alınır ve sonuç yeni işaretlenmiş yorumlarla ölçülür; bu 100 yoruma göre ayar yapılmaz.

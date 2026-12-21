@@ -100,7 +100,7 @@ alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.
 | Ölçüt | Hedef | Sonuç |
 |---|---|---|
 | Duygu, makro F1 (14.089 ayrılmış yorum) | ≥ 0,80 | **0,83** |
-| Konu, makro F1 | ≥ 0,70 | ölçülecek (elle etiketli küme bekleniyor) |
+| Konu, makro F1 (elle işaretlenmiş 100 yorum) | ≥ 0,70 | **0,49** (hedef tutmadı) |
 | 5.000 yorumun süresi (RTX 3050 Laptop) | < 2 dakika | **15,2 saniye** |
 
 Aynı test kümesinde hazır modelin puanı 0,86; ancak o da TRSAv1 ile eğitildiği için bu
@@ -121,6 +121,11 @@ Konu ölçümü için önce işaretlenecek 100 yorumluk Excel dosyası üretilir
 .venv\Scripts\python -m olcum.etiketle
 .venv\Scripts\python -m olcum.olc --konu
 ```
+
+Konu sözlüğü bir konuyu bulduğunda çoğunlukla haklıdır (119 bulgunun 93'ü doğru), ama
+işaretlenen 171 konunun 78'ini kaçırır. En iyi sonuç kumaş-kalitede (0,79), en zayıfları
+paketleme (0,30) ve kargo-teslimatta (0,40). Satıcı iletişimi yalnızca 1 yorumda geçtiği için
+puanı (0,00) anlamlı değildir.
 
 ## Kontroller
 
