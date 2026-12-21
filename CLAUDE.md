@@ -42,6 +42,8 @@ nabiz/
 │   ├── uyari.py              Ani artış kuralı
 │   ├── geri_bildirim.py      "Sınıflandırma yanlış" düzeltmeleri
 │   ├── ozet.py               Bulgu puanlama ve şablon cümleler
+│   ├── aksiyon.py            "Yapıldı" kayıtları ve etki hesabı
+│   ├── dil_modeli.py         İsteğe bağlı: cümleleri Claude'a yazdırma
 │   ├── konu_sozlugu.json     7 konu için anahtar kelimeler
 │   └── aksiyonlar.json       Konu → önerilen aksiyon
 ├── olcum/
@@ -54,6 +56,7 @@ nabiz/
 │   ├── test_demo_veri.py     Demo verisi planlanan hikâyeyi taşıyor mu?
 │   ├── test_geri_bildirim.py Düzeltme modelin yerine geçiyor mu?
 │   ├── test_maskeleme.py     Telefon ve e-posta maskeleme testi
+│   ├── test_ozet.py          Bulgu, cümle, aksiyon ve etki testi
 │   ├── test_toplayici.py     Toplayıcının internetsiz testi
 │   └── test_uyari.py         Oran hesabı ve uyarı kuralı testi
 ├── data/
@@ -87,7 +90,9 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **Uyarı:** Son 7 günün olumsuz oranı, önceki 30 günün oranının 2 katını geçerse ve son 7 günde o konuda en az 5 yorum varsa. Geçmişi 30 günden kısa üründe karşılaştırma değeri, tüm ürünlerin o konudaki ortalamasıdır.
 
-**Haftalık özet:** En önemli 5 bulgu. Puan = olumsuz yorum sayısı × (bu haftaki oran / önceki 4 haftanın oranı), en az 3 yorum. Önceki oran 0 ise sıfıra bölme ayrıca ele alınır.
+**Haftalık özet:** En önemli 5 bulgu. Seçilen haftanın sonundaki son 14 gün, ondan önceki 30 günle karşılaştırılır (iş planındaki "son 14 gündeki 38 yorumun 11'i, önceki ay %6" cümlesiyle aynı dönem). Puan = olumsuz yorum sayısı × (yeni oran / önceki oran), en az 3 şikâyet. Önceki oran 0 ise 1 şikâyet varmış gibi hesaplanır. Uyarı ve özet aynı fonksiyonu kullanır: `hesap.karsilastir`.
+
+**Aksiyon ve etki:** "Yapıldı" tarihi verideki "bugün"dür. Etkide "sonra" dönemi aksiyonun ertesi günü başlar. Demo verisi yüklenince geçmiş, taytın 1 Aralık 2026 tarihli hazır kaydına döner.
 
 **Yorum kimliği:** `yorum_id` = ürün + tarih + maskelenmiş metnin özeti; dosyadaki kimlik kullanılmaz. Tekrar eleme ve "yeniden analiz etme" kontrolü buna dayanır. Yeni yükleme `yorumlar.csv`'nin yerine geçer.
 

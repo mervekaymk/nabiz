@@ -168,6 +168,12 @@ def kaydet(tablo):
     tablo.to_csv(YORUM_DOSYASI, index=False, encoding="utf-8-sig")
 
 
+def demo_mu(tablo):
+    """Kayıtlı veri temsilî demo verisi mi? Ürün adlarına bakar."""
+    demo = pd.read_csv(DEMO_DOSYASI, usecols=["urun_adi"])
+    return set(tablo["urun_adi"]) <= set(demo["urun_adi"])
+
+
 def yorumlari_yukle():
     """Kayıtlı temiz yorumları döndürür; henüz veri yoksa None."""
     if not YORUM_DOSYASI.exists():

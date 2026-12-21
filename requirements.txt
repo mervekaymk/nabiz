@@ -10,3 +10,5 @@ accelerate==1.16.0
 scikit-learn==1.10.0
 requests==2.34.2
 beautifulsoup4==4.15.0
+# İsteğe bağlı: yalnızca ANTHROPIC_API_KEY varsa kullanılır.
+anthropic==2.23.0

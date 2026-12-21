@@ -8,7 +8,7 @@ import time
 
 import streamlit as st
 
-from nabiz import analiz, hesap, toplayici, veri
+from nabiz import aksiyon, analiz, hesap, toplayici, veri
 
 # Sayfa ayarı tek yerde durur ve bütün sayfalar için geçerlidir.
 st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
@@ -49,6 +49,7 @@ def demo_yukleme():
         with open(veri.DEMO_DOSYASI, "rb") as dosya:
             ham = veri.dosya_oku(dosya, veri.DEMO_DOSYASI.name)
         temizle_ve_kaydet(ham, veri.sutunlari_tahmin_et(ham.columns))
+        aksiyon.demo_kaydini_yukle()
 
 
 def dosya_yukleme():

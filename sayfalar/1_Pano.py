@@ -80,7 +80,7 @@ def haftalik_grafik(tablo):
              f"({hesap.yuzde(h.oran)})" for h in haftalar.itertuples()]
     sekil = go.Figure(go.Scatter(
         x=[hesap.tarih_yaz(hafta) for hafta in haftalar["hafta"]], y=haftalar["oran"],
-        mode="lines+markers", line=dict(color=LACIVERT, width=2), marker=dict(size=8),
+        mode="lines+markers", cliponaxis=False, line=dict(color=LACIVERT, width=2), marker=dict(size=8),
         customdata=ipucu, hovertemplate="%{customdata}<extra></extra>",
     ))
     tavan = max(0.2, haftalar["oran"].max() * 1.15)

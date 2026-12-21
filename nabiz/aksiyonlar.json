@@ -1,0 +1,30 @@
+{
+  "beden-kalıp": {
+    "sikayet": "beden ya da kalıptan şikâyet ediyor",
+    "aksiyon": "Ürün açıklamasına kalıp notu ekleyin ve beden tablosundaki ölçüleri kontrol edin."
+  },
+  "kumaş-kalite": {
+    "sikayet": "kumaş ya da dikiş kalitesinden şikâyet ediyor",
+    "aksiyon": "Eldeki stoktan birkaç ürünü kontrol edin; kumaş bilgisini ve yıkama önerisini açıklamaya ekleyin."
+  },
+  "renk-görünüm": {
+    "sikayet": "rengin ya da görünümün fotoğraftan farklı olduğunu söylüyor",
+    "aksiyon": "Ürünü gün ışığında yeniden fotoğraflayın ve açıklamadaki renk adını kontrol edin."
+  },
+  "paketleme": {
+    "sikayet": "paketlemeden şikâyet ediyor",
+    "aksiyon": "Daha sağlam bir kutu ya da poşet kullanın ve paketleme çalışanınıza not bırakın."
+  },
+  "kargo-teslimat": {
+    "sikayet": "kargo ya da teslimattan şikâyet ediyor",
+    "aksiyon": "Kargo firmanızla görüşün ve ürün sayfasındaki teslimat süresini güncelleyin."
+  },
+  "fiyat-değer": {
+    "sikayet": "ürünün fiyatına değmediğini söylüyor",
+    "aksiyon": "Benzer ürünlerin fiyatına bakın; ürünün farkını açıklamada daha net anlatın."
+  },
+  "satıcı iletişimi": {
+    "sikayet": "satıcıyla iletişimden şikâyet ediyor",
+    "aksiyon": "Yanıt bekleyen soruları bugün yanıtlayın ve sık sorulanlara hazır yanıt oluşturun."
+  }
+}

@@ -69,6 +69,32 @@ def tarih_yaz(tarih):
     return f"{tarih.day} {AYLAR[tarih.month - 1]}"
 
 
+def karsilastir(tablo, son_gun, yeni_gun, eski_gun):
+    """Her ürün-konu için son 'yeni_gun' günü, ondan önceki 'eski_gun' günle karşılaştırır.
+
+    Uyarılar (7 / 30 gün) ve haftalık özet (14 / 30 gün) bu fonksiyonu kullanır.
+    """
+    yeni_ilk = son_gun - timedelta(days=yeni_gun - 1)
+    eski_ilk = yeni_ilk - timedelta(days=eski_gun)
+    yeni = donem(tablo, yeni_ilk, son_gun)
+    eski = donem(tablo, eski_ilk, yeni_ilk - timedelta(days=1))
+
+    satirlar = []
+    for urun, yorumlar in yeni.groupby("urun_adi"):
+        # Yeni üründe kendi geçmişi yetmez; tüm ürünlerin ortalamasıyla karşılaştır.
+        yeni_urun = bool(tablo.loc[tablo["urun_adi"] == urun, "tarih"].min() > eski_ilk)
+        gecmis = eski if yeni_urun else eski[eski["urun_adi"] == urun]
+        for konu in KONULAR:
+            olumsuz, gecen, toplam = konu_sayilari(yorumlar, konu)
+            eski_olumsuz, _, eski_toplam = konu_sayilari(gecmis, konu)
+            satirlar.append({
+                "urun_adi": urun, "konu": konu, "yeni_urun": yeni_urun,
+                "olumsuz": olumsuz, "gecen": gecen, "toplam": toplam, "yeni_oran": oran(olumsuz, toplam),
+                "eski_toplam": eski_toplam, "eski_oran": oran(eski_olumsuz, eski_toplam),
+            })
+    return pd.DataFrame(satirlar)
+
+
 def urun_konu_tablosu(tablo):
     """Isı haritası için her ürün-konu ikilisinin sayıları."""
     satirlar = []
