@@ -50,7 +50,8 @@ nabiz/
 │   ├── ince_ayar.py          BERTurk ince ayarı
 │   ├── olc.py                Duygu, konu ve hız ölçümü (sonuc.json'ı yazar)
 │   ├── test.csv              Eğitimde kullanılmayan test kümesi (git'e girmez)
-│   ├── konu_etiketli.csv     Elle etiketli konu kümesi (isteğe bağlı)
+│   ├── etiketle.py           Elle işaretlenecek 100 yorumluk Excel dosyasını hazırlar
+│   ├── konu_etiketleme.xlsx  Elle işaretlenen konular (git'e girmez)
 │   └── sonuc.json            Ölçüm sonuçları
 ├── testler/
 │   ├── test_analiz.py        Konu bulma ve yorum bölme testi
@@ -108,7 +109,7 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **Dil modeli API'si:** İsteğe bağlı. `ANTHROPIC_API_KEY` yoksa şablon kullanılır ve uygulama eksiksiz çalışır. API'ye yalnızca maskelenmiş yorum ve hesaplanmış sayı gider.
 
-**Ölçüm hedefleri:** Duygu makro F1 ≥ 0,80; konu F1 ≥ 0,70; 5.000 yorum < 2 dakika. Hız, birbirinden farklı 5.000 yorumla ölçülür: aynı metin bir kez analiz edildiği için tekrarlı veri süreyi kısa gösterir. Konu ölçümü `olcum/konu_etiketli.csv` (yorum_metni, dogru_konular) gelince yapılır.
+**Ölçüm hedefleri:** Duygu makro F1 ≥ 0,80; konu F1 ≥ 0,70; 5.000 yorum < 2 dakika. Hız, birbirinden farklı 5.000 yorumla ölçülür: aynı metin bir kez analiz edildiği için tekrarlı veri süreyi kısa gösterir. Konu ölçümü `olcum/konu_etiketleme.xlsx` işaretlenince `python -m olcum.olc --konu` ile yapılır. 100 yorum test.csv'den rastgele seçilir (60 giyim, 40 sipariş süreci); sözlüğün bulduğu konular dosyada gösterilmez ve sözlük bu yorumlara bakılarak düzeltilmez.
 
 ## Kapsam dışı (slaytta "sonraki sürüm")
 

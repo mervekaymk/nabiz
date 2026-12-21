@@ -101,5 +101,9 @@ st.caption(f"Demo yorumları: {sonuc['demo_yorumu']} temsilî yorum; eğitimde k
 
 if konu:
     st.header("Konu bazında sonuç")
-    st.dataframe(pd.DataFrame([{"Konu": ad, "F1": ondalik(puan)} for ad, puan in konu["konu_f1"].items()]),
-                 hide_index=True)
+    st.dataframe(pd.DataFrame([
+        {"Konu": ad, "F1": ondalik(puan), "Konunun geçtiği yorum": konu["gecen_yorum"][ad]}
+        for ad, puan in konu["konu_f1"].items()
+    ]), hide_index=True)
+    st.caption("Yorumlar TRSAv1'in eğitimde kullanılmayan bölümünden seçildi ve elle işaretlendi. "
+               "Az yorumda geçen konuların puanı birkaç yorumla çok değişebilir.")

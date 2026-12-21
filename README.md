@@ -114,6 +114,14 @@ Eğitim verisini dengeleyerek temsilî demo yorumlarındaki makro F1'i 0,53'ten 
 .venv\Scripts\python -m olcum.olc
 ```
 
+Konu ölçümü için önce işaretlenecek 100 yorumluk Excel dosyası üretilir
+(`olcum/konu_etiketleme.xlsx`), elle doldurulur, sonra yalnızca konu ölçülür:
+
+```powershell
+.venv\Scripts\python -m olcum.etiketle
+.venv\Scripts\python -m olcum.olc --konu
+```
+
 ## Kontroller
 
 ```powershell

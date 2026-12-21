@@ -13,6 +13,7 @@ data/*
 
 # Başkasının veri setinden ayrılan test kümesi (ince_ayar.py yeniden üretir)
 olcum/test.csv
+olcum/konu_etiketleme.xlsx
 
 # Gizli anahtarlar
 .env

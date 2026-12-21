@@ -1,10 +1,12 @@
 """Duygu, konu ve hız ölçümlerini yapar; sonuçları olcum/sonuc.json'a yazar.
 
 Çalıştırma (proje klasöründe):  .venv\\Scripts\\python -m olcum.olc
+Yalnızca konu ölçümü:            .venv\\Scripts\\python -m olcum.olc --konu
 Önce olcum.ince_ayar çalışmış olmalı (test.csv'yi o ayırır).
 """
 
 import json
+import sys
 import time
 from datetime import date
 from pathlib import Path
@@ -15,10 +17,10 @@ from sklearn.metrics import confusion_matrix, f1_score
 
 from nabiz import analiz, hesap, veri
 from nabiz.demo_veri import demo_verisi_uret
+from olcum.etiketle import ETIKET_DOSYASI, etiketleri_oku
 
 KLASOR = Path(__file__).resolve().parent
 TEST_DOSYASI = KLASOR / "test.csv"
-KONU_DOSYASI = KLASOR / "konu_etiketli.csv"
 SONUC_DOSYASI = KLASOR / "sonuc.json"
 DUYGULAR = ["olumsuz", "nötr", "olumlu"]
 HIZ_YORUMU = 5000
@@ -72,25 +74,33 @@ def hiz_olc(metinler):
             "cihaz": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "İşlemci"}
 
 
-def konu_olc(dosya=KONU_DOSYASI):
-    """Elle etiketli küme varsa konu bazında F1; yoksa None. Sütunlar: yorum_metni, dogru_konular (a|b)."""
-    if not dosya.exists():
-        return None
-    tablo = pd.read_csv(dosya, keep_default_na=False)
-    tablo = tablo[tablo["dogru_konular"].str.strip() != ""]  # henüz etiketlenmemiş satırlar sayılmaz
-    if tablo.empty:
-        return None
-    gercek = [{konu.strip() for konu in metin.split("|")} for metin in tablo["dogru_konular"]]
-    bulunan = [set(analiz.konu_bul(metin)) for metin in tablo["yorum_metni"]]
-    konu_f1 = {}
+def konu_olc(dosya=ETIKET_DOSYASI):
+    """Elle işaretlenen yorumlarda konu bazında F1; işaretlenen yorum yoksa None."""
+    etiketler = etiketleri_oku(dosya) if dosya.exists() else []
+    bulunan = [set(analiz.konu_bul(metin)) for metin, _ in etiketler]
+    konu_f1, gecen = {}, {}
     for konu in hesap.KONULAR:
-        dogru = [konu in konular for konular in gercek]
+        dogru = [konu in konular for _, konular in etiketler]
         tahmin = [konu in konular for konular in bulunan]
         if any(dogru) or any(tahmin):  # ne etikette ne tahminde geçen konunun F1'i hesaplanamaz
             konu_f1[konu] = round(float(f1_score(dogru, tahmin, zero_division=0)), 4)
+            gecen[konu] = sum(dogru)
     if not konu_f1:
         return None
-    return {"yorum": len(tablo), "makro_f1": round(sum(konu_f1.values()) / len(konu_f1), 4), "konu_f1": konu_f1}
+    return {"yorum": len(etiketler), "makro_f1": round(sum(konu_f1.values()) / len(konu_f1), 4),
+            "konu_f1": konu_f1, "gecen_yorum": gecen}
+
+
+def yalniz_konu():
+    """Duygu ve hız sonuçlarına dokunmadan yalnızca konu sonucunu yeniler."""
+    sonuc = json.loads(SONUC_DOSYASI.read_text(encoding="utf-8"))
+    sonuc["konu"] = konu_olc()
+    kaydet(sonuc)
+
+
+def kaydet(sonuc):
+    SONUC_DOSYASI.write_text(json.dumps(sonuc, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("Hız:", sonuc["hiz"], "| Konu:", sonuc["konu"] or "işaretlenmiş yorum yok, ölçülecek")
 
 
 def olc():
@@ -112,9 +122,8 @@ def olc():
         })
         print(ad, {kume: sonuc["modeller"][-1][kume]["makro_f1"] for kume in ("test", "demo", "yanlilik")}, flush=True)
     sonuc["konu"] = konu_olc()
-    SONUC_DOSYASI.write_text(json.dumps(sonuc, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Hız:", sonuc["hiz"], "| Konu:", sonuc["konu"] or "elle etiketli küme bekleniyor")
+    kaydet(sonuc)
 
 
 if __name__ == "__main__":
-    olc()
+    yalniz_konu() if "--konu" in sys.argv else olc()
