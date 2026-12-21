@@ -1,0 +1,120 @@
+# Nabız
+
+Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve konu bazında sınıflandıran, olumsuz yorumlardaki ani artışı uyaran ve haftalık "bu hafta neyi düzeltmeliyim" özeti üreten demo uygulama.
+
+- **Amaç:** BİL 4009 Girişimcilik Odaklı İş Planı dersi sunumu, 31 Aralık 2026. Yaklaşık 3 dakikalık canlı demo.
+- **Teslim:** Uygulama 24 Aralık 2026 akşamı bitmiş olmalı.
+- **Kaynaklar:** Adımların ayrıntısı `Nabız demo Claude Code geliştirme planı.pdf`, ürünün gerekçesi vize iş planında (`BIL4009_Vize_IsPlani_...pdf`, Bölüm 2 ve 3). İkisi de klasörde durur, git'e girmez.
+- **Değer önermesi:** "Pazaryeri satıcıları için, binlerce müşteri yorumunu her pazartesi tek sayfalık bir yapılacaklar listesine çeviriyoruz."
+- **Persona:** Elif, 34, İzmir; kadın giyim satıyor, 140 ürün, ayda 400–600 yeni yorum. Yorumları telefondan okuyor. Temsilîdir.
+
+## Değişmez kurallar
+
+1. **Tek uygulama:** Python + Streamlit, Windows'ta çalışır. FastAPI, Next.js ya da başka bir ön yüz ekleme.
+2. **Arayüz tamamen Türkçe:** Düğmeler, hata mesajları, boş durumlar ve grafik eksenleri dahil.
+3. **Veritabanı yok:** Veri pandas ile `data/` altında CSV ve JSON olarak durur.
+4. **Kişisel veri:** Kullanıcı adı hiçbir çıktı dosyasına yazılmaz. Yorum içindeki telefon `[TELEFON]`, e-posta `[E-POSTA]` olur. Temizleme, veri `data/yorumlar.csv` ya da `data/toplanan/` altına yazılmadan önce yapılır.
+5. **Sayıları yalnızca kod hesaplar:** Şablon ya da dil modeli sayı üretmez, değiştirmez, yuvarlamaz. Özetteki sayı panodaki sayıyla aynı fonksiyondan gelir.
+6. **Kod sunumda anlatılabilir olmalı:** Kısa fonksiyonlar, Türkçe adlar, "neden"i açıklayan Türkçe yorum satırları. Gereksiz sınıf, soyutlama ya da paket ekleme.
+7. **Ölçüm sonuçları gerçektir:** Hedef tutmasa da çıkan sonuç yazılır. Ölçülmeyen değer için "ölçülecek" yazılır.
+8. **Demo verisi temsilîdir** ve her sayfada "Veriler temsilîdir" notu görünür.
+9. **Her bulgu kaynağını gösterir:** Özet cümlesinin altında dayandığı yorumlar görünür.
+10. **Nabız'ın yapmadıkları:** Sahte yorum üretmez, yorum gizlemez ya da silmez, müşteriye otomatik yanıt göndermez. Karar satıcınındır.
+
+## Klasör yapısı
+
+```
+nabiz/
+├── app.py                    Ana sayfa: veri yükleme, linkten toplama, "Analiz et"
+├── pages/
+│   ├── 1_Pano.py             Uyarı şeridi, 4 kutu, ısı haritası, haftalık grafik, yorum listesi
+│   ├── 2_Urun_Detayi.py      Konu dağılımı, kaynak yorumlar, "Sınıflandırma yanlış"
+│   ├── 3_Haftalik_Ozet.py    5 bulgu, aksiyonlar, etki grafiği, e-posta önizlemesi
+│   └── 4_Olcum.py            Hedef ve gerçek sonuç yan yana
+├── nabiz/                    Hesaplama paketi (Streamlit kodu içermez)
+│   ├── veri.py               Yükleme, sütun eşleştirme, maskeleme, tekrar eleme
+│   ├── demo_veri.py          Sabit tohumlu temsilî veri üreticisi
+│   ├── toplayici.py          Trendyol linkinden yorum toplama
+│   ├── analiz.py             Duygu modeli + konu sözlüğü
+│   ├── uyari.py              Ani artış kuralı
+│   ├── ozet.py               Bulgu puanlama ve şablon cümleler
+│   ├── konu_sozlugu.json     7 konu için anahtar kelimeler
+│   └── aksiyonlar.json       Konu → önerilen aksiyon
+├── olcum/
+│   ├── ince_ayar.py          BERTurk ince ayarı
+│   ├── test.csv              Eğitimde kullanılmayan test kümesi (git'e girmez)
+│   ├── konu_etiketli.csv     Elle etiketli konu kümesi (isteğe bağlı)
+│   └── sonuc.json            Ölçüm sonuçları
+├── testler/
+│   └── test_maskeleme.py     Telefon ve e-posta maskeleme testi
+├── data/
+│   ├── demo_yorumlar.csv     Üretilen temsilî veri
+│   ├── yorumlar.csv          Temizlenmiş, maskelenmiş yorumlar
+│   ├── analiz.csv            Duygu ve konu sonuçları
+│   ├── geri_bildirim.csv     Kullanıcı düzeltmeleri
+│   ├── aksiyon_gecmisi.json  "Yapıldı" işaretleri
+│   └── toplanan/             Trendyol önbelleği (tarihli CSV)
+├── models/berturk-nabiz/     İnce ayarlı model (git'e girmez)
+├── requirements.txt
+├── README.md
+└── CLAUDE.md
+```
+
+Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
+
+**Veri akışı:** CSV/Excel, demo verisi ya da Trendyol linki → `veri.py` (maskele, tekrarı ele) → `yorumlar.csv` → `analiz.py` → `analiz.csv` → pano, uyarı, ürün detayı, haftalık özet.
+
+## Alan kuralları
+
+**Duygu:** olumlu / olumsuz / nötr. `models/berturk-nabiz` varsa o kullanılır (temel model `dbmdz/bert-base-turkish-cased`, veri `maydogan/Turkish_SentimentAnalysis_TRSAv1`). Yoksa hazır model: `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased`. CUDA varsa ekran kartı, yoksa işlemci. Grup 32, en fazla 128 token.
+
+**Konu (7):** beden-kalıp, kumaş-kalite, renk-görünüm, paketleme, kargo-teslimat, fiyat-değer, satıcı iletişimi. Sözlükle bulunur; bir yorum birden fazla konuya girebilir, hiçbirine girmezse "diğer". Eşleşen kelime saklanır. Küçük harfe çevirmeden önce `İ→i`, `I→ı` dönüşümü yapılır; düz `lower()` Türkçede yanlış sonuç verir.
+
+**Olumsuz oran (her yerde aynı tanım):** Ürünün o dönemde o konuda olumsuz olan yorum sayısı / ürünün o dönemdeki tüm yorum sayısı. Örnek: 38 yorumun 11'i → %29.
+
+**Uyarı:** Son 7 günün olumsuz oranı, önceki 30 günün oranının 2 katını geçerse ve son 7 günde o konuda en az 5 yorum varsa. Geçmişi 30 günden kısa üründe karşılaştırma değeri, tüm ürünlerin o konudaki ortalamasıdır.
+
+**Haftalık özet:** En önemli 5 bulgu. Puan = olumsuz yorum sayısı × (bu haftaki oran / önceki 4 haftanın oranı), en az 3 yorum. Önceki oran 0 ise sıfıra bölme ayrıca ele alınır.
+
+**Düzeltmeler:** `geri_bildirim.csv` kaydı varsa her ekranda ve hesapta model sonucunun yerine geçer.
+
+**"Bugün":** Bilgisayarın tarihi değil, verideki en son yorum tarihidir. Böylece "son 7 gün" hesabı sunum günü de aynı sonucu verir.
+
+**Trendyol toplama:** İş planına göre yalnızca satıcının kendi ürünleri, günde bir kez. Yalnızca herkese açık yorumlar; istekler arası en az 2 saniye; ürün başına en fazla 300 yorum; mağaza başına en fazla 20 ürün; kullanıcı adı ve profil alınmaz. Site engellerse engeli aşmaya çalışma: Türkçe mesaj göster ve "Son toplanan veriyi kullan" düğmesini sun.
+
+**Dil modeli API'si:** İsteğe bağlı. `ANTHROPIC_API_KEY` yoksa şablon kullanılır ve uygulama eksiksiz çalışır. API'ye yalnızca maskelenmiş yorum ve hesaplanmış sayı gider.
+
+**Ölçüm hedefleri:** Duygu makro F1 ≥ 0,80; konu F1 ≥ 0,70; 5.000 yorum < 2 dakika.
+
+## Kapsam dışı (slaytta "sonraki sürüm")
+
+Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi e-postası. Hepsiburada yorumları demo verisi ve CSV/Excel ile gelir.
+
+## Ortam
+
+- Bilgisayardaki varsayılan Python 3.14. Plan 3.10–3.12 istiyor; sanal ortam kurulu olan 3.12 ile açılır: `py -3.12 -m venv .venv`
+- Ekran kartı: RTX 3050 Laptop, 4 GB. İnce ayarda fp16 ve küçük grup gerekir.
+- Çalıştırma (kurulumdan sonra): `.venv\Scripts\python -m streamlit run app.py`
+- CSV dosyaları `utf-8-sig` ile yazılır; Excel Türkçe karakterleri böyle doğru açar.
+
+## Çalışma biçimi
+
+- Plandaki adımlar sırayla yapılır; bir adım kontrol edilmeden sonrakine geçilmez.
+- Her adımın sonunda uygulama gerçekten çalıştırılır ve plandaki "Bitince kontrol et" maddesine bakılır.
+- Her adım kontrol edilip bitince commit atılır ve GitHub'a push yapılır (`origin/main`). Mesajlar Türkçedir.
+- Depo herkese açıktır: her commit'ten önce kişisel bilgi, anahtar, toplanan gerçek yorum ve büyük dosya olmadığına bakılır. Commit'lerde GitHub'ın gizli (noreply) e-postası kullanılır.
+- Büyük indirmeler (model, veri seti) ve uzun işler (eğitim) başlamadan önce kullanıcıya söylenir.
+
+| Gün | Adımlar |
+|---|---|
+| 21 Aralık | 0 tanıtım, 1 iskelet, 2 demo verisi |
+| 22 Aralık | 3 yükleme ve maskeleme, 3b Trendyol, 4 analiz; gece 4b ince ayar |
+| 23 Aralık | 5 pano, 6 uyarı ve ürün detayı |
+| 24 Aralık | 7 haftalık özet ve etki, 8 ölçüm, 9 cilalama |
+
+## Açık noktalar
+
+- **Keten Gömlek uyarısı:** İki planda da 2 günde 4 renk şikâyeti uyarı üretiyor, uyarı kuralı ise en az 5 yorum istiyor. Öneri: kuralı değiştirmeden demo verisine 27 Aralık'a kadar en az 5 renk şikâyeti koymak. Adım 2'den önce karar verilmeli.
+- **Karışık yorumlar:** "Kumaşı güzel ama kargo geç geldi" yorumu tek duygu alırsa kumaş da olumsuz sayılır. Öneri: yorumu "ama / fakat / ancak" ve noktalamadan bölüp duyguyu parça bazında bulmak. Adım 4'te karar verilmeli.
+- **Konu ölçümü:** İş planı 300, geliştirme planı 100 elle etiketli yorum diyor. Kaç yorum etiketlenirse sayfada o sayı yazılır.
+- **Canlı toplama:** İş planı yalnızca satıcının kendi ürünlerini kapsıyor; sahnede hangi ürün linkinin kullanılacağı belli değil.

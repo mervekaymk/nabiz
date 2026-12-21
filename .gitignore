@@ -1,0 +1,21 @@
+# Sanal ortam ve Python geçici dosyaları
+.venv/
+__pycache__/
+*.pyc
+
+# Büyük model dosyaları
+models/
+
+# Uygulama çalışırken oluşan veriler (temsilî demo verisi hariç)
+data/*
+!data/demo_yorumlar.csv
+
+# Başkasının veri setinden ayrılan test kümesi (ince_ayar.py yeniden üretir)
+olcum/test.csv
+
+# Gizli anahtarlar
+.env
+.streamlit/secrets.toml
+
+# Plan belgeleri (kişisel bilgi içerebilir)
+*.pdf
