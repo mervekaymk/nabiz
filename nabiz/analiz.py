@@ -31,6 +31,7 @@ HAZIR_MODEL = "incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased
 GRUP = 32         # modele aynı anda verilen metin sayısı
 EN_FAZLA_TOKEN = 128
 DIGER = "diğer"
+KURAL = 2  # yorumlari_coz içindeki kural değişirse bir artır
 
 
 # ---------- Konu ----------
@@ -95,9 +96,9 @@ ETIKETLER = {
 }
 
 
-def duygu_bul(metinler, ilerleme=None):
+def duygu_bul(metinler, ilerleme=None, ad=None):
     """Her metin için (duygu, skor) döndürür. ilerleme: 0-1 arası oran alan fonksiyon."""
-    model = modeli_yukle(model_adi())
+    model = modeli_yukle(ad or model_adi())
     # Benzer uzunluktakiler aynı gruba düşsün diye sırala; işlem belirgin hızlanır.
     sirali = sorted(set(metinler), key=len)
     sonuclar = {}
@@ -124,6 +125,10 @@ def yorumlari_coz(metinler, ilerleme=None):
         duygu, skor = duygular[metin]
         eslesen = konu_bul(metin)
         olumsuz = {konu for p, konular in liste if konular and duygular[p][0] == "olumsuz" for konu in konular}
+        # Yorumun geneli olumluysa tek bir parçaya bakıp şikâyet saymıyoruz: "Terletmiyor, bayıldım"
+        # cümlesindeki "terletmiyor" gibi parçalar yanlışlıkla olumsuz görünebiliyor.
+        if duygu == "olumlu":
+            olumsuz = set()
         if not eslesen and duygu == "olumsuz":
             olumsuz = {DIGER}
         satirlar.append({
@@ -137,22 +142,30 @@ def yorumlari_coz(metinler, ilerleme=None):
 
 
 def surum():
-    """Model ya da sözlük değişince değişen kısa kod; eski sonuçların yenilenmesini sağlar."""
-    return hashlib.sha1((model_adi() + SOZLUK_DOSYASI.read_text(encoding="utf-8")).encode()).hexdigest()[:8]
+    """Model, sözlük ya da kural değişince değişen kısa kod; eski sonuçlar böylece yenilenir."""
+    model = INCE_AYARLI_MODEL / "model.safetensors"
+    egitim_zamani = int(model.stat().st_mtime) if model.exists() else ""
+    icerik = f"{KURAL}{model_adi()}{egitim_zamani}{SOZLUK_DOSYASI.read_text(encoding='utf-8')}"
+    return hashlib.sha1(icerik.encode("utf-8")).hexdigest()[:8]
 
 
 def analizi_oku():
-    """Kayıtlı analiz sonuçlarını döndürür; yoksa None."""
+    """Kayıtlı ve güncel analiz sonuçlarını döndürür; yoksa None.
+
+    Model ya da sözlük değiştiyse eski sonuçlar yok sayılır; yorumlar yeniden analiz edilir.
+    """
     if not ANALIZ_DOSYASI.exists():
         return None
-    return pd.read_csv(ANALIZ_DOSYASI, keep_default_na=False)
+    tablo = pd.read_csv(ANALIZ_DOSYASI, keep_default_na=False, dtype={"surum": str})
+    tablo = tablo[tablo["surum"] == surum()]
+    return None if tablo.empty else tablo
 
 
 def analiz_et(yorumlar, ilerleme=None):
     """Yeni yorumları analiz edip kaydeder. (bütün sonuçlar, yeni analiz edilen sayısı) döndürür."""
     kayitli = analizi_oku()
     if kayitli is not None:
-        kayitli = kayitli[(kayitli["surum"] == surum()) & kayitli["yorum_id"].isin(yorumlar["yorum_id"])]
+        kayitli = kayitli[kayitli["yorum_id"].isin(yorumlar["yorum_id"])]
         yeni = yorumlar[~yorumlar["yorum_id"].isin(kayitli["yorum_id"])]
     else:
         yeni = yorumlar
