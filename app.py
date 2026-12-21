@@ -95,7 +95,7 @@ def yukleme_raporu():
     kutular = st.columns(3)
     kutular[0].metric("Yüklenen yorum", rapor["okunan"])
     kutular[1].metric("Elenen tekrar", rapor["tekrar"])
-    kutular[2].metric("Maskelenen telefon ve e-posta", rapor["maskelenen"])
+    kutular[2].metric("Maskelenen alan", rapor["maskelenen"], help="Yorumların içindeki telefon ve e-postalar")
 
     if rapor["gecersiz"]:
         st.warning(f"{rapor['gecersiz']} satır atlandı: metni boş, tarihi ya da puanı okunamadı.")
