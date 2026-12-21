@@ -82,7 +82,7 @@ alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.
 | Yol | İçerik |
 |---|---|
 | `app.py` | Ana sayfa ve menü |
-| `pages/` | Pano, Ürün Detayı, Haftalık Özet, Ölçüm sayfaları |
+| `sayfalar/` | Pano, Ürün Detayı, Haftalık Özet, Ölçüm sayfaları |
 | `nabiz/` | Bütün hesaplar: veri temizleme, analiz, uyarı, özet |
 | `testler/` | Kontrol betikleri |
 | `data/` | CSV ve JSON dosyaları (veritabanı yok) |

@@ -27,7 +27,7 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 nabiz/
 ├── .streamlit/config.toml    Streamlit ayarları
 ├── app.py                    Ana sayfa: veri yükleme, linkten toplama, "Analiz et"
-├── pages/
+├── sayfalar/                Adı bilerek "pages" değil: Streamlit o adla kendi menüsünü gösterir
 │   ├── 1_Pano.py             Uyarı şeridi, 4 kutu, ısı haritası, haftalık grafik, yorum listesi
 │   ├── 2_Urun_Detayi.py      Konu dağılımı, kaynak yorumlar, "Sınıflandırma yanlış"
 │   ├── 3_Haftalik_Ozet.py    5 bulgu, aksiyonlar, etki grafiği, e-posta önizlemesi
@@ -38,6 +38,7 @@ nabiz/
 │   ├── demo_cumleler.json    Demo yorumlarının cümle parçaları
 │   ├── toplayici.py          Trendyol linkinden yorum toplama
 │   ├── analiz.py             Duygu modeli + konu sözlüğü
+│   ├── hesap.py              Bütün ekranların ortak sayıları (oran, dönem, haftalık seri)
 │   ├── uyari.py              Ani artış kuralı
 │   ├── ozet.py               Bulgu puanlama ve şablon cümleler
 │   ├── konu_sozlugu.json     7 konu için anahtar kelimeler
@@ -51,7 +52,8 @@ nabiz/
 │   ├── test_analiz.py        Konu bulma ve yorum bölme testi
 │   ├── test_demo_veri.py     Demo verisi planlanan hikâyeyi taşıyor mu?
 │   ├── test_maskeleme.py     Telefon ve e-posta maskeleme testi
-│   └── test_toplayici.py     Toplayıcının internetsiz testi
+│   ├── test_toplayici.py     Toplayıcının internetsiz testi
+│   └── test_uyari.py         Oran hesabı ve uyarı kuralı testi
 ├── data/
 │   ├── demo_yorumlar.csv     Üretilen temsilî veri
 │   ├── yorumlar.csv          Temizlenmiş, maskelenmiş yorumlar

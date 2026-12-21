@@ -1,7 +1,7 @@
 """Nabız - başlangıç dosyası ve ana sayfa.
 
 Uygulama buradan başlar: streamlit run app.py
-Dosyanın sonundaki menü, pages/ klasöründeki sayfaları Türkçe adlarıyla listeler.
+Dosyanın sonundaki menü, sayfalar/ klasöründeki sayfaları Türkçe adlarıyla listeler.
 """
 
 import time
@@ -17,6 +17,8 @@ st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
 # bu yüzden asıl yazıyı gizleyip yerine Türkçesini yazdırıyoruz.
 st.html("""
 <style>
+/* Sayfanın üstündeki geniş boşluğu azalt */
+[data-testid="stMainBlockContainer"] { padding: 3rem 2.5rem; }
 [data-testid="stFileUploaderDropzone"] [data-testid="stBaseButton-secondary"] p { font-size: 0; }
 [data-testid="stFileUploaderDropzone"] [data-testid="stBaseButton-secondary"] p::after {
     content: "Dosya seç"; font-size: 1rem;
@@ -252,12 +254,13 @@ def ana_sayfa():
 
 
 # Soldaki menü. Dosya adlarında Türkçe harf kullanmıyoruz (Windows'ta sorun
-# çıkarabilir); ekranda görünecek adları burada veriyoruz.
+# çıkarabilir); ekranda görünecek adları burada veriyoruz. Klasörün adı "pages" değil,
+# çünkü Streamlit o adı görünce bu menü yerine dosya adlarını listeleyebiliyor.
 menu = st.navigation([
     st.Page(ana_sayfa, title="Ana Sayfa", default=True),
-    st.Page("pages/1_Pano.py", title="Pano"),
-    st.Page("pages/2_Urun_Detayi.py", title="Ürün Detayı"),
-    st.Page("pages/3_Haftalik_Ozet.py", title="Haftalık Özet"),
-    st.Page("pages/4_Olcum.py", title="Ölçüm"),
+    st.Page("sayfalar/1_Pano.py", title="Pano"),
+    st.Page("sayfalar/2_Urun_Detayi.py", title="Ürün Detayı"),
+    st.Page("sayfalar/3_Haftalik_Ozet.py", title="Haftalık Özet"),
+    st.Page("sayfalar/4_Olcum.py", title="Ölçüm"),
 ])
 menu.run()
