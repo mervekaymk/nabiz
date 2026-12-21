@@ -1,0 +1,423 @@
+{
+  "aciklama": "Demo yorumlarının cümle parçaları. Hepsi uydurmadır; gerçek müşteri yorumu değildir.",
+  "urun_olumlu": {
+    "Saten Elbise Siyah": [
+      "Elbise çok şık duruyor, düğünde giydim herkes sordu.",
+      "Kumaşı kaygan ve kaliteli, ucuz durmuyor.",
+      "Siyahı tam siyah, parlaklığı da abartılı değil.",
+      "Boyu tam istediğim gibi, diz altında bitiyor.",
+      "Dikişleri düzgün, iç göstermiyor.",
+      "Davet için aldım, çok zarif bir elbise.",
+      "Üzerimde çok hoş durdu, bayıldım.",
+      "Saten olmasına rağmen hemen kırışmadı.",
+      "Topukluyla da sporla da kombinledim, ikisi de oldu.",
+      "Fotoğrafta nasılsa aynısı geldi.",
+      "Askıları ayarlanabiliyor, çok rahat ettim.",
+      "Mezuniyet için almıştım, iyi ki almışım.",
+      "Yemeğe giderken giydim, iltifat aldım.",
+      "Dökümlü duruyor, göbeği belli etmiyor.",
+      "Nişanda giydim, fotoğraflarda harika çıktı.",
+      "Yırtmacı tam kararında.",
+      "Sade ama iddialı bir elbise.",
+      "Eşim çok beğendi.",
+      "Üstüne blazer attım, ofise de gitti.",
+      "İnce askıları omuzdan düşmüyor."
+    ],
+    "Pamuk Nevresim Takımı": [
+      "Kumaşı yumuşacık, terletmiyor.",
+      "Yıkadım, ne çekti ne soldu.",
+      "Rengi odama çok yakıştı.",
+      "Pamuklu olduğu dokununca belli oluyor.",
+      "Yorganıma tam oldu, ölçüleri doğru.",
+      "Fermuarı sağlam, dikişleri temiz.",
+      "Çift kişilik aldım, yastık kılıfları da çok güzel.",
+      "Deseni fotoğraftakinden bile hoş.",
+      "Ütü istemiyor desem yeridir.",
+      "Annem çok beğendi, ona da bir tane söyledim.",
+      "Uyurken hışırdamıyor, çok rahat.",
+      "Çeyiz için aldım, gönül rahatlığıyla koydum.",
+      "Üçüncü takımım, hepsi hâlâ ilk günkü gibi.",
+      "Kaç yıldır arıyordum böylesini.",
+      "Yatak odam yenilendi resmen.",
+      "Çarşafın lastiği sıkı, kaymıyor.",
+      "Mis gibi pamuk, sabaha kadar deliksiz uyudum.",
+      "Baskısı net, desende kayma yok.",
+      "Kızımın odası için aldım, çok sevdi.",
+      "Hem yazın hem kışın kullanılır."
+    ],
+    "Keten Gömlek Beyaz": [
+      "Yazlık tam aradığım gömlek, ince ve ferah.",
+      "Kumaşı kaliteli, içini göstermiyor.",
+      "Ofiste rahatlıkla giyiyorum.",
+      "Dikişleri düzgün, düğmeleri sağlam.",
+      "Bol kesim sevenlere tavsiye ederim.",
+      "Kotla çok güzel oldu."
+    ],
+    "Yüksek Bel Spor Tayt": [
+      "Squat yaparken içini göstermiyor.",
+      "Beli kaymıyor, sporda çok rahat.",
+      "Toparlıyor ama sıkmıyor.",
+      "Kumaşı esnek ve terletmiyor.",
+      "Pilateste giyiyorum, çok memnunum.",
+      "Yıkadıktan sonra formunu korudu.",
+      "Cebi telefon sığacak kadar geniş, çok kullanışlı.",
+      "Günlük hayatta da giyiyorum, o kadar rahat.",
+      "Siyahı solmadı, üç kere yıkadım.",
+      "İkinciyi de sipariş ettim.",
+      "Koşuda aşağı kaymıyor, tam istediğim gibi.",
+      "Dikiş yerleri rahatsız etmiyor.",
+      "Yogada rahat hareket ediyorum.",
+      "Arkadaşım tavsiye etmişti, haklıymış.",
+      "Karnı güzel topluyor.",
+      "Salonda herkes markasını soruyor.",
+      "Koşu bandında test ettim, geçer not aldı.",
+      "Pahalı markalardan farkı yok.",
+      "Dizi iz yapmadı, çabuk kuruyor.",
+      "Hamileyken bile giydim, belini kıvırdım oldu."
+    ],
+    "Örme Hırka": [
+      "Yumuşacık, hiç kaşındırmıyor.",
+      "Tam mevsimlik, üstümden çıkarmıyorum.",
+      "Rengi çok tatlı, her şeye uyuyor.",
+      "Örgüsü sık, ince ama sıcak tutuyor.",
+      "Salaş duruyor, çok sevdim.",
+      "Ofiste sandalyede asılı duruyor, her gün giyiyorum.",
+      "Düğmeleri şık, kalitesiz durmuyor.",
+      "Kız kardeşime aldım, elinden alamıyoruz.",
+      "Yıkadım, tüylenme olmadı.",
+      "Boyu kalçayı kapatıyor, tam istediğim.",
+      "Fotoğraftaki renkle birebir aynı.",
+      "Kışın mont içine de rahat oluyor.",
+      "Çay içerken balkonda giyiyorum, tam ev hırkası.",
+      "Elbise üstüne de gidiyor.",
+      "Cepleri derin, çok pratik.",
+      "Hafif ama üşütmüyor.",
+      "Anneme aldım, her yere onunla gidiyor.",
+      "Omuzları güzel oturuyor.",
+      "Örgüsünde kaçık yok, temiz iş.",
+      "Bej rengini aldım, siyahını da alacağım."
+    ],
+    "Kadife Yastık Kılıfı": [
+      "Kadifesi çok yumuşak, dokunmaya doyamıyorum.",
+      "Koltuğun havasını değiştirdi.",
+      "Rengi canlı, salonuma çok yakıştı.",
+      "Fermuarı gizli, çok düzgün dikilmiş.",
+      "Kırlentlerime tam oldu.",
+      "Dört tane aldım, hepsi aynı kalitede.",
+      "Yıkadım, rengi atmadı.",
+      "Kedi tüyü tutmuyor, benim için en önemlisi buydu.",
+      "Pahalı mağazalardakilerden farkı yok.",
+      "Göz alıcı bir parlaklığı var.",
+      "Ev hediyesi olarak götürdüm, çok beğenildi.",
+      "Dokusu kalın ve tok.",
+      "Gri koltukla çok iyi gitti.",
+      "Dikiş payı bol, sökülecek gibi değil.",
+      "Işıkta tonu değişiyor, çok hoş.",
+      "Salona girenler hemen fark ediyor.",
+      "İki farklı renk aldım, yan yana harika.",
+      "Balkon minderleri için de aldım.",
+      "Kılıfı takıp çıkarmak kolay.",
+      "Çocuklar üstünde tepiniyor, hâlâ yeni gibi."
+    ],
+    "Basic Tişört": [
+      "Kumaşı tok, içini göstermiyor.",
+      "Her renginden aldım, dolabın kurtarıcısı.",
+      "Yakası yıkayınca bollaşmadı.",
+      "Pamuklu, cildi rahatsız etmiyor.",
+      "Tam oldu, normal bedeninizi alın.",
+      "Pantolonun içine sokunca toplanmıyor.",
+      "Günlük kullanım için ideal.",
+      "Oğlum da ben de giyiyoruz, çok rahat.",
+      "Beyazı sararmadı.",
+      "Düz ve sade, tam aradığım tişört.",
+      "Yazın terletmedi.",
+      "Üçüncü alışım, kalitesi hiç değişmedi.",
+      "İş yerinde üniforma gibi giyiyorum.",
+      "Ceketin altına çok yakışıyor.",
+      "Kolları tam boyunda.",
+      "Ütülemeden giyiyorum.",
+      "Beşli aldım, bir sene idare eder.",
+      "Baskısız düz tişört bulmak zordu, sonunda buldum.",
+      "Spora da gidiyorum bununla.",
+      "Eşime aldım, bir tane daha istedi."
+    ],
+    "Pike Takımı": [
+      "Yazlık için ideal, ince ve hafif.",
+      "Dokusu çok hoş, nefes alıyor.",
+      "Misafir odasına aldım, çok şık durdu.",
+      "Yıkadıkça yumuşadı.",
+      "Çift kişilik yatağa bol bol yetiyor.",
+      "Rengi pastel, odaya ferahlık kattı.",
+      "Kenar dikişleri çok temiz.",
+      "Klimalı odada üşütmüyor, tam kararında.",
+      "Çabuk kuruyor, yazlıkta çok işimize yaradı.",
+      "Çarşafı da kaliteli çıktı.",
+      "Desenleri zarif, göz yormuyor.",
+      "Kayınvalideme hediye aldım, bayıldı.",
+      "Bebek odası için aldım, yumuşacık.",
+      "Yazlıkta herkes yerini sordu.",
+      "Koltuk örtüsü olarak bile kullanıyorum.",
+      "Katlayınca az yer kaplıyor.",
+      "Tek kişilik aldım, ölçüsü tam.",
+      "Waffle dokusunu çok sevdim.",
+      "Öğle uykusuna birebir.",
+      "Oğlum başka pike istemiyor artık."
+    ]
+  },
+  "ortak_olumlu": [
+    "Kargo iki günde geldi.",
+    "Ertesi gün elimdeydi, çok hızlı.",
+    "Kargo beklediğimden erken geldi.",
+    "Paketleme özenliydi.",
+    "Çok güzel paketlenmişti, küçük bir not bile vardı.",
+    "Kutusu sağlam geldi.",
+    "Fiyatına göre çok iyi.",
+    "Bu fiyata bu kalite bulunmaz.",
+    "İndirimde aldım, parasının hakkını veriyor.",
+    "Satıcı sorularıma hemen cevap verdi.",
+    "Satıcı çok ilgiliydi, teşekkür ederim.",
+    "Mağaza güvenilir, daha önce de almıştım.",
+    "Kargocu çok kibardı.",
+    "Aynı gün kargoya verildi.",
+    "Hediye paketi istedim, çok şık yapmışlar.",
+    "Fiyat performans ürünü.",
+    "Mağazadakinin yarı fiyatına aldım.",
+    "Satıcı ölçü konusunda yardımcı oldu.",
+    "Paket tertemiz geldi.",
+    "Kuponla çok uyguna geldi."
+  ],
+  "genel_olumlu": [
+    "Çok beğendim.",
+    "Tavsiye ederim.",
+    "Gönül rahatlığıyla alabilirsiniz.",
+    "Herkese tavsiye ederim.",
+    "Çok memnun kaldım.",
+    "Bayıldım, çok güzel.",
+    "Teşekkürler.",
+    "Yine alırım.",
+    "Beklediğimden iyi çıktı.",
+    "Düşünmeden alın.",
+    "Tam istediğim gibi.",
+    "Elinize sağlık.",
+    "İyi ki almışım.",
+    "Hiç pişman olmadım.",
+    "Beş yıldızı hak ediyor.",
+    "Yorumlara güvenip aldım, doğruymuş.",
+    "Ailecek beğendik.",
+    "Eksiksiz ve sorunsuz.",
+    "Favorim oldu.",
+    "Kesinlikle alın."
+  ],
+  "notr": {
+    "Kadın Giyim": [
+      "İdare eder, günlük giyilir.",
+      "Ne iyi ne kötü, ortalama bir ürün.",
+      "Henüz giymedim, giyince tekrar yazarım.",
+      "Fena değil ama çok da bir özelliği yok.",
+      "Hediye aldım, nasıl olduğunu bilmiyorum.",
+      "Fotoğraftaki manken daha uzun, bende farklı durdu.",
+      "Normal bir ürün, beklentinizi yüksek tutmayın.",
+      "Şimdilik bir sorun yok, yıkayınca göreceğiz.",
+      "Orta kalite diyebilirim.",
+      "Kararsız kaldım, belki değiştiririm.",
+      "Bir kere giydim, eh işte.",
+      "Standart bir ürün."
+    ],
+    "Ev Tekstili": [
+      "İdare eder, günlük kullanılır.",
+      "Ne iyi ne kötü, ortalama bir ürün.",
+      "Henüz kullanmadım, kullanınca tekrar yazarım.",
+      "Fena değil ama çok da bir özelliği yok.",
+      "Hediye aldım, nasıl olduğunu bilmiyorum.",
+      "Normal bir ürün, beklentinizi yüksek tutmayın.",
+      "Şimdilik bir sorun yok, yıkayınca göreceğiz.",
+      "Orta kalite diyebilirim.",
+      "Yazlık eve aldım, orada iş görür.",
+      "Kararsız kaldım, belki değiştiririm.",
+      "Eh işte, daha iyisi de var daha kötüsü de.",
+      "Standart bir ürün."
+    ]
+  },
+  "karisik_baslangic": {
+    "Kadın Giyim": [
+      "Kumaşı güzel",
+      "Duruşu hoş",
+      "Rengini sevdim",
+      "Modeli çok şık",
+      "Fiyatı uygun",
+      "Dikişi düzgün"
+    ],
+    "Ev Tekstili": [
+      "Kumaşı güzel",
+      "Deseni hoş",
+      "Yumuşacık bir ürün",
+      "Rengini sevdim",
+      "Fiyatı uygun",
+      "Kalitesi iyi"
+    ]
+  },
+  "sikayet": {
+    "beden": {
+      "Saten Elbise Siyah": [
+        "Kalıbı dar, bir beden büyük alın.",
+        "Göğüs kısmı çok dar, fermuarı kapanmadı.",
+        "Her zaman 38 giyerim, bu bana dar geldi.",
+        "Kalıbı çok dar, nefes alamadım resmen.",
+        "Beden tablosuna göre aldım, yine de küçük geldi.",
+        "Kalçadan oturmadı, kalıbı dar.",
+        "M aldım S gibi, bir beden büyük söyleyin.",
+        "Sırtı dar, kolumu kaldıramıyorum.",
+        "Kalıbı dar geldi, iade ediyorum.",
+        "Bedenler küçük, normal bedeninizi almayın.",
+        "Belden çok dar, oturunca sıkıyor.",
+        "Kendi bedenimi aldım, içine giremedim.",
+        "Kalıp çok dar kesilmiş, büyük beden bile olmadı.",
+        "Omuzları dar, dikişi patlayacak gibi."
+      ],
+      "Yüksek Bel Spor Tayt": [
+        "Beden tablosu yanlış, M aldım çocuk bedeni geldi.",
+        "Kalıbı küçük, bacağımdan geçmedi.",
+        "Çok dar, beli iz yaptı.",
+        "Bir beden küçük geliyor, büyük alın.",
+        "L aldım yine de dar geldi.",
+        "Beden tablosuna güvenmeyin, bana olmadı.",
+        "Beli o kadar dar ki sporda duramadım.",
+        "Kalıbı çok küçük, iade ettim.",
+        "Normal bedenim S, bu üstüme girmedi.",
+        "Boyu kısa, bileğe gelmiyor, bedeni de küçük.",
+        "Tablodaki ölçüyle gelen beden aynı değil.",
+        "Bedeni küçük kalıp, iki beden büyük almak lazım.",
+        "Baldırdan dar, dolaşımı kesti.",
+        "38 bedenim, M bana küçük geldi."
+      ],
+      "diger": [
+        "Kolları kısa geldi, bedeni küçük.",
+        "Bana büyük geldi, kalıbı çok bol.",
+        "Bedeni tutmadı, değişim yapacağım."
+      ]
+    },
+    "kumas": {
+      "Kadın Giyim": [
+        "İki yıkamada tüylendi.",
+        "Kumaşı çok ince, beklediğim kalite değil.",
+        "Yıkayınca çekti, giyilmez oldu.",
+        "Dikişi ilk günden söküldü.",
+        "Kumaşı naylon gibi, terletiyor.",
+        "Kalitesiz, ipleri sarkıyor."
+      ],
+      "Ev Tekstili": [
+        "İlk yıkamada tüylendi.",
+        "Kumaşı sert ve kalitesiz.",
+        "Yıkayınca çekti, artık olmuyor.",
+        "Dikişi söküldü, fermuarı bozuk geldi.",
+        "Kumaşı çok ince, arkası görünüyor.",
+        "Pamuk dediler ama polyester gibi, terletiyor."
+      ]
+    },
+    "renk": {
+      "Keten Gömlek Beyaz": [
+        "Rengi fotoğraftakinden farklı, beyaz değil krem geldi.",
+        "Beyaz diye aldım, sarımsı bir renk çıktı.",
+        "Fotoğraftaki renkle alakası yok, kırık beyaz geldi.",
+        "Renk görseldekinden çok farklı, hayal kırıklığı.",
+        "Ekranda bembeyaz görünüyordu, gelen ürün bej.",
+        "Rengi fotoğraftaki gibi değil, iade edeceğim."
+      ],
+      "diger": [
+        "Rengi fotoğraftakinden koyu geldi.",
+        "Rengi ilk yıkamada soldu.",
+        "Görseldeki renkle gelen aynı değil.",
+        "Rengi soluk, fotoğrafta daha canlıydı."
+      ]
+    },
+    "paket": {
+      "diger": [
+        "Paket ezik geldi, kutusu parçalanmıştı.",
+        "Paketi yırtılmış, ürün tozlanmış geldi.",
+        "Poşet yırtık geldi, nevresim lekeliydi.",
+        "Kutu ezilmiş, içindekiler buruş buruş.",
+        "Ambalajı açılmış hâlde elime ulaştı.",
+        "Paketleme çok kötü, köşeleri ezik ve yırtıktı.",
+        "Hediye alacaktım, ezik kutuyla veremedim.",
+        "İncecik poşete koymuşlar, yırtılmış.",
+        "Paket ıslak ve yırtık geldi, yeniden yıkamak zorunda kaldım.",
+        "Kutusu ezilmişti, biraz daha özenli paketleyin."
+      ]
+    },
+    "kargo": {
+      "diger": [
+        "Kargo çok geç geldi.",
+        "On gün bekledim, kargo hâlâ yoldaydı.",
+        "Kargo bir hafta gecikti, kimse bilgi vermedi.",
+        "Kargocu eve gelmeden şubeye bırakmış.",
+        "Teslimat söylenen günden beş gün sonra yapıldı.",
+        "Kargo yüzünden hediyeyi yetiştiremedim.",
+        "Kargo takibi günlerce güncellenmedi.",
+        "Geç kargolandı, siparişi neredeyse iptal ediyordum.",
+        "Teslimat çok yavaş."
+      ]
+    },
+    "fiyat": {
+      "diger": [
+        "Bu fiyata değmez.",
+        "Aldıktan iki gün sonra fiyatı düştü, sinir oldum.",
+        "Fiyatı kalitesine göre pahalı."
+      ]
+    },
+    "satici": {
+      "diger": [
+        "Satıcıya üç kere yazdım, cevap vermedi.",
+        "Eksik parça geldi, satıcı ilgilenmedi.",
+        "Satıcı soruma cevap bile yazmadı."
+      ]
+    }
+  },
+  "sikayet_kapanis": [
+    "Hayal kırıklığı oldu.",
+    "İade ettim.",
+    "Hiç memnun kalmadım.",
+    "Bir daha almam.",
+    "Dikkat edin.",
+    "Tavsiye etmiyorum.",
+    "Yazık oldu.",
+    "Düzeltilmesi lazım.",
+    "Üzüldüm açıkçası."
+  ],
+  "iletisimli": [
+    {
+      "urun": "Pamuk Nevresim Takımı",
+      "tarih": "2026-12-22",
+      "puan": 2,
+      "sikayet": "paket",
+      "metin": "Paketi yırtık geldi, satıcı beni arasın lütfen: 0500 000 00 12"
+    },
+    {
+      "urun": "Saten Elbise Siyah",
+      "tarih": "2026-12-23",
+      "puan": 2,
+      "sikayet": "beden",
+      "metin": "Kalıbı dar geldi, değişim istiyorum. Bana ayse.ornek@example.com adresinden yazın."
+    },
+    {
+      "urun": "Örme Hırka",
+      "tarih": "2026-12-10",
+      "puan": 5,
+      "sikayet": "",
+      "metin": "Çok beğendim, toptan almak istiyorum, numaram +90 500 000 00 34"
+    },
+    {
+      "urun": "Kadife Yastık Kılıfı",
+      "tarih": "2026-12-05",
+      "puan": 5,
+      "sikayet": "",
+      "metin": "Rengi harika, farklı ölçü yapıyorsanız yazın: ev.ornek@example.com"
+    },
+    {
+      "urun": "Pike Takımı",
+      "tarih": "2026-11-19",
+      "puan": 3,
+      "sikayet": "",
+      "metin": "Henüz kullanmadım, fatura gelmedi, 05000000056 numaradan ulaşabilirsiniz."
+    }
+  ]
+}

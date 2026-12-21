@@ -33,7 +33,8 @@ nabiz/
 │   └── 4_Olcum.py            Hedef ve gerçek sonuç yan yana
 ├── nabiz/                    Hesaplama paketi (Streamlit kodu içermez)
 │   ├── veri.py               Yükleme, sütun eşleştirme, maskeleme, tekrar eleme
-│   ├── demo_veri.py          Sabit tohumlu temsilî veri üreticisi
+│   ├── demo_veri.py          Sabit tohumlu temsilî veri üreticisi (hikâye PLAN tablosunda)
+│   ├── demo_cumleler.json    Demo yorumlarının cümle parçaları
 │   ├── toplayici.py          Trendyol linkinden yorum toplama
 │   ├── analiz.py             Duygu modeli + konu sözlüğü
 │   ├── uyari.py              Ani artış kuralı
@@ -46,6 +47,7 @@ nabiz/
 │   ├── konu_etiketli.csv     Elle etiketli konu kümesi (isteğe bağlı)
 │   └── sonuc.json            Ölçüm sonuçları
 ├── testler/
+│   ├── test_demo_veri.py     Demo verisi planlanan hikâyeyi taşıyor mu?
 │   └── test_maskeleme.py     Telefon ve e-posta maskeleme testi
 ├── data/
 │   ├── demo_yorumlar.csv     Üretilen temsilî veri
@@ -75,6 +77,8 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 **Uyarı:** Son 7 günün olumsuz oranı, önceki 30 günün oranının 2 katını geçerse ve son 7 günde o konuda en az 5 yorum varsa. Geçmişi 30 günden kısa üründe karşılaştırma değeri, tüm ürünlerin o konudaki ortalamasıdır.
 
 **Haftalık özet:** En önemli 5 bulgu. Puan = olumsuz yorum sayısı × (bu haftaki oran / önceki 4 haftanın oranı), en az 3 yorum. Önceki oran 0 ise sıfıra bölme ayrıca ele alınır.
+
+**Demo verisi:** 2 Kasım - 27 Aralık 2026, 703 yorum; 6'sı tekrar elemeyi göstermek için bilerek kopyalanmıştır. Tekrar = aynı ürün + tarih + metin. Uyarı kuralı gerçek etiketlerle tam 3 uyarı verir: saten × beden, nevresim × paketleme, keten gömlek × renk (ilk 2 günde 4, 27 Aralık'a kadar 6 şikâyet).
 
 **Düzeltmeler:** `geri_bildirim.csv` kaydı varsa her ekranda ve hesapta model sonucunun yerine geçer.
 
@@ -114,7 +118,6 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 ## Açık noktalar
 
-- **Keten Gömlek uyarısı:** İki planda da 2 günde 4 renk şikâyeti uyarı üretiyor, uyarı kuralı ise en az 5 yorum istiyor. Öneri: kuralı değiştirmeden demo verisine 27 Aralık'a kadar en az 5 renk şikâyeti koymak. Adım 2'den önce karar verilmeli.
 - **Karışık yorumlar:** "Kumaşı güzel ama kargo geç geldi" yorumu tek duygu alırsa kumaş da olumsuz sayılır. Öneri: yorumu "ama / fakat / ancak" ve noktalamadan bölüp duyguyu parça bazında bulmak. Adım 4'te karar verilmeli.
 - **Konu ölçümü:** İş planı 300, geliştirme planı 100 elle etiketli yorum diyor. Kaç yorum etiketlenirse sayfada o sayı yazılır.
 - **Canlı toplama:** İş planı yalnızca satıcının kendi ürünlerini kapsıyor; sahnede hangi ürün linkinin kullanılacağı belli değil.

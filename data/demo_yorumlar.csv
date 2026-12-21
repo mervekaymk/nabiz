@@ -1,0 +1,704 @@
+﻿yorum_id,pazaryeri,urun_id,urun_adi,kategori,tarih,puan,yorum_metni,kullanici_adi
+Y0001,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-02,5,"Dikişleri düzgün, iç göstermiyor. Mağaza güvenilir, daha önce de almıştım. Kesinlikle alın.",İ*** G***
+Y0002,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-02,5,"yemeğe giderken giydim, iltifat aldım. Bu fiyata bu kalite bulunmaz.",O*** Ö***
+Y0003,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-02,5,İnce askıları omuzdan düşmüyor.,M*** T***
+Y0004,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-02,5,"üzerimde çok hoş durdu, bayıldım. Aynı gün kargoya verildi. Çok beğendim. ❤️",B*** E***
+Y0005,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-02,5,"Çift kişilik aldım, yastık kılıfları da çok güzel. Kuponla çok uyguna geldi.",G*** O***
+Y0006,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-02,5,ütü istemiyor desem yeridir. Tam istediğim gibi. 👍,Ö*** İ***
+Y0007,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-02,4,"Çocuklar üstünde tepiniyor, hâlâ yeni gibi.",L*** Ü***
+Y0008,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-02,5,"Kumaşı tok, içini göstermiyor. Bu fiyata bu kalite bulunmaz.",N*** P***
+Y0009,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-02,4,Yazın terletmedi. Favorim oldu.,İ*** E***
+Y0010,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-03,5,"topukluyla da sporla da kombinledim, ikisi de oldu.",İ*** M***
+Y0011,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-03,1,Kargo takibi günlerce güncellenmedi. İade ettim.,D*** Ü***
+Y0012,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-03,5,salonda herkes markasını soruyor. Kuponla çok uyguna geldi. ❤️,D*** M***
+Y0013,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-03,5,Squat yaparken içini göstermiyor. Mağazadakinin yarı fiyatına aldım. Tavsiye ederim,R*** B***
+Y0014,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-03,5,"cebi telefon sığacak kadar geniş, çok kullanışlı. Elinize sağlık.",Ş*** Ç***
+Y0015,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-03,4,"Örgüsünde kaçık yok, temiz iş. Kargo iki günde geldi",E*** F***
+Y0016,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-03,4,Salona girenler hemen fark ediyor 👏,Ş*** B***
+Y0017,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-03,4,"dört tane aldım, hepsi aynı kalitede",H*** U***
+Y0018,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-03,5,"Kırlentlerime tam oldu. Ertesi gün elimdeydi, çok hızlı",Ö*** K***
+Y0019,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-03,5,Satıcı ölçü konusunda yardımcı oldu.,V*** L***
+Y0020,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-03,5,"Oğlum da ben de giyiyoruz, cok rahat. Çok guzel paketlenmişti, küçük bir not bile vardı. Tavsiye ederim.",H*** P***
+Y0021,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-03,4,Spora da gidiyorum bununla. Düşünmeden alın.,T*** Ş***
+Y0022,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-03,5,günlük kullanım için ideal. 😍,S*** G***
+Y0023,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-03,3,"Ne iyi ne kötü, ortalama bir ürün",F*** İ***
+Y0024,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-03,5,Pantolonun içine sokunca toplanmıyor. Herkese tavsiye ederim.,G*** O***
+Y0025,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-03,1,"Eksik parça geldi, satıcı ilgilenmedi",F*** P***
+Y0026,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-03,5,"Klimalı odada üşütmüyor, tam kararında. İyi ki almışım.",Ş*** Y***
+Y0027,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-04,5,"annem çok beğendi, ona da bir tane söyledim. Paketleme özenliydi",V*** R***
+Y0028,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-04,5,"Ütü istemiyor desem yeridir. Çok güzel paketlenmişti, küçük bir not bile vardı. 👏",F*** E***
+Y0029,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-04,5,kaç yıldır arıyordum böylesini. Kargo beklediğimden erken geldi. 👍,Ç*** E***
+Y0030,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-04,1,Beli o kadar dar ki sporda duramadım. Düzeltilmesi lazım. 😡,V*** C***
+Y0031,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-04,5,"günlük hayatta da giyiyorum, o kadar rahat. Paketleme özenliydi. Çok beğendim.",E*** L***
+Y0032,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-04,5,"Yumuşacık, hiç kaşındırmıyor. İyi ki almışım. 👍",Z*** N***
+Y0033,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-04,5,"örgüsü sık, ince ama sıcak tutuyor. Satıcı çok ilgiliydi, teşekkür ederim.",O*** B***
+Y0034,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-04,2,"Yıkayınca çekti, artık olmuyor",E*** A***
+Y0035,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-04,4,"ev hediyesi olarak götürdüm, çok beğenildi. 👍",D*** Ü***
+Y0036,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-04,5,Pahalı mağazalardakilerden farkı yok. Paketleme özenliydi.,A*** O***
+Y0037,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-04,5,"kayınvalideme hediye aldım, bayıldı. 😍",Ü*** U***
+Y0038,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-04,4,"Rengi pastel, odaya ferahlık kattı. Tavsiye ederim.",V*** İ***
+Y0039,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-05,5,Yırtmacı tam kararında. Gönül rahatlığıyla alabilirsiniz.,C*** Ö***
+Y0040,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-05,2,Kargo cok geç geldi,A*** A***
+Y0041,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-05,5,Hem yazın hem kışın kullanılır.,O*** G***
+Y0042,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-05,5,İkinciyi de sipariş ettim. Satıcı sorularıma hemen cevap verdi.,C*** C***
+Y0043,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-05,5,Yine alırım,V*** S***
+Y0044,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-05,4,kışın mont içine de rahat oluyor.,G*** H***
+Y0045,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-05,5,"Ofiste sandalyede asılı duruyor, her gün giyiyorum. Aynı gün kargoya verildi.",A*** G***
+Y0046,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-05,5,"Çay içerken balkonda giyiyorum, tam ev hırkası. Düşünmeden alın.",N*** Ş***
+Y0047,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-05,5,"Yıkadım, tüylenme olmadı. Kuponla çok uyguna geldi.",Ç*** Y***
+Y0048,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-05,5,"Rengi canlı, salonuma çok yakıştı.",P*** U***
+Y0049,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-05,4,Mağazadakinin yarı fiyatına aldım. Elinize sağlık.,U*** P***
+Y0050,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-05,5,"kedi tüyü tutmuyor, benim için en önemlisi buydu. ❤️",L*** Ç***
+Y0051,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-05,3,"Hediye aldım, nasıl olduğunu bilmiyorum. Bir kere giydim, eh işte.",Z*** Z***
+Y0052,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-05,4,Eksiksiz ve sorunsuz.,G*** C***
+Y0053,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-05,3,"Ne iyi ne kötü, ortalama bir ürün. Eh işte, daha iyisi de var daha kötüsü de 🤷‍♀️",H*** Z***
+Y0054,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-05,4,"Dokusu çok hoş, nefes alıyor. Fiyat performans ürünü.",E*** N***
+Y0055,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-05,5,"Yıkadım, tüylenme olmadı. Kuponla çok uyguna geldi.",Ç*** Y***
+Y0056,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-06,4,"Hediye paketi istedim, çok şık yapmışlar.",K*** C***
+Y0057,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-06,5,"Yıkadım, ne çekti ne soldu",R*** B***
+Y0058,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-06,1,"normal bedenim S, bu üstüme girmedi. 😡",K*** R***
+Y0059,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-06,4,"Günlük hayatta da giyiyorum, o kadar rahat.",M*** R***
+Y0060,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-06,4,Omuzları güzel oturuyor. Kutusu sağlam geldi,B*** E***
+Y0061,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-06,3,"Hediye aldım, nasıl olduğunu bilmiyorum.",U*** C***
+Y0062,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-06,5,Kırlentlerime tam oldu.,Y*** L***
+Y0063,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-06,5,Yakası yıkayınca bollaşmadı. Beklediğimden iyi çıktı.,V*** N***
+Y0064,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-06,5,"eşime aldım, bir tane daha istedi. Satıcı ölçü konusunda yardımcı oldu. Beş yıldızı hak ediyor",İ*** N***
+Y0065,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-06,5,koltuk örtüsü olarak bile kullanıyorum. Fiyatına göre çok iyi. Hiç pişman olmadım,O*** İ***
+Y0066,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-06,5,"Desenleri zarif, göz yormuyor. Mağazadakinin yarı fiyatına aldım",D*** Z***
+Y0067,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-06,5,Öğle uykusuna birebir. Mağazadakinin yarı fiyatına aldım.,V*** V***
+Y0068,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-07,5,"Nişanda giydim, fotoğraflarda harika çıktı. Tavsiye ederim.",Ü*** D***
+Y0069,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-07,4,"Mis gibi pamuk, sabaha kadar deliksiz uyudum",Ö*** G***
+Y0070,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-07,5,"Tam mevsimlik, üstümden çıkarmıyorum.",U*** Ü***
+Y0071,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-07,1,Görseldeki renkle gelen aynı değil. Üzüldüm açıkçası 👎,T*** Ö***
+Y0072,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-08,4,yine alırım.,D*** E***
+Y0073,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-08,3,Duruşu hoş ama beli o kadar dar ki sporda duramadım,N*** C***
+Y0074,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-08,2,"Rengi soluk, fotoğrafta daha canlıydı.",Z*** C***
+Y0075,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-08,3,"Ne iyi ne kötü, ortalama bir ürün. Orta kalite diyebilirim.",O*** G***
+Y0076,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-08,4,"Eşime aldım, bir tane daha istedi. Hiç pişman olmadım",P*** C***
+Y0077,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-08,5,"Düz ve sade, tam aradığım tişört.",Ş*** Ç***
+Y0078,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-08,4,Paketleme özenliydi.,R*** Ö***
+Y0079,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-08,5,"rengi pastel, odaya ferahlık kattı.",İ*** Ü***
+Y0080,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-09,5,Beş yıldızı hak ediyor,D*** B***
+Y0081,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-09,2,"kutu ezilmiş, içindekiler buruş buruş. Üzüldüm açıkçası",C*** Y***
+Y0082,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-09,5,Deseni fotoğraftakinden bile hoş,M*** H***
+Y0083,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-09,5,"Üçüncü takımım, hepsi hâlâ ilk günkü gibi.",K*** Ü***
+Y0084,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-09,5,Hiç pişman olmadım.,C*** R***
+Y0085,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-09,5,"Hamileyken bile giydim, belini kıvırdım oldu",V*** D***
+Y0086,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-09,5,"Koşu bandında test ettim, geçer not aldı. Beklediğimden iyi çıktı.",H*** A***
+Y0087,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-09,3,"Henüz giymedim, giyince tekrar yazarım",Ş*** U***
+Y0088,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-09,5,"salaş duruyor, çok sevdim",K*** U***
+Y0089,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-09,5,"Kadifesi çok yumuşak, dokunmaya doyamıyorum.",B*** P***
+Y0090,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-09,5,Göz alıcı bir parlaklığı var. Hiç pişman olmadım.,T*** V***
+Y0091,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-09,5,günlük kullanım için ideal. 👍,E*** B***
+Y0092,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-09,4,Çarşafı da kaliteli çıktı. Kuponla cok uyguna geldi. Ailecek beğendik,H*** V***
+Y0093,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-09,4,"Çabuk kuruyor, yazlıkta çok işimize yaradı.",Y*** R***
+Y0094,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-09,5,"Kayınvalideme hediye aldım, bayıldı. Hediye paketi istedim, çok şık yapmışlar. Eksiksiz ve sorunsuz 😍",A*** T***
+Y0095,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-10,2,İki yıkamada tüylendi,S*** G***
+Y0096,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-10,5,Kutusu sağlam geldi. 👏,F*** B***
+Y0097,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-10,5,Pamuklu olduğu dokununca belli oluyor.,Ş*** B***
+Y0098,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-10,5,"Karnı güzel topluyor. Satıcı sorularıma hemen cevap verdi. Yorumlara güvenip aldım, doğruymuş.",B*** K***
+Y0099,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-10,4,dikiş yerleri rahatsız etmiyor. Kutusu sağlam geldi. Çok memnun kaldım. 👍,F*** N***
+Y0100,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-10,4,"Cebi telefon sığacak kadar geniş, çok kullanışlı. Yorumlara güvenip aldım, doğruymuş",E*** V***
+Y0101,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-10,5,elbise üstüne de gidiyor. Aynı gün kargoya verildi. Elinize sağlık,D*** S***
+Y0102,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-10,3,"şimdilik bir sorun yok, yıkayınca göreceğiz.",Y*** H***
+Y0103,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-10,5,"rengi çok tatlı, her şeye uyuyor",Ş*** Ö***
+Y0104,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-10,5,"Örgüsünde kaçık yok, temiz iş. Bu fiyata bu kalite bulunmaz.",L*** H***
+Y0105,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-10,5,Balkon minderleri için de aldım.,Ö*** T***
+Y0106,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-10,5,Göz alıcı bir parlaklığı var. Satıcı sorularıma hemen cevap verdi. Tam istediğim gibi.,O*** L***
+Y0107,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-10,5,Gönül rahatlığıyla alabilirsiniz.,A*** E***
+Y0108,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-10,5,kolları tam boyunda.,L*** Ü***
+Y0109,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-10,4,Elinize sağlık. ❤️,S*** P***
+Y0110,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-10,5,"yazlık için ideal, ince ve hafif. 🌸",Y*** F***
+Y0111,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-11,5,"Boyu tam istediğim gibi, diz altında bitiyor. Kargo iki günde geldi. Bayıldım, cok guzel.",Ç*** F***
+Y0112,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-11,5,"dökümlü duruyor, göbeği belli etmiyor.",K*** B***
+Y0113,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-11,1,Kargocu eve gelmeden şubeye bırakmış. Dikkat edin.,Ü*** G***
+Y0114,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-11,5,"Çarşafın lastiği sıkı, kaymıyor. Kutusu sağlam geldi. Favorim oldu. 👍",Ü*** İ***
+Y0115,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-11,3,"Dikişi düzgün ama kalıbı küçük, bacağımdan geçmedi.",B*** D***
+Y0116,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-11,3,"İdare eder, günlük giyilir. Kararsız kaldım, belki değiştiririm. 🤷‍♀️",E*** Y***
+Y0117,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-11,5,Karnı güzel topluyor. Teşekkürler.,E*** U***
+Y0118,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-11,5,"Anneme aldım, her yere onunla gidiyor. Ailecek beğendik",L*** C***
+Y0119,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-11,4,"Cepleri derin, çok pratik. Ertesi gün elimdeydi, çok hızlı. Düşünmeden alın",Ö*** K***
+Y0120,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-11,5,"Bej rengini aldım, siyahını da alacağım",H*** İ***
+Y0121,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-11,5,tavsiye ederim.,V*** A***
+Y0122,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-11,5,Teşekkürler. 🌸,Ö*** S***
+Y0123,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-11,4,"Tam oldu, normal bedeninizi alın",F*** Ü***
+Y0124,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-11,5,Yazlıkta herkes yerini sordu. Kargo beklediğimden erken geldi. Düşünmeden alın. ❤️,F*** F***
+Y0125,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-12,3,"Kumaşı guzel ama kalıbı dar, bir beden büyük alın.",Z*** G***
+Y0126,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-12,5,tam istediğim gibi 😍,B*** C***
+Y0127,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-12,5,İyi ki almışım.,P*** G***
+Y0128,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-12,3,"Dikişi düzgün ama boyu kısa, bileğe gelmiyor, bedeni de küçük. 😡",İ*** İ***
+Y0129,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-12,5,ikinciyi de sipariş ettim. Bu fiyata bu kalite bulunmaz.,Z*** V***
+Y0130,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-12,5,"Rengi çok tatlı, her şeye uyuyor. Gönül rahatlığıyla alabilirsiniz",G*** Z***
+Y0131,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-12,3,Fena değil ama çok da bir özelliği yok.,P*** Ö***
+Y0132,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-12,4,yazın terletmedi.,H*** G***
+Y0133,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-12,5,"Çabuk kuruyor, yazlıkta çok işimize yaradı. Kargo iki günde geldi. Beklediğimden iyi çıktı.",İ*** C***
+Y0134,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-13,5,Eşim çok beğendi.,Z*** H***
+Y0135,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-13,4,"Siyahı tam siyah, parlaklığı da abartılı degil. 🌸",Y*** R***
+Y0136,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-13,5,"Askıları ayarlanabiliyor, çok rahat ettim.",Ş*** Y***
+Y0137,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-13,4,"Davet için aldım, çok zarif bir elbise. Elinize sağlık",R*** F***
+Y0138,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-13,5,"Kumaşı kaygan ve kaliteli, ucuz durmuyor. Beklediğimden iyi çıktı",O*** Ü***
+Y0139,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-13,5,kesinlikle alın.,H*** T***
+Y0140,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-13,5,Kargo beklediğimden erken geldi.,Ç*** N***
+Y0141,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-13,5,"kızımın odası için aldım, çok sevdi",Y*** Ş***
+Y0142,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-13,5,"Kumaşı yumuşacık, terletmiyor. Gönül rahatlığıyla alabilirsiniz",C*** G***
+Y0143,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-13,5,rengi odama cok yakıştı. Kutusu sağlam geldi,P*** İ***
+Y0144,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-13,3,"Rengini sevdim ama cok dar, beli iz yaptı.",Z*** G***
+Y0145,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-13,4,"pilateste giyiyorum, cok memnunum.",Z*** İ***
+Y0146,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-13,5,"Salaş duruyor, cok sevdim. Paket tertemiz geldi. Herkese tavsiye ederim",Ü*** D***
+Y0147,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-13,4,"bej rengini aldım, siyahını da alacağım. 👏",T*** V***
+Y0148,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-13,5,"İki farklı renk aldım, yan yana harika. 😍",M*** Ü***
+Y0149,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-13,5,Paket tertemiz geldi. Tam istediğim gibi,S*** A***
+Y0150,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-13,5,"rengi canlı, salonuma çok yakıştı. Çok memnun kaldım.",M*** D***
+Y0151,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-13,5,Ütülemeden giyiyorum. Teşekkürler.,U*** P***
+Y0152,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-13,5,Yazlıkta herkes yerini sordu. Kuponla çok uyguna geldi,V*** F***
+Y0153,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-14,1,"On gün bekledim, kargo hâlâ yoldaydı. Yazık oldu.",T*** Ş***
+Y0154,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-14,1,ambalajı açılmış hâlde elime ulaştı.,M*** R***
+Y0155,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-14,2,Yumuşacık bir ürün ama teslimat söylenen günden beş gün sonra yapıldı.,F*** C***
+Y0156,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-14,5,"Kızımın odası için aldım, çok sevdi. Ertesi gün elimdeydi, çok hızlı. 🌸",Ö*** Ü***
+Y0157,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-14,3,"modeli cok şık ama beden tablosuna güvenmeyin, bana olmadı.",Ü*** Z***
+Y0158,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-14,5,"Koşuda aşağı kaymıyor, tam istediğim gibi. Aynı gün kargoya verildi. Ailecek beğendik. 👍",C*** G***
+Y0159,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-14,2,"Kumaşı cok ince, beklediğim kalite degil. Tavsiye etmiyorum.",B*** V***
+Y0160,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-15,5,"Uyurken hışırdamıyor, çok rahat",İ*** R***
+Y0161,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-15,5,"Yorganıma tam oldu, ölçüleri doğru. Beş yıldızı hak ediyor",H*** M***
+Y0162,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-15,2,Tablodaki ölçüyle gelen beden aynı degil. Düzeltilmesi lazım.,Ş*** Ö***
+Y0163,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-15,5,"örgüsünde kaçık yok, temiz iş.",B*** F***
+Y0164,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-15,5,fiyat performans ürünü.,S*** O***
+Y0165,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-15,3,Fena değil ama çok da bir özelliği yok. Standart bir ürün.,D*** P***
+Y0166,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-15,5,"İki farklı renk aldım, yan yana harika. Çok beğendim. ❤️",K*** U***
+Y0167,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-15,2,Kargo yüzünden hediyeyi yetiştiremedim.,Z*** R***
+Y0168,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-15,5,"Pamuklu, cildi rahatsız etmiyor. Mağazadakinin yarı fiyatına aldım. Beş yıldızı hak ediyor.",V*** Y***
+Y0169,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-15,5,Ceketin altına çok yakışıyor. Fiyat performans ürünü.,F*** R***
+Y0170,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-15,3,"henüz giymedim, giyince tekrar yazarım.",E*** F***
+Y0171,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-15,5,"Misafir odasına aldım, çok şık durdu.",S*** C***
+Y0172,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-16,5,"Baskısı net, desende kayma yok.",T*** E***
+Y0173,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-16,5,Yıkadıktan sonra formunu korudu.,K*** F***
+Y0174,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-16,3,"Ne iyi ne kötü, ortalama bir ürün. 🤷‍♀️",Ç*** D***
+Y0175,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-16,4,"Elbise üstüne de gidiyor. Hediye paketi istedim, çok şık yapmışlar.",A*** E***
+Y0176,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-16,4,"kışın mont içine de rahat oluyor. Mağaza güvenilir, daha önce de almıştım.",K*** O***
+Y0177,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-16,3,"Fena değil ama çok da bir özelliği yok. Fotoğraftaki manken daha uzun, bende farklı durdu. 🙂",N*** K***
+Y0178,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-16,5,"Beşli aldım, bir sene idare eder. Paket tertemiz geldi. Bayıldım, cok guzel.",A*** Ö***
+Y0179,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-16,5,Beklediğimden iyi çıktı.,O*** S***
+Y0180,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-16,4,"bebek odası için aldım, yumuşacık.",Ö*** K***
+Y0181,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-16,4,kenar dikişleri çok temiz. Kesinlikle alın,U*** Ö***
+Y0182,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-17,4,Teşekkürler.,Z*** Ü***
+Y0183,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-17,1,"Bedeni küçük kalıp, iki beden büyük almak lazım.",S*** İ***
+Y0184,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-17,5,"hamileyken bile giydim, belini kıvırdım oldu. Herkese tavsiye ederim 👏",O*** Ö***
+Y0185,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-17,5,"tam mevsimlik, üstümden çıkarmıyorum.",V*** H***
+Y0186,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-17,5,"Dokusu kalın ve tok. Satıcı sorularıma hemen cevap verdi. Yorumlara güvenip aldım, doğruymuş",Ö*** O***
+Y0187,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-17,2,"On gün bekledim, kargo hâlâ yoldaydı. Hayal kırıklığı oldu.",M*** M***
+Y0188,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-17,4,Yakası yıkayınca bollaşmadı. Kutusu sağlam geldi.,Y*** G***
+Y0189,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-17,4,"Beşli aldım, bir sene idare eder",E*** Ş***
+Y0190,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-17,3,"idare eder, günlük giyilir.",A*** H***
+Y0191,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-17,1,İlk yıkamada tüylendi.,R*** H***
+Y0192,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-18,5,"Davet için aldım, çok zarif bir elbise.",G*** P***
+Y0193,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-18,2,"Rengini sevdim ama kargo bir hafta gecikti, kimse bilgi vermedi. 👎",A*** B***
+Y0194,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-18,4,"Yorganıma tam oldu, ölçüleri doğru.",B*** H***
+Y0195,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-18,5,"Annem cok beğendi, ona da bir tane söyledim. İndirimde aldım, parasının hakkını veriyor. Ailecek beğendik.",N*** U***
+Y0196,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-18,1,"Boyu kısa, bileğe gelmiyor, bedeni de küçük. 😡",M*** E***
+Y0197,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-18,1,"Aldıktan iki gün sonra fiyatı düştü, sinir oldum.",C*** K***
+Y0198,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-18,4,"yıkadım, rengi atmadı. Bu fiyata bu kalite bulunmaz.",L*** M***
+Y0199,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-18,1,"kumaşı cok ince, beklediğim kalite degil.",F*** N***
+Y0200,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-18,4,ütülemeden giyiyorum. Düşünmeden alın,C*** N***
+Y0201,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-18,5,"kayınvalideme hediye aldım, bayıldı. Gönül rahatlığıyla alabilirsiniz.",Y*** R***
+Y0202,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-19,1,"Geç kargolandı, siparişi neredeyse iptal ediyordum. Hiç memnun kalmadım.",H*** B***
+Y0203,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-19,5,"yemeğe giderken giydim, iltifat aldım 🌸",U*** T***
+Y0204,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-19,5,Kaç yıldır arıyordum böylesini. Bu fiyata bu kalite bulunmaz,R*** Ş***
+Y0205,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-19,5,hem yazın hem kışın kullanılır. Hiç pişman olmadım.,Ç*** K***
+Y0206,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-19,5,"baskısı net, desende kayma yok. Satıcı ölçü konusunda yardımcı oldu. Yorumlara güvenip aldım, doğruymuş.",Ş*** Y***
+Y0207,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-19,5,"Annem çok beğendi, ona da bir tane söyledim",T*** İ***
+Y0208,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-19,1,"38 bedenim, M bana küçük geldi",L*** Z***
+Y0209,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-19,5,"pilateste giyiyorum, cok memnunum",Y*** U***
+Y0210,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-19,5,Yogada rahat hareket ediyorum.,Ü*** V***
+Y0211,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-19,3,"Kararsız kaldım, belki değiştiririm. Fena değil ama çok da bir özelliği yok. 🤷‍♀️",S*** K***
+Y0212,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-19,5,Herkese tavsiye ederim. 🌸,Ü*** Y***
+Y0213,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-19,5,kolları tam boyunda. Kuponla çok uyguna geldi.,V*** P***
+Y0214,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-19,3,"Henüz kullanmadım, fatura gelmedi, 05000000056 numaradan ulaşabilirsiniz.",Z*** R***
+Y0215,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-19,4,"Tek kişilik aldım, ölçüsü tam. Elinize sağlık.",A*** B***
+Y0216,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-20,4,"Nişanda giydim, fotoğraflarda harika çıktı.",H*** H***
+Y0217,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-20,2,"paketi yırtılmış, ürün tozlanmış geldi",A*** Ç***
+Y0218,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-20,5,deseni fotoğraftakinden bile hoş. Gönül rahatlığıyla alabilirsiniz,V*** D***
+Y0219,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-20,5,"çift kişilik aldım, yastık kılıfları da çok güzel",Y*** F***
+Y0220,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-20,1,"Bir beden küçük geliyor, büyük alın. Dikkat edin.",P*** K***
+Y0221,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-20,5,Pahalı markalardan farkı yok. Kuponla çok uyguna geldi,Y*** B***
+Y0222,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-20,5,"Örgüsü sık, ince ama sıcak tutuyor. Çok güzel paketlenmişti, küçük bir not bile vardı.",Ş*** U***
+Y0223,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-20,4,"Yıkadım, tüylenme olmadı. Paketleme özenliydi. Çok memnun kaldım. 👍",G*** F***
+Y0224,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-20,3,"İdare eder, günlük giyilir. 🤷‍♀️",K*** R***
+Y0225,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-20,4,"yıkadım, tüylenme olmadı. Paketleme özenliydi.",R*** P***
+Y0226,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-20,5,Salona girenler hemen fark ediyor.,K*** Ş***
+Y0227,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-20,5,dokusu kalın ve tok. Kuponla cok uyguna geldi.,İ*** S***
+Y0228,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-20,5,"Baskısız düz tişört bulmak zordu, sonunda buldum. Çok memnun kaldım",Ş*** C***
+Y0229,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-20,5,"ütülemeden giyiyorum. Kargo beklediğimden erken geldi. Yorumlara güvenip aldım, doğruymuş",H*** F***
+Y0230,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-20,5,ceketin altına çok yakışıyor,Z*** R***
+Y0231,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-21,5,fotoğrafta nasılsa aynısı geldi. Kargo beklediğimden erken geldi.,U*** B***
+Y0232,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-21,2,Fiyatı uygun ama kargo yüzünden hediyeyi yetiştiremedim.,P*** D***
+Y0233,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-21,4,"çeyiz için aldım, gönül rahatlığıyla koydum. Hediye paketi istedim, çok şık yapmışlar.",N*** P***
+Y0234,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-21,5,pamuklu olduğu dokununca belli oluyor.,Ü*** Ö***
+Y0235,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-21,5,"Baskısı net, desende kayma yok. Fiyatına göre çok iyi.",Ö*** Ç***
+Y0236,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-21,3,standart bir ürün. Orta kalite diyebilirim.,P*** D***
+Y0237,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-21,5,"Beli kaymıyor, sporda çok rahat.",Ü*** T***
+Y0238,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-21,5,"arkadaşım tavsiye etmişti, haklıymış. Satıcı çok ilgiliydi, teşekkür ederim. Eksiksiz ve sorunsuz.",E*** S***
+Y0239,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-21,5,"Dikiş yerleri rahatsız etmiyor. Hediye paketi istedim, çok şık yapmışlar",M*** M***
+Y0240,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-21,5,"Kız kardeşime aldım, elinden alamıyoruz",U*** O***
+Y0241,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-21,5,"Kışın mont içine de rahat oluyor. İndirimde aldım, parasının hakkını veriyor. 🌸",R*** Ü***
+Y0242,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-21,3,"İdare eder, günlük kullanılır",G*** Y***
+Y0243,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-21,5,Pahalı mağazalardakilerden farkı yok. Düşünmeden alın.,E*** Z***
+Y0244,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-21,5,"Dört tane aldım, hepsi aynı kalitede.",T*** V***
+Y0245,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-21,5,Öğle uykusuna birebir. Teşekkürler,A*** C***
+Y0246,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-21,5,"Kışın mont içine de rahat oluyor. İndirimde aldım, parasının hakkını veriyor. 🌸",R*** Ü***
+Y0247,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-22,4,"Kumaşı kaygan ve kaliteli, ucuz durmuyor. Yorumlara güvenip aldım, doğruymuş",K*** E***
+Y0248,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-22,5,"mezuniyet için almıştım, iyi ki almışım. 🌸",G*** Y***
+Y0249,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-22,5,Sade ama iddialı bir elbise. Çok beğendim,K*** B***
+Y0250,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-22,5,yatak odam yenilendi resmen. Çok memnun kaldım,H*** D***
+Y0251,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-22,1,"kumaşı naylon gibi, terletiyor. 😞",İ*** T***
+Y0252,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-22,2,Dikişi ilk günden söküldü.,K*** C***
+Y0253,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-22,5,Balkon minderleri için de aldım. Yine alırım.,Y*** H***
+Y0254,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-22,4,"Bebek odası için aldım, yumuşacık.",K*** F***
+Y0255,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-23,5,Herkese tavsiye ederim.,T*** F***
+Y0256,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-23,5,"Üstüne blazer attım, ofise de gitti.",Ü*** V***
+Y0257,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-23,3,standart bir ürün 🙂,F*** Ü***
+Y0258,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-23,5,Pamuklu olduğu dokununca belli oluyor. Mağazadakinin yarı fiyatına aldım,Z*** S***
+Y0259,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-23,5,"Satıcı çok ilgiliydi, teşekkür ederim. Tavsiye ederim.",Ö*** P***
+Y0260,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-23,4,"Dizi iz yapmadı, çabuk kuruyor.",Z*** Y***
+Y0261,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-23,5,fotoğraftaki renkle birebir aynı. Kargo beklediğimden erken geldi,Ç*** S***
+Y0262,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-23,5,"Çay içerken balkonda giyiyorum, tam ev hırkası",Ş*** N***
+Y0263,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-23,5,Ailecek beğendik.,F*** Ş***
+Y0264,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-23,5,"Rengi canlı, salonuma çok yakıştı. Beklediğimden iyi çıktı.",K*** Ü***
+Y0265,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-23,5,"yazın terletmedi. İndirimde aldım, parasının hakkını veriyor",A*** U***
+Y0266,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-23,5,"oğlum da ben de giyiyoruz, çok rahat. ❤️",D*** İ***
+Y0267,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-23,5,Waffle dokusunu çok sevdim. Kargocu çok kibardı 🌸,O*** E***
+Y0268,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-24,5,Sade ama iddialı bir elbise.,E*** C***
+Y0269,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-24,5,"Boyu tam istediğim gibi, diz altında bitiyor. Hiç pişman olmadım.",Ü*** G***
+Y0270,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-24,4,Saten olmasına rağmen hemen kırışmadı. Düşünmeden alın.,P*** U***
+Y0271,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-24,3,Standart bir ürün. Orta kalite diyebilirim.,R*** G***
+Y0272,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-24,3,duruşu hoş ama l aldım yine de dar geldi.,T*** G***
+Y0273,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-24,1,"bedeni küçük kalıp, iki beden büyük almak lazım. Hiç memnun kalmadım.",M*** R***
+Y0274,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-24,2,"Baldırdan dar, dolaşımı kesti. Dikkat edin.",B*** V***
+Y0275,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-24,1,"Normal bedenim S, bu üstüme girmedi. 😕",E*** A***
+Y0276,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-24,5,"Bej rengini aldım, siyahını da alacağım. Mağaza güvenilir, daha önce de almıştım.",L*** V***
+Y0277,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-24,5,"anneme aldım, her yere onunla gidiyor.",D*** G***
+Y0278,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-24,5,"omuzları güzel oturuyor. Hediye paketi istedim, çok şık yapmışlar. Bayıldım, çok güzel.",V*** B***
+Y0279,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-24,4,"Boyu kalçayı kapatıyor, tam istediğim. Çok guzel paketlenmişti, küçük bir not bile vardı.",M*** B***
+Y0280,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-24,4,"Ev hediyesi olarak götürdüm, çok beğenildi 😍",T*** H***
+Y0281,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-24,5,Gri koltukla çok iyi gitti.,V*** A***
+Y0282,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-24,4,"Koltuğun havasını değiştirdi. İndirimde aldım, parasının hakkını veriyor.",V*** Ş***
+Y0283,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-24,5,Kolları tam boyunda,Ş*** H***
+Y0284,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-24,4,Çok beğendim.,A*** Y***
+Y0285,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-24,5,Yazlıkta herkes yerini sordu. Bu fiyata bu kalite bulunmaz,U*** Ö***
+Y0286,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-25,5,Çok memnun kaldım.,Z*** U***
+Y0287,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-25,2,"Kumaşı guzel ama kutusu ezilmişti, biraz daha özenli paketleyin.",U*** A***
+Y0288,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-25,5,kumaşı esnek ve terletmiyor,H*** D***
+Y0289,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-25,4,"Dizi iz yapmadı, çabuk kuruyor",M*** E***
+Y0290,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-25,5,"kız kardeşime aldım, elinden alamıyoruz. Kesinlikle alın.",M*** M***
+Y0291,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-25,5,İş yerinde üniforma gibi giyiyorum. İyi ki almışım.,M*** E***
+Y0292,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-25,3,"Normal bir ürün, beklentinizi yüksek tutmayın. 🤷‍♀️",K*** L***
+Y0293,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-25,5,Katlayınca az yer kaplıyor. Satıcı sorularıma hemen cevap verdi. Çok memnun kaldım,İ*** L***
+Y0294,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-26,4,"Fotoğrafta nasılsa aynısı geldi. Hediye paketi istedim, çok şık yapmışlar. Favorim oldu.",F*** K***
+Y0295,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-26,4,"dikişleri düzgün, iç göstermiyor. İndirimde aldım, parasının hakkını veriyor",O*** Ş***
+Y0296,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-26,5,"nişanda giydim, fotoğraflarda harika çıktı. Yorumlara güvenip aldım, doğruymuş. 🌸",Ü*** K***
+Y0297,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-26,3,"kararsız kaldım, belki değiştiririm",N*** R***
+Y0298,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-26,4,Ütü istemiyor desem yeridir. Kargocu çok kibardı. Eksiksiz ve sorunsuz.,R*** Ö***
+Y0299,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-26,1,"Beden tablosu yanlış, M aldım çocuk bedeni geldi. Tavsiye etmiyorum",S*** A***
+Y0300,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-26,4,"Siyahı solmadı, üç kere yıkadım.",F*** G***
+Y0301,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-26,3,"Eh işte, daha iyisi de var daha kötüsü de. Orta kalite diyebilirim.",Z*** Y***
+Y0302,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-26,5,"İki farklı renk aldım, yan yana harika. Kargo beklediğimden erken geldi. Gönül rahatlığıyla alabilirsiniz.",G*** G***
+Y0303,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-26,5,Ceketin altına çok yakışıyor. Elinize sağlık. ❤️,O*** Ç***
+Y0304,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-26,4,"Kumaşı tok, içini göstermiyor. Gönül rahatlığıyla alabilirsiniz",Y*** B***
+Y0305,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-26,5,Bu fiyata bu kalite bulunmaz,T*** S***
+Y0306,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-26,2,Satıcı soruma cevap bile yazmadı. İade ettim,K*** C***
+Y0307,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-26,4,"Misafir odasına aldım, çok şık durdu. Ertesi gün elimdeydi, çok hızlı",F*** L***
+Y0308,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-26,5,"Desenleri zarif, göz yormuyor. Ertesi gün elimdeydi, çok hızlı.",U*** K***
+Y0309,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-27,4,saten olmasına rağmen hemen kırışmadı ❤️,Z*** Ö***
+Y0310,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-27,5,Eşim çok beğendi. Eksiksiz ve sorunsuz. 😍,Ü*** R***
+Y0311,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-27,5,fiyatına göre çok iyi,V*** Ö***
+Y0312,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-27,5,"üçüncü takımım, hepsi hâlâ ilk günkü gibi. Kargo iki günde geldi.",R*** G***
+Y0313,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-27,4,Tam istediğim gibi.,Ü*** Ö***
+Y0314,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-27,5,Deseni fotoğraftakinden bile hoş. Beklediğimden iyi çıktı.,Z*** Ü***
+Y0315,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-27,1,Bu fiyata değmez. Hayal kırıklığı oldu. 😞,D*** G***
+Y0316,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-27,5,"Kadifesi çok yumuşak, dokunmaya doyamıyorum. Fiyatına göre çok iyi.",Ç*** K***
+Y0317,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-27,1,"Yıkayınca çekti, giyilmez oldu.",Ş*** R***
+Y0318,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-27,5,"pamuklu, cildi rahatsız etmiyor.",H*** V***
+Y0319,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-27,5,pantolonun içine sokunca toplanmıyor.,S*** B***
+Y0320,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-27,1,"satıcıya üç kere yazdım, cevap vermedi. 😞",M*** Z***
+Y0321,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-27,3,"Yazlık eve aldım, orada iş görür.",L*** Y***
+Y0322,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-27,4,Öğle uykusuna birebir,K*** O***
+Y0323,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-28,5,"Askıları ayarlanabiliyor, çok rahat ettim. İyi ki almışım ❤️",F*** Y***
+Y0324,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-28,5,saten olmasına rağmen hemen kırışmadı.,A*** İ***
+Y0325,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-28,4,"çarşafın lastiği sıkı, kaymıyor",F*** Ş***
+Y0326,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-28,4,"yıkadım, ne çekti ne soldu",T*** L***
+Y0327,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-28,5,"Yorganıma tam oldu, ölçüleri doğru. Yine alırım.",N*** Ş***
+Y0328,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-28,1,"Kalıbı çok küçük, iade ettim. Bir daha almam 😕",R*** H***
+Y0329,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-28,5,"örgüsü sık, ince ama sıcak tutuyor. Satıcı ölçü konusunda yardımcı oldu. Teşekkürler. 👏",M*** C***
+Y0330,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-28,1,rengi fotoğraftakinden koyu geldi,P*** M***
+Y0331,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-28,3,"yazlık eve aldım, orada iş görür. Şimdilik bir sorun yok, yıkayınca göreceğiz",P*** Ö***
+Y0332,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-28,5,"Her renginden aldım, dolabın kurtarıcısı.",U*** Ü***
+Y0333,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-28,5,"İş yerinde üniforma gibi giyiyorum. Satıcı cok ilgiliydi, tesekkür ederim.",H*** N***
+Y0334,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-28,1,"Kumaşı çok ince, arkası görünüyor",L*** N***
+Y0335,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-28,5,"Dokusu çok hoş, nefes alıyor. Satıcı çok ilgiliydi, teşekkür ederim.",Y*** H***
+Y0336,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-28,5,waffle dokusunu çok sevdim.,Ü*** D***
+Y0337,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-28,5,"örgüsü sık, ince ama sıcak tutuyor. Satıcı ölçü konusunda yardımcı oldu. Teşekkürler. 👏",M*** C***
+Y0338,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-29,5,"Elbise çok şık duruyor, düğünde giydim herkes sordu",S*** S***
+Y0339,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-29,5,"Topukluyla da sporla da kombinledim, ikisi de oldu",L*** Z***
+Y0340,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-29,4,Yatak odam yenilendi resmen,Ü*** R***
+Y0341,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-29,3,standart bir ürün.,V*** Ü***
+Y0342,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-11-29,5,"Kumaşı yumuşacık, terletmiyor. Satıcı sorularıma hemen cevap verdi. Çok beğendim",K*** U***
+Y0343,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-29,5,"Koşu bandında test ettim, geçer not aldı.",K*** B***
+Y0344,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-29,4,Yogada rahat hareket ediyorum. Fiyat performans ürünü,S*** Z***
+Y0345,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-29,5,"pamuklu, cildi rahatsız etmiyor. Elinize sağlık.",Z*** R***
+Y0346,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-29,5,"Tek kişilik aldım, ölçüsü tam",A*** M***
+Y0347,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-29,5,"Klimalı odada üşütmüyor, tam kararında.",Ş*** E***
+Y0348,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-11-30,3,"Normal bir ürün, beklentinizi yüksek tutmayın.",E*** V***
+Y0349,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-30,5,"Toparlıyor ama sıkmıyor. İndirimde aldım, parasının hakkını veriyor. 👍",F*** N***
+Y0350,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-11-30,3,"Şimdilik bir sorun yok, yıkayınca göreceğiz 🤷‍♀️",C*** R***
+Y0351,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-30,5,"Ofiste sandalyede asılı duruyor, her gün giyiyorum. Kargocu çok kibardı. 😍",E*** T***
+Y0352,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-11-30,3,"normal bir ürün, beklentinizi yüksek tutmayın. Hediye aldım, nasıl olduğunu bilmiyorum.",T*** A***
+Y0353,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-30,5,Pahalı mağazalardakilerden farkı yok,C*** Z***
+Y0354,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-30,5,"Hediye paketi istedim, çok şık yapmışlar. 👏",L*** Ü***
+Y0355,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-30,3,"İdare eder, günlük kullanılır. Fena değil ama çok da bir özelliği yok. 🙂",S*** C***
+Y0356,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-11-30,5,"Fermuarı gizli, çok düzgün dikilmiş. Çok güzel paketlenmişti, küçük bir not bile vardı. Bayıldım, çok güzel",Ç*** Z***
+Y0357,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-30,5,Spora da gidiyorum bununla.,U*** T***
+Y0358,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-11-30,5,"Beyazı sararmadı. Çok guzel paketlenmişti, küçük bir not bile vardı. Hiç pişman olmadım",R*** R***
+Y0359,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-30,5,"tek kişilik aldım, ölçüsü tam. İyi ki almışım.",R*** C***
+Y0360,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-30,5,"Yıkadıkça yumuşadı. Hediye paketi istedim, cok şık yapmışlar.",B*** İ***
+Y0361,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-30,5,Oğlum başka pike istemiyor artık. Çok beğendim.,Ç*** M***
+Y0362,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-11-30,5,Kargocu çok kibardı.,M*** H***
+Y0363,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-01,5,"Kumaşı kaygan ve kaliteli, ucuz durmuyor. Satıcı çok ilgiliydi, teşekkür ederim. 🌸",V*** P***
+Y0364,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-01,3,fena değil ama çok da bir özelliği yok,E*** S***
+Y0365,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-01,5,"uyurken hışırdamıyor, çok rahat.",H*** L***
+Y0366,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-01,4,"Çift kişilik aldım, yastık kılıfları da çok güzel. Fiyatına göre çok iyi",U*** İ***
+Y0367,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-01,3,orta kalite diyebilirim,V*** H***
+Y0368,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-01,3,"Bir kere giydim, eh işte",Ö*** T***
+Y0369,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-01,5,"Siyahı solmadı, üç kere yıkadım. Mağaza güvenilir, daha önce de almıştım. ❤️",H*** E***
+Y0370,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-01,4,Paketleme özenliydi. Favorim oldu,H*** F***
+Y0371,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-01,5,"cebi telefon sığacak kadar geniş, çok kullanışlı. Satıcı çok ilgiliydi, teşekkür ederim",C*** V***
+Y0372,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-01,5,Yogada rahat hareket ediyorum. ❤️,Ü*** G***
+Y0373,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-01,1,Rengi ilk yıkamada soldu.,B*** O***
+Y0374,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-01,5,"Boyu kalçayı kapatıyor, tam istediğim 😍",Ş*** L***
+Y0375,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-01,5,Elbise üstüne de gidiyor. Teşekkürler.,K*** H***
+Y0376,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-01,1,İki yıkamada tüylendi. Bir daha almam,Ü*** Ü***
+Y0377,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-01,5,"Üçüncü alışım, kalitesi hiç değişmedi.",K*** S***
+Y0378,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-01,4,"Bebek odası için aldım, yumuşacık. Tam istediğim gibi.",A*** A***
+Y0379,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-01,5,çift kişilik yatağa bol bol yetiyor,Ç*** O***
+Y0380,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-02,5,fotoğrafta nasılsa aynısı geldi. Paketleme özenliydi,K*** İ***
+Y0381,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-02,5,Yırtmacı tam kararında. Elinize sağlık 😍,K*** Ö***
+Y0382,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-02,5,"Yıkadım, ne çekti ne soldu. 👏",İ*** R***
+Y0383,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-02,4,"Fermuarı sağlam, dikişleri temiz.",T*** A***
+Y0384,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-02,5,"Fermuarı sağlam, dikişleri temiz. Fiyat performans ürünü.",D*** D***
+Y0385,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-02,5,"Koşu bandında test ettim, geçer not aldı",C*** V***
+Y0386,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-02,5,Elinize sağlık,F*** D***
+Y0387,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-02,5,"Fermuarı gizli, çok düzgün dikilmiş. ❤️",Ö*** B***
+Y0388,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-02,5,"Işıkta tonu değişiyor, çok hoş. Tavsiye ederim",Y*** A***
+Y0389,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-02,5,"Dört tane aldım, hepsi aynı kalitede. Beş yıldızı hak ediyor.",Z*** L***
+Y0390,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-02,4,"Işıkta tonu değişiyor, çok hoş",K*** E***
+Y0391,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-02,5,Katlayınca az yer kaplıyor. Kargo iki günde geldi,Ç*** L***
+Y0392,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-02,5,Kenar dikişleri çok temiz. Favorim oldu,O*** G***
+Y0393,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-02,5,Yıkadıkça yumuşadı.,L*** M***
+Y0394,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-02,5,Çok beğendim,A*** E***
+Y0395,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-02,4,çarşafı da kaliteli çıktı. Herkese tavsiye ederim.,Ç*** D***
+Y0396,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-03,2,"Bedenler küçük, normal bedeninizi almayın.",Ö*** F***
+Y0397,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-03,4,Hem yazın hem kışın kullanılır. Düşünmeden alın,F*** L***
+Y0398,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-03,4,kaç yıldır arıyordum böylesini.,Ü*** A***
+Y0399,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-03,5,Teşekkürler. ❤️,N*** İ***
+Y0400,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-03,4,"Çarşafın lastiği sıkı, kaymıyor.",K*** Ö***
+Y0401,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-03,5,Yıkadıktan sonra formunu korudu. Fiyatına göre cok iyi. Düşünmeden alın.,N*** V***
+Y0402,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-03,5,"Koşuda aşağı kaymıyor, tam istediğim gibi. Satıcı ölçü konusunda yardımcı oldu. Yine alırım.",S*** O***
+Y0403,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-03,5,"Arkadaşım tavsiye etmişti, haklıymış. Satıcı sorularıma hemen cevap verdi",L*** L***
+Y0404,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-03,5,"beli kaymıyor, sporda cok rahat. Satıcı ölçü konusunda yardımcı oldu. ❤️",L*** Ö***
+Y0405,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-03,2,"Kolları kısa geldi, bedeni küçük. 😡",H*** P***
+Y0406,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-03,5,"Tam oldu, normal bedeninizi alın. Ertesi gün elimdeydi, cok hızlı. Çok beğendim.",G*** Ç***
+Y0407,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-03,4,Kutusu sağlam geldi.,M*** H***
+Y0408,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-03,5,Kargo beklediğimden erken geldi,F*** H***
+Y0409,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-03,5,"Misafir odasına aldım, cok şık durdu. Tavsiye ederim. 🌸",Ş*** U***
+Y0410,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-04,4,sade ama iddialı bir elbise. Kuponla çok uyguna geldi,Y*** T***
+Y0411,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-04,5,"Kumaşı yumuşacık, terletmiyor.",Ç*** O***
+Y0412,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-04,5,Squat yaparken içini göstermiyor. Beklediğimden iyi çıktı.,Ç*** Z***
+Y0413,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-04,5,"Düğmeleri şık, kalitesiz durmuyor. Yorumlara güvenip aldım, doğruymuş",T*** O***
+Y0414,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-04,5,"yumuşacık, hiç kaşındırmıyor. Çok beğendim 👍",İ*** P***
+Y0415,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-04,5,"Dikiş payı bol, sökülecek gibi değil. Kargocu çok kibardı.",P*** N***
+Y0416,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-04,5,Koltuğun havasını değiştirdi,C*** Y***
+Y0417,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-04,4,Beyazı sararmadı. Favorim oldu,F*** İ***
+Y0418,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-04,5,Pantolonun içine sokunca toplanmıyor. Kargo iki günde geldi ❤️,B*** U***
+Y0419,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-05,2,"modeli çok şık ama her zaman 38 giyerim, bu bana dar geldi.",Ö*** Y***
+Y0420,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-05,3,"fotoğraftaki manken daha uzun, bende farklı durdu. Bir kere giydim, eh işte.",A*** O***
+Y0421,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-05,5,"Arkadaşım tavsiye etmişti, haklıymış.",B*** Ü***
+Y0422,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-05,5,"Beli kaymıyor, sporda çok rahat. Kesinlikle alın.",Y*** G***
+Y0423,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-05,5,Hafif ama üşütmüyor. Tavsiye ederim 🌸,C*** İ***
+Y0424,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-05,3,"Orta kalite diyebilirim. Kararsız kaldım, belki değiştiririm. 🙂",F*** D***
+Y0425,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-05,5,"Rengi harika, farklı ölçü yapıyorsanız yazın: ev.ornek@example.com",Ü*** Z***
+Y0426,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-05,4,"Tam oldu, normal bedeninizi alın. Satıcı çok ilgiliydi, teşekkür ederim. 😍",A*** F***
+Y0427,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-05,5,"Bayıldım, cok guzel",G*** H***
+Y0428,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-05,5,beş yıldızı hak ediyor.,B*** S***
+Y0429,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-06,5,İnce askıları omuzdan düşmüyor,D*** A***
+Y0430,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-06,5,"dikişleri düzgün, iç göstermiyor",N*** R***
+Y0431,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-06,1,Teslimat çok yavaş.,N*** F***
+Y0432,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-06,4,Aynı gün kargoya verildi.,N*** İ***
+Y0433,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-06,5,"Çeyiz için aldım, gönül rahatlığıyla koydum. ❤️",Ş*** B***
+Y0434,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-06,4,bu fiyata bu kalite bulunmaz. Eksiksiz ve sorunsuz,Ö*** Ş***
+Y0435,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-06,2,"Kalitesiz, ipleri sarkıyor. Yazık oldu.",Z*** C***
+Y0436,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-06,5,"Salaş duruyor, çok sevdim.",H*** S***
+Y0437,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-06,4,Spora da gidiyorum bununla. Çok memnun kaldım.,H*** F***
+Y0438,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-06,4,beyazı sararmadı. Aynı gün kargoya verildi. Eksiksiz ve sorunsuz.,F*** B***
+Y0439,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-06,5,Koltuk örtüsü olarak bile kullanıyorum.,Y*** Ö***
+Y0440,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-06,3,"Eh işte, daha iyisi de var daha kötüsü de. Kararsız kaldım, belki değiştiririm.",R*** Ö***
+Y0441,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-07,1,"belden çok dar, oturunca sıkıyor",Ş*** D***
+Y0442,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-07,4,ailecek beğendik.,Ş*** H***
+Y0443,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-07,5,"Siyahı tam siyah, parlaklığı da abartılı değil.",H*** A***
+Y0444,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-07,5,"Yemeğe giderken giydim, iltifat aldım. Fiyat performans ürünü.",N*** Ü***
+Y0445,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-07,5,Tavsiye ederim.,M*** Y***
+Y0446,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-07,5,"Baskısı net, desende kayma yok",M*** C***
+Y0447,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-07,1,"38 bedenim, M bana küçük geldi. İade ettim",Z*** E***
+Y0448,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-07,4,"Hamileyken bile giydim, belini kıvırdım oldu.",Ü*** T***
+Y0449,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-07,5,Yıkadıktan sonra formunu korudu. Paket tertemiz geldi. 👍,C*** E***
+Y0450,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-07,5,"Bayıldım, çok güzel.",İ*** L***
+Y0451,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-07,5,"Çay içerken balkonda giyiyorum, tam ev hırkası.",Y*** Ş***
+Y0452,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-07,5,"Eşime aldım, bir tane daha istedi. 👍",P*** Ö***
+Y0453,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-08,4,"Üstüne blazer attım, ofise de gitti",Y*** P***
+Y0454,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-08,5,İnce askıları omuzdan düşmüyor. Satıcı ölçü konusunda yardımcı oldu.,T*** E***
+Y0455,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-08,1,"Kalıbı küçük, bacağımdan geçmedi",H*** G***
+Y0456,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-08,4,Dikiş yerleri rahatsız etmiyor.,H*** G***
+Y0457,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-08,5,"düz ve sade, tam aradığım tişört. Beklediğimden iyi çıktı",Z*** O***
+Y0458,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-08,5,Yakası yıkayınca bollaşmadı. Kuponla cok uyguna geldi. 👍,Ç*** N***
+Y0459,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-08,5,"çabuk kuruyor, yazlıkta çok işimize yaradı. Çok güzel paketlenmişti, küçük bir not bile vardı.",F*** Ş***
+Y0460,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-09,3,"Bir kere giydim, eh işte 🤷‍♀️",T*** F***
+Y0461,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-09,5,Teşekkürler,R*** D***
+Y0462,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-09,5,"Kumaşı yumuşacık, terletmiyor 😍",C*** E***
+Y0463,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-09,4,Eksiksiz ve sorunsuz. 😍,T*** V***
+Y0464,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-09,5,"Dizi iz yapmadı, çabuk kuruyor. Çok güzel paketlenmişti, küçük bir not bile vardı.",İ*** L***
+Y0465,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-09,5,"Günlük hayatta da giyiyorum, o kadar rahat. Kargocu cok kibardı. Teşekkürler.",Z*** N***
+Y0466,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-09,5,Toparlıyor ama sıkmıyor. Gönül rahatlığıyla alabilirsiniz,V*** V***
+Y0467,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-09,3,"henüz kullanmadım, kullanınca tekrar yazarım.",N*** T***
+Y0468,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-09,4,balkon minderleri için de aldım,E*** A***
+Y0469,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-09,5,"Kedi tüyü tutmuyor, benim için en önemlisi buydu",Z*** C***
+Y0470,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-09,1,"Yıkayınca çekti, giyilmez oldu",V*** N***
+Y0471,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-09,4,"Üçüncü alışım, kalitesi hiç değişmedi. Mağazadakinin yarı fiyatına aldım.",O*** H***
+Y0472,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-09,5,"beşli aldım, bir sene idare eder.",D*** K***
+Y0473,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-09,3,"Henüz kullanmadım, kullanınca tekrar yazarım. 🤷‍♀️",O*** B***
+Y0474,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-10,5,"Elbise cok şık duruyor, düğünde giydim herkes sordu. Tam istediğim gibi. 🌸",Ç*** K***
+Y0475,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-10,5,"Çok güzel paketlenmişti, küçük bir not bile vardı. Bayıldım, çok güzel.",Ö*** U***
+Y0476,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-10,5,squat yaparken içini göstermiyor. Kargo beklediğimden erken geldi. Tam istediğim gibi,T*** D***
+Y0477,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-10,5,"Çok beğendim, toptan almak istiyorum, numaram +90 500 000 00 34",İ*** D***
+Y0478,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-10,5,"Cepleri derin, çok pratik ❤️",V*** F***
+Y0479,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-10,5,iyi ki almışım,Z*** Ç***
+Y0480,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-10,4,"Anneme aldım, her yere onunla gidiyor. Paket tertemiz geldi.",U*** O***
+Y0481,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-10,5,"Üçüncü alışım, kalitesi hiç değişmedi. Kargo iki günde geldi. Yine alırım.",C*** L***
+Y0482,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-10,4,"baskısız düz tişört bulmak zordu, sonunda buldum. Hediye paketi istedim, çok şık yapmışlar 👏",Ç*** N***
+Y0483,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-10,2,Kargocu eve gelmeden şubeye bırakmış. Hiç memnun kalmadım. 👎,Ç*** T***
+Y0484,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-10,5,"klimalı odada üşütmüyor, tam kararında. İndirimde aldım, parasının hakkını veriyor.",T*** R***
+Y0485,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-11,4,"Üzerimde çok hoş durdu, bayıldım.",O*** D***
+Y0486,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-11,4,rengi odama cok yakıştı.,A*** Z***
+Y0487,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-11,5,"Toparlıyor ama sıkmıyor. İndirimde aldım, parasının hakkını veriyor. İyi ki almışım. ❤️",V*** L***
+Y0488,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-11,4,salonda herkes markasını soruyor.,Z*** R***
+Y0489,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-11,5,"hamileyken bile giydim, belini kıvırdım oldu. Fiyatına göre çok iyi.",L*** K***
+Y0490,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-11,3,"Hediye aldım, nasıl olduğunu bilmiyorum. Kararsız kaldım, belki değiştiririm.",F*** A***
+Y0491,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-11,5,Kılıfı takıp çıkarmak kolay. Fiyat performans ürünü,R*** H***
+Y0492,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-12,5,"Dökümlü duruyor, göbeği belli etmiyor. Kargocu çok kibardı. Herkese tavsiye ederim. 👍",H*** V***
+Y0493,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-12,3,"normal bir ürün, beklentinizi yüksek tutmayın",H*** A***
+Y0494,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-12,3,"Fotoğraftaki manken daha uzun, bende farklı durdu",F*** Ü***
+Y0495,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-12,5,"Satıcı çok ilgiliydi, teşekkür ederim.",Z*** Ç***
+Y0496,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-12,5,Fotoğraftaki renkle birebir aynı. Çok beğendim. 😍,Z*** Ç***
+Y0497,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-12,5,"Ev hediyesi olarak götürdüm, çok beğenildi. Kargo beklediğimden erken geldi. Kesinlikle alın. ❤️",R*** G***
+Y0498,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-12,5,"her renginden aldım, dolabın kurtarıcısı. Paket tertemiz geldi. Herkese tavsiye ederim.",K*** R***
+Y0499,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-12,5,"Oğlum da ben de giyiyoruz, çok rahat.",Ç*** D***
+Y0500,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-12,4,"yazlık için ideal, ince ve hafif. Yorumlara güvenip aldım, doğruymuş",V*** P***
+Y0501,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-12,5,"Oğlum da ben de giyiyoruz, çok rahat.",Ç*** D***
+Y0502,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-13,5,"Mezuniyet için almıştım, iyi ki almışım. Ertesi gün elimdeydi, cok hızlı.",S*** C***
+Y0503,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-13,5,Rengi odama çok yakıştı 🌸,H*** K***
+Y0504,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-13,5,Elinize sağlık.,Ç*** U***
+Y0505,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-13,4,"Mis gibi pamuk, sabaha kadar deliksiz uyudum. Bu fiyata bu kalite bulunmaz.",R*** P***
+Y0506,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-13,1,"Baldırdan dar, dolaşımı kesti.",R*** F***
+Y0507,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-13,3,"hediye aldım, nasıl olduğunu bilmiyorum. İdare eder, günlük giyilir",D*** A***
+Y0508,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-13,1,"Bedeni tutmadı, değişim yapacağım. Hiç memnun kalmadım.",M*** S***
+Y0509,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-13,5,"yıkadım, rengi atmadı. Mağaza güvenilir, daha önce de almıştım",S*** U***
+Y0510,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-13,5,Gri koltukla çok iyi gitti. Aynı gün kargoya verildi. Beklediğimden iyi çıktı ❤️,P*** P***
+Y0511,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-13,5,"Fermuarı gizli, çok düzgün dikilmiş. Paketleme özenliydi",Ü*** H***
+Y0512,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-13,5,kılıfı takıp çıkarmak kolay. Satıcı ölçü konusunda yardımcı oldu. Teşekkürler.,B*** T***
+Y0513,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-13,5,"Baskısız düz tişört bulmak zordu, sonunda buldum. Aynı gün kargoya verildi",R*** Y***
+Y0514,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-13,5,"düz ve sade, tam aradığım tişört. Fiyatına göre çok iyi",Ç*** U***
+Y0515,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-13,5,Kenar dikişleri çok temiz. Ailecek beğendik.,Y*** B***
+Y0516,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-13,4,koltuk örtüsü olarak bile kullanıyorum. Paketleme özenliydi,S*** V***
+Y0517,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-14,4,"Topukluyla da sporla da kombinledim, ikisi de oldu. Mağazadakinin yarı fiyatına aldım. Yine alırım.",Ö*** E***
+Y0518,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-14,5,"Dökümlü duruyor, göbeği belli etmiyor.",V*** C***
+Y0519,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-14,4,Yırtmacı tam kararında. İyi ki almışım,N*** V***
+Y0520,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-14,5,"Üzerimde çok hoş durdu, bayıldım. Ailecek beğendik",F*** S***
+Y0521,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-14,4,"Kızımın odası için aldım, çok sevdi.",Ü*** U***
+Y0522,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-14,4,Beş yıldızı hak ediyor.,N*** L***
+Y0523,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-14,4,kılıfı takıp çıkarmak kolay,Y*** İ***
+Y0524,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-14,5,"Dikiş payı bol, sökülecek gibi degil.",D*** L***
+Y0525,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-14,4,Satıcı sorularıma hemen cevap verdi,Ş*** A***
+Y0526,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-15,3,Standart bir ürün.,Ü*** Y***
+Y0527,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-15,3,"kararsız kaldım, belki değiştiririm. 🙂",E*** Y***
+Y0528,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-15,5,"Üstüne blazer attım, ofise de gitti. Paket tertemiz geldi.",Ç*** A***
+Y0529,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-15,5,yogada rahat hareket ediyorum. Tavsiye ederim.,Y*** M***
+Y0530,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-15,5,"Kız kardeşime aldım, elinden alamıyoruz. Favorim oldu.",Y*** M***
+Y0531,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-15,4,"Boyu kalçayı kapatıyor, tam istediğim",C*** Ç***
+Y0532,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-15,5,"Cepleri derin, çok pratik.",G*** T***
+Y0533,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-15,5,Dokusu kalın ve tok. 👍,Y*** P***
+Y0534,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-15,5,İş yerinde üniforma gibi giyiyorum. Ailecek beğendik.,D*** B***
+Y0535,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-15,5,"her renginden aldım, dolabın kurtarıcısı. Gönül rahatlığıyla alabilirsiniz.",Z*** F***
+Y0536,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-15,2,kumaşı sert ve kalitesiz. Bir daha almam,D*** V***
+Y0537,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-15,4,"Yazlık için ideal, ince ve hafif.",P*** F***
+Y0538,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-16,1,"Beden tablosuna göre aldım, yine de küçük geldi.",Z*** F***
+Y0539,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-16,3,"dikişi düzgün ama sırtı dar, kolumu kaldıramıyorum",F*** Z***
+Y0540,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-16,5,"Eşim çok beğendi. Çok güzel paketlenmişti, küçük bir not bile vardı",B*** G***
+Y0541,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-16,5,Dikiş yerleri rahatsız etmiyor. Kargo iki günde geldi.,D*** F***
+Y0542,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-16,5,İkinciyi de sipariş ettim. Beş yıldızı hak ediyor,N*** K***
+Y0543,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-16,5,"pilateste giyiyorum, çok memnunum.",Ü*** F***
+Y0544,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-16,5,"toparlıyor ama sıkmıyor. Ertesi gün elimdeydi, çok hızlı",Ç*** Ç***
+Y0545,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-16,2,"Bana büyük geldi, kalıbı cok bol",L*** G***
+Y0546,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-16,3,"Şimdilik bir sorun yok, yıkayınca göreceğiz.",Z*** N***
+Y0547,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-16,5,Kırlentlerime tam oldu. Kargo iki günde geldi. 🌸,B*** Z***
+Y0548,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-16,4,"Koltuğun havasını değiştirdi. Satıcı cok ilgiliydi, tesekkür ederim. Tavsiye ederim. ❤️",Ö*** Ü***
+Y0549,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-16,4,"Çocuklar üstünde tepiniyor, hâlâ yeni gibi. Herkese tavsiye ederim 👏",H*** A***
+Y0550,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-16,3,fena değil ama çok da bir özelliği yok.,Ü*** F***
+Y0551,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-17,2,"dikişi düzgün ama m aldım S gibi, bir beden büyük söyleyin.",U*** İ***
+Y0552,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-17,5,"Askıları ayarlanabiliyor, çok rahat ettim. Bayıldım, çok güzel.",Z*** R***
+Y0553,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-17,3,Standart bir ürün,G*** Y***
+Y0554,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-17,5,Sade ama iddialı bir elbise. Beş yıldızı hak ediyor,Y*** Ö***
+Y0555,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-17,3,"Yazlık eve aldım, orada iş görür. Orta kalite diyebilirim.",Ş*** V***
+Y0556,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-17,5,Kumaşı esnek ve terletmiyor. Mağazadakinin yarı fiyatına aldım.,F*** P***
+Y0557,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-17,5,"arkadaşım tavsiye etmişti, haklıymış.",Z*** U***
+Y0558,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-17,5,Salonda herkes markasını soruyor.,Y*** M***
+Y0559,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-17,5,"düğmeleri şık, kalitesiz durmuyor. İndirimde aldım, parasının hakkını veriyor. Hiç pişman olmadım",İ*** R***
+Y0560,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-17,5,"Yumuşacık, hiç kaşındırmıyor.",C*** H***
+Y0561,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-17,5,"Kedi tüyü tutmuyor, benim için en önemlisi buydu. Kutusu sağlam geldi.",P*** U***
+Y0562,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-17,4,"Işıkta tonu değişiyor, cok hoş. Fiyatına göre cok iyi.",V*** C***
+Y0563,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-17,5,"Dokusu çok hoş, nefes alıyor. Tam istediğim gibi",L*** Ü***
+Y0564,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-18,4,"Mezuniyet için almıştım, iyi ki almışım",Ş*** F***
+Y0565,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-18,3,"bir kere giydim, eh işte. 🤷‍♀️",C*** N***
+Y0566,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-18,5,"Düğmeleri şık, kalitesiz durmuyor. Mağazadakinin yarı fiyatına aldım. Çok memnun kaldım.",H*** E***
+Y0567,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-18,5,"rengi çok tatlı, her şeye uyuyor. Kutusu sağlam geldi.",C*** D***
+Y0568,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-18,5,Fotoğraftaki renkle birebir aynı. Favorim oldu.,L*** R***
+Y0569,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-18,4,"Çift kişilik yatağa bol bol yetiyor. Mağaza güvenilir, daha önce de almıştım",E*** Z***
+Y0570,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-19,2,"Kalıp çok dar kesilmiş, büyük beden bile olmadı. 😕",F*** B***
+Y0571,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-19,4,"siyahı tam siyah, parlaklığı da abartılı degil. Satıcı sorularıma hemen cevap verdi. Eksiksiz ve sorunsuz.",K*** N***
+Y0572,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-19,5,"Elbise çok şık duruyor, düğünde giydim herkes sordu 🌸",T*** R***
+Y0573,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-19,4,"Boyu tam istediğim gibi, diz altında bitiyor. Mağaza güvenilir, daha önce de almıştım. Çok memnun kaldım.",H*** G***
+Y0574,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-19,5,"Mis gibi pamuk, sabaha kadar deliksiz uyudum. Favorim oldu.",P*** M***
+Y0575,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-19,5,"çeyiz için aldım, gönül rahatlığıyla koydum. Kesinlikle alın. 👏",Z*** D***
+Y0576,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-19,5,"Squat yaparken içini göstermiyor. Ertesi gün elimdeydi, çok hızlı. Çok memnun kaldım 👍",İ*** N***
+Y0577,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-19,5,salonda herkes markasını soruyor. Ailecek beğendik 👏,Ü*** M***
+Y0578,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-19,3,"Fotoğraftaki manken daha uzun, bende farklı durdu.",A*** A***
+Y0579,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-19,5,Hafif ama üşütmüyor.,S*** G***
+Y0580,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-19,5,Göz alıcı bir parlaklığı var. Kesinlikle alın. 😍,M*** E***
+Y0581,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-19,5,"Dikiş payı bol, sökülecek gibi değil 🌸",D*** P***
+Y0582,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-19,5,"Beyazı sararmadı. Mağaza güvenilir, daha önce de almıştım. Yorumlara güvenip aldım, doğruymuş.",K*** R***
+Y0583,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-19,4,"Günlük kullanım için ideal. İndirimde aldım, parasının hakkını veriyor.",F*** V***
+Y0584,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-20,3,"idare eder, günlük kullanılır 🤷‍♀️",D*** S***
+Y0585,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-20,4,"Uyurken hışırdamıyor, çok rahat. Kargocu çok kibardı.",V*** B***
+Y0586,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-20,5,Rengi odama çok yakıştı. ❤️,H*** Ö***
+Y0587,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-20,3,"henüz giymedim, giyince tekrar yazarım. Hediye aldım, nasıl olduğunu bilmiyorum 🤷‍♀️",Ö*** G***
+Y0588,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-20,5,"Ofiste sandalyede asılı duruyor, her gün giyiyorum. Satıcı sorularıma hemen cevap verdi. Hiç pişman olmadım.",B*** F***
+Y0589,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-20,5,"Kumaşı tok, içini göstermiyor. Kargocu cok kibardı.",L*** Ç***
+Y0590,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-20,5,Oğlum başka pike istemiyor artık.,D*** C***
+Y0591,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-20,5,"desenleri zarif, göz yormuyor. Yine alırım",P*** H***
+Y0592,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-20,3,"Ne iyi ne kötü, ortalama bir ürün. Eh işte, daha iyisi de var daha kötüsü de.",R*** Z***
+Y0593,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-20,5,Çift kişilik yatağa bol bol yetiyor,Ü*** K***
+Y0594,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-21,2,"kalçadan oturmadı, kalıbı dar",H*** Ç***
+Y0595,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-21,5,"Davet için aldım, çok zarif bir elbise. Gönül rahatlığıyla alabilirsiniz",B*** Z***
+Y0596,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-21,4,"topukluyla da sporla da kombinledim, ikisi de oldu ❤️",Y*** Ü***
+Y0597,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-21,5,"Askıları ayarlanabiliyor, cok rahat ettim. Beklediğimden iyi çıktı",O*** R***
+Y0598,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-21,5,Omuzları güzel oturuyor.,L*** G***
+Y0599,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-21,5,Salona girenler hemen fark ediyor. Favorim oldu.,A*** F***
+Y0600,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-21,4,"mağaza güvenilir, daha önce de almıştım. 😍",B*** Ş***
+Y0601,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-21,4,pantolonun içine sokunca toplanmıyor. Paket tertemiz geldi.,P*** G***
+Y0602,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-21,5,"Tam oldu, normal bedeninizi alın.",Y*** G***
+Y0603,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-21,5,"Baskısız düz tişört bulmak zordu, sonunda buldum. Tam istediğim gibi.",Ö*** L***
+Y0604,Hepsiburada,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-21,5,oğlum başka pike istemiyor artık. Paket tertemiz geldi.,O*** R***
+Y0605,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-21,5,Çarşafı da kaliteli çıktı. Düşünmeden alın.,N*** N***
+Y0606,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-21,5,"Klimalı odada üşütmüyor, tam kararında. Favorim oldu.",E*** E***
+Y0607,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-22,2,"Paketi yırtık geldi, satıcı beni arasın lütfen: 0500 000 00 12",T*** H***
+Y0608,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-22,2,"Fiyatı uygun ama poşet yırtık geldi, nevresim lekeliydi",C*** F***
+Y0609,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-22,2,rengini sevdim ama teslimat söylenen günden beş gün sonra yapıldı.,Z*** D***
+Y0610,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-22,3,orta kalite diyebilirim. Fena degil ama cok da bir özelliği yok,P*** V***
+Y0611,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-22,5,"Düğmeleri şık, kalitesiz durmuyor. Kargocu çok kibardı. Eksiksiz ve sorunsuz.",U*** A***
+Y0612,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-22,4,Göz alıcı bir parlaklığı var. İyi ki almışım.,V*** L***
+Y0613,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-22,5,"Eşime aldım, bir tane daha istedi",G*** M***
+Y0614,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-22,5,gönül rahatlığıyla alabilirsiniz 👍,Ö*** R***
+Y0615,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-22,5,Yakası yıkayınca bollaşmadı. Aynı gün kargoya verildi. Kesinlikle alın.,P*** B***
+Y0616,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-22,5,Yakası yıkayınca bollaşmadı. Aynı gün kargoya verildi. Kesinlikle alın.,P*** B***
+Y0617,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-22,5,"Düğmeleri şık, kalitesiz durmuyor. Kargocu çok kibardı. Eksiksiz ve sorunsuz.",U*** A***
+Y0618,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-23,2,"Kalıbı dar geldi, değişim istiyorum. Bana ayse.ornek@example.com adresinden yazın.",H*** Y***
+Y0619,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-23,1,"Omuzları dar, dikişi patlayacak gibi. Bir daha almam.",Ş*** Ö***
+Y0620,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-23,4,"dikişleri düzgün, iç göstermiyor.",A*** N***
+Y0621,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-23,4,"Nişanda giydim, fotoğraflarda harika çıktı. Fiyat performans ürünü. Düşünmeden alın.",R*** E***
+Y0622,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-23,5,Fotoğrafta nasılsa aynısı geldi.,G*** İ***
+Y0623,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-23,1,"İncecik poşete koymuşlar, yırtılmış. Tavsiye etmiyorum.",Ç*** M***
+Y0624,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-23,2,"Paketleme cok kötü, köşeleri ezik ve yırtıktı. Hayal kırıklığı oldu",Y*** S***
+Y0625,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-23,4,"Fermuarı sağlam, dikişleri temiz. Düşünmeden alın",K*** K***
+Y0626,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-23,5,"Uyurken hışırdamıyor, çok rahat. Satıcı ölçü konusunda yardımcı oldu. 🌸",P*** S***
+Y0627,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-23,2,"beyaz diye aldım, sarımsı bir renk çıktı. Hayal kırıklığı oldu.",E*** M***
+Y0628,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-23,5,"Anneme aldım, her yere onunla gidiyor.",M*** A***
+Y0629,Hepsiburada,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-23,4,"Bej rengini aldım, siyahını da alacağım. Kargo iki günde geldi. Yorumlara güvenip aldım, doğruymuş",Y*** E***
+Y0630,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-23,5,"Misafir odasına aldım, cok şık durdu. Beş yıldızı hak ediyor.",M*** E***
+Y0631,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-24,2,"rengini sevdim ama kalıbı çok dar, nefes alamadım resmen",R*** F***
+Y0632,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-24,1,"kalıbı dar geldi, iade ediyorum.",H*** Ş***
+Y0633,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-24,3,"Normal bir ürün, beklentinizi yüksek tutmayın. 🙂",Ş*** G***
+Y0634,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-24,3,Standart bir ürün. 🙂,A*** B***
+Y0635,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,2,"hediye alacaktım, ezik kutuyla veremedim.",G*** Ö***
+Y0636,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,4,"Yıkadım, ne çekti ne soldu. Paket tertemiz geldi.",O*** F***
+Y0637,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,5,kaç yıldır arıyordum böylesini,T*** C***
+Y0638,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,4,Hem yazın hem kışın kullanılır. İyi ki almışım.,Ü*** Ş***
+Y0639,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,5,"kızımın odası için aldım, cok sevdi",Ö*** D***
+Y0640,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,5,"üçüncü takımım, hepsi hâlâ ilk günkü gibi. Kargo iki günde geldi. Favorim oldu.",Z*** K***
+Y0641,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-24,5,"bayıldım, çok güzel.",Ç*** H***
+Y0642,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-24,2,"rengi fotoğraftaki gibi degil, iade edeceğim",P*** M***
+Y0643,Hepsiburada,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-24,1,"fotoğraftaki renkle alakası yok, kırık beyaz geldi.",P*** G***
+Y0644,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-24,2,"rengi fotoğraftakinden farklı, beyaz degil krem geldi. İade ettim.",G*** U***
+Y0645,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-24,5,"kumaşı kaliteli, içini göstermiyor.",H*** O***
+Y0646,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-24,5,Karnı güzel topluyor. Herkese tavsiye ederim,D*** Y***
+Y0647,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-24,3,"Bir kere giydim, eh işte.",P*** A***
+Y0648,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-24,5,Kargocu çok kibardı,M*** F***
+Y0649,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-24,5,"ertesi gün elimdeydi, cok hızlı. Tam istediğim gibi.",P*** Ş***
+Y0650,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-24,5,Yazın terletmedi. İyi ki almışım.,N*** T***
+Y0651,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-24,5,günlük kullanım için ideal.,Ç*** N***
+Y0652,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-24,3,"henüz kullanmadım, kullanınca tekrar yazarım. 🙂",Ş*** M***
+Y0653,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-24,5,Katlayınca az yer kaplıyor. Fiyatına göre cok iyi.,S*** Ç***
+Y0654,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-24,5,Waffle dokusunu çok sevdim. Kutusu sağlam geldi. Hiç pişman olmadım,G*** K***
+Y0655,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-25,1,"kendi bedenimi aldım, içine giremedim. Düzeltilmesi lazım.",S*** F***
+Y0656,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-25,2,"göğüs kısmı çok dar, fermuarı kapanmadı. 😞",S*** L***
+Y0657,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-25,5,Yırtmacı tam kararında.,G*** C***
+Y0658,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-25,4,"Üstüne blazer attım, ofise de gitti. Paket tertemiz geldi. Hiç pişman olmadım.",D*** O***
+Y0659,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-25,5,"Annem çok beğendi, ona da bir tane söyledim. Mağaza güvenilir, daha önce de almıştım. 🌸",T*** Y***
+Y0660,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-25,5,deseni fotoğraftakinden bile hoş.,Ü*** V***
+Y0661,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-25,1,"Ekranda bembeyaz görünüyordu, gelen ürün bej. Yazık oldu.",R*** V***
+Y0662,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-25,4,"yazlık tam aradığım gömlek, ince ve ferah. Ertesi gün elimdeydi, çok hızlı",Z*** O***
+Y0663,Hepsiburada,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-25,4,"Dikişleri düzgün, düğmeleri sağlam",T*** P***
+Y0664,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-25,3,orta kalite diyebilirim.,F*** M***
+Y0665,Hepsiburada,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-25,4,Kotla çok güzel oldu.,L*** O***
+Y0666,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-25,3,"İdare eder, günlük giyilir.",F*** A***
+Y0667,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-25,5,"Koşuda aşağı kaymıyor, tam istediğim gibi. Beklediğimden iyi çıktı",T*** A***
+Y0668,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-25,5,"siyahı solmadı, üç kere yıkadım. Kuponla çok uyguna geldi.",Z*** E***
+Y0669,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-25,4,Ailecek beğendik,O*** N***
+Y0670,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-25,5,hafif ama üşütmüyor. Fiyatına göre çok iyi.,B*** İ***
+Y0671,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-25,5,Hafif ama üşütmüyor. 👍,E*** B***
+Y0672,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-25,5,omuzları güzel oturuyor. Yine alırım.,U*** D***
+Y0673,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-25,5,"Dikiş payı bol, sökülecek gibi değil. Kesinlikle alın. ❤️",B*** N***
+Y0674,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-25,5,"rengi canlı, salonuma çok yakıştı. Fiyat performans ürünü.",A*** O***
+Y0675,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-25,5,"Kayınvalideme hediye aldım, bayıldı. Çok memnun kaldım",N*** U***
+Y0676,Trendyol,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-26,3,"Hediye aldım, nasıl olduğunu bilmiyorum. Orta kalite diyebilirim.",İ*** E***
+Y0677,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-26,5,Ütü istemiyor desem yeridir.,C*** M***
+Y0678,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-26,5,"Çeyiz için aldım, gönül rahatlığıyla koydum. Aynı gün kargoya verildi. Beş yıldızı hak ediyor 😍",D*** N***
+Y0679,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-26,3,"Henüz giymedim, giyince tekrar yazarım.",Z*** M***
+Y0680,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-26,5,ofiste rahatlıkla giyiyorum. Kesinlikle alın.,A*** T***
+Y0681,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-26,5,"beli kaymıyor, sporda çok rahat. Fiyat performans ürünü. Elinize sağlık",V*** M***
+Y0682,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-26,4,Mağazadakinin yarı fiyatına aldım.,B*** F***
+Y0683,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-26,5,Kumaşı esnek ve terletmiyor.,Y*** S***
+Y0684,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-26,5,eksiksiz ve sorunsuz.,G*** T***
+Y0685,Hepsiburada,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-26,5,"Koltuğun havasını değiştirdi. Bayıldım, çok güzel.",Ö*** U***
+Y0686,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-26,4,kolları tam boyunda. Fiyat performans ürünü. Kesinlikle alın. 👍,K*** C***
+Y0687,Trendyol,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-26,5,Spora da gidiyorum bununla. Yine alırım,P*** Ö***
+Y0688,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-26,5,Koltuk örtüsü olarak bile kullanıyorum. Yine alırım.,O*** Z***
+Y0689,Hepsiburada,NBZ-001,Saten Elbise Siyah,Kadın Giyim,2026-12-27,5,"üzerimde çok hoş durdu, bayıldım.",C*** B***
+Y0690,Hepsiburada,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-27,1,"Paket ezik geldi, kutusu parçalanmıştı.",Ö*** K***
+Y0691,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-27,1,"Paket ıslak ve yırtık geldi, yeniden yıkamak zorunda kaldım. Üzüldüm açıkçası.",C*** R***
+Y0692,Trendyol,NBZ-002,Pamuk Nevresim Takımı,Ev Tekstili,2026-12-27,1,kargo takibi günlerce güncellenmedi.,D*** E***
+Y0693,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-27,1,"renk görseldekinden çok farklı, hayal kırıklığı.",İ*** L***
+Y0694,Trendyol,NBZ-003,Keten Gömlek Beyaz,Kadın Giyim,2026-12-27,4,Bol kesim sevenlere tavsiye ederim. 👍,B*** Z***
+Y0695,Trendyol,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-27,4,pahalı markalardan farkı yok. Çok beğendim.,A*** S***
+Y0696,Hepsiburada,NBZ-004,Yüksek Bel Spor Tayt,Kadın Giyim,2026-12-27,4,pahalı markalardan farkı yok.,G*** Ö***
+Y0697,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-27,5,"Yıkadım, tüylenme olmadı.",R*** O***
+Y0698,Trendyol,NBZ-005,Örme Hırka,Kadın Giyim,2026-12-27,5,"Fotoğraftaki renkle birebir aynı. Kargo beklediğimden erken geldi. Bayıldım, çok güzel.",H*** T***
+Y0699,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-27,5,"Yıkadım, rengi atmadı. Hediye paketi istedim, çok şık yapmışlar. 🌸",Ç*** K***
+Y0700,Trendyol,NBZ-006,Kadife Yastık Kılıfı,Ev Tekstili,2026-12-27,5,"Kedi tüyü tutmuyor, benim için en önemlisi buydu. Eksiksiz ve sorunsuz",N*** F***
+Y0701,Hepsiburada,NBZ-007,Basic Tişört,Kadın Giyim,2026-12-27,3,"idare eder, günlük giyilir. Ne iyi ne kötü, ortalama bir ürün.",İ*** K***
+Y0702,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-27,5,"Rengi pastel, odaya ferahlık kattı. Bu fiyata bu kalite bulunmaz. Yorumlara güvenip aldım, doğruymuş.",İ*** C***
+Y0703,Trendyol,NBZ-008,Pike Takımı,Ev Tekstili,2026-12-27,5,Yıkadıkça yumuşadı. Herkese tavsiye ederim.,O*** B***

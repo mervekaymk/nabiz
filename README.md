@@ -38,6 +38,21 @@ Sonra diğer paketler kurulur. Ekran kartı yoksa yalnızca bu komut yeterlidir:
 Tarayıcıda http://localhost:8501 açılır. İlk açılışta terminal e-posta sorarsa boş
 bırakıp Enter'a basın. Kapatmak için terminalde `Ctrl + C`.
 
+## Demo verisi
+
+`data/demo_yorumlar.csv` temsilîdir: ürünler, yorumlar, adlar, telefonlar ve e-postalar
+uydurmadır. Aynı dosya her zaman şu komutla yeniden üretilir:
+
+```powershell
+.venv\Scripts\python -m nabiz.demo_veri
+```
+
+Verinin planlanan hikâyeyi taşıdığını kontrol etmek için:
+
+```powershell
+.venv\Scripts\python -m testler.test_demo_veri
+```
+
 ## Klasör yapısı
 
 | Yol | İçerik |
@@ -45,4 +60,5 @@ bırakıp Enter'a basın. Kapatmak için terminalde `Ctrl + C`.
 | `app.py` | Ana sayfa ve menü |
 | `pages/` | Pano, Ürün Detayı, Haftalık Özet, Ölçüm sayfaları |
 | `nabiz/` | Bütün hesaplar: veri temizleme, analiz, uyarı, özet |
+| `testler/` | Kontrol betikleri |
 | `data/` | CSV ve JSON dosyaları (veritabanı yok) |
