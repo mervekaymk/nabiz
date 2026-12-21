@@ -190,6 +190,28 @@
         "fiyat-değer": 10,
         "satıcı iletişimi": 1
       }
+    },
+    {
+      "tur": 2,
+      "sozluk": "f2f2cb0b",
+      "yorum": 100,
+      "makro_f1": 0.7702,
+      "konu_f1": {
+        "beden-kalıp": 0.8889,
+        "kumaş-kalite": 0.8081,
+        "renk-görünüm": 0.5915,
+        "paketleme": 0.6667,
+        "kargo-teslimat": 0.7692,
+        "fiyat-değer": 0.8966
+      },
+      "gecen_yorum": {
+        "beden-kalıp": 43,
+        "kumaş-kalite": 57,
+        "renk-görünüm": 46,
+        "paketleme": 7,
+        "kargo-teslimat": 15,
+        "fiyat-değer": 14
+      }
     }
   ]
 }

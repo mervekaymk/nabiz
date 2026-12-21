@@ -106,6 +106,15 @@ def urun_konu_tablosu(tablo):
     return pd.DataFrame(satirlar)
 
 
+def ortak_konu_puanlari(turlar):
+    """Konu ölçümlerini adil karşılaştırır: hepsinde ölçülebilen konuların sayısı ve her turun ortalaması.
+
+    Bir turda hiç geçmeyen konu o turun ortalamasına girmez; bu yüzden genel puanlar birebir kıyaslanamaz.
+    """
+    ortak = [konu for konu in KONULAR if all(konu in tur["konu_f1"] for tur in turlar)]
+    return len(ortak), [sum(tur["konu_f1"][konu] for konu in ortak) / len(ortak) for tur in turlar]
+
+
 def haftalik_oran(tablo, konu=None):
     """Hafta hafta (pazartesi başlar) olumsuz oran. konu verilirse yalnızca o konudaki."""
     haftalar = tablo["tarih"].map(lambda gun: gun - timedelta(days=gun.weekday()))

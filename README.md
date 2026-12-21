@@ -100,7 +100,7 @@ alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.
 | Ölçüt | Hedef | Sonuç |
 |---|---|---|
 | Duygu, makro F1 (14.089 ayrılmış yorum) | ≥ 0,80 | **0,83** |
-| Konu, makro F1 (elle işaretlenmiş 100 yorum) | ≥ 0,70 | **0,49** (hedef tutmadı) |
+| Konu, makro F1 (elle işaretlenmiş 100 yorum, 6 konu) | ≥ 0,70 | **0,77** (ilk ölçüm: 0,49) |
 | 5.000 yorumun süresi (RTX 3050 Laptop) | < 2 dakika | **15,2 saniye** |
 
 Aynı test kümesinde hazır modelin puanı 0,86; ancak o da TRSAv1 ile eğitildiği için bu
@@ -123,14 +123,27 @@ konu ölçülür. Ölçülen yorumlarla yeniden ölçüm yapılmaz:
 .venv\Scripts\python -m olcum.olc --konu
 ```
 
-Konu sözlüğü bir konuyu bulduğunda çoğunlukla haklıdır (119 bulgunun 93'ü doğru), ama
-işaretlenen 171 konunun 78'ini kaçırır. En iyi sonuç kumaş-kalitede (0,79), en zayıfları
-paketleme (0,30) ve kargo-teslimatta (0,40). Satıcı iletişimi yalnızca 1 yorumda geçtiği için
-puanı (0,00) anlamlı değildir.
+Konu ölçümü iki kez yapıldı. İlkinde hedef tutmadı (0,49). Ardından kelime listesi, eğitim
+bölümündeki yorumlara bakılarak genişletildi ("elime çok hızlı ulaştı", "iç gösteriyor" gibi
+anlatımlar) ve ilk ölçümde kullanılmamış 100 yorumla yeniden ölçüldü:
 
-Bu ölçümden sonra kelime listesi, eğitim bölümündeki yorumlara bakılarak genişletildi
-("elime çok hızlı ulaştı", "iç gösteriyor" gibi anlatımlar). Yeni liste, ilk ölçümde
-kullanılmamış 100 yorumla ayrıca ölçülecek; 0,49 önceki listenin sonucudur.
+| Konu | 1. ölçüm | 2. ölçüm | 2. ölçümde geçtiği yorum |
+|---|---|---|---|
+| beden-kalıp | 0,73 | 0,89 | 43 |
+| kumaş-kalite | 0,79 | 0,81 | 57 |
+| renk-görünüm | 0,51 | 0,59 | 46 |
+| paketleme | 0,30 | 0,67 | 7 |
+| kargo-teslimat | 0,40 | 0,77 | 15 |
+| fiyat-değer | 0,73 | 0,90 | 14 |
+| satıcı iletişimi | 0,00 | ölçülemedi | 0 |
+| **Ortalama** | **0,49** | **0,77** | |
+
+- **İki ortalama birebir kıyaslanamaz:** Satıcı iletişimi ikinci ölçümde hiç geçmedi ve ortalamaya
+  girmedi. Aynı 6 konuyla bakınca puan 0,58'den 0,77'ye çıktı.
+- Liste bir konuyu bulduğunda çoğunlukla haklıdır (139 bulgunun 125'i doğru), ama işaretlenen
+  182 konunun 57'sini kaçırır. Kaçanların 25'i renk-görünümdedir.
+- 100 yorum küçük bir kümedir: yorumlar yeniden örneklenince puan %95 olasılıkla 0,69 ile 0,83
+  arasında çıkıyor.
 
 ## Kontroller
 

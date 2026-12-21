@@ -139,4 +139,5 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 ## Açık noktalar
 
-- **Konu hedefi tutmadı:** 21 Aralık 2026'da elle işaretlenmiş 100 yorumda makro F1 0,49 (hedef 0,70). İş planı 300 yorum diyor; sunumda "100 yorum" denir. Sözlük aynı gün eğitim bölümündeki yorumlarla genişletildi; 2. tur (`konu_etiketleme_2.xlsx`) işaretlenince ölçülecek. İki sonuç da gösterilir, işaretli yorumlara göre ayar yapılmaz.
+- **Konu ölçümü (21 Aralık 2026):** 1. tur 0,49 (hedef 0,70 tutmadı), sözlük eğitim yorumlarıyla genişletildi, 2. tur başka 100 yorumda 0,77. 2. turda satıcı iletişimi hiç geçmediği için ortalama 6 konuludur; aynı 6 konuda 0,58 → 0,77. En zayıf konu renk-görünüm (0,59). İki sonuç da gösterilir, işaretli yorumlara göre ayar yapılmaz.
+- İş planı 300 işaretli yorum diyor; sunumda "100 yorumluk iki ölçüm" denir.
