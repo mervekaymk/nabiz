@@ -40,6 +40,7 @@ nabiz/
 │   ├── analiz.py             Duygu modeli + konu sözlüğü
 │   ├── hesap.py              Bütün ekranların ortak sayıları (oran, dönem, haftalık seri)
 │   ├── uyari.py              Ani artış kuralı
+│   ├── geri_bildirim.py      "Sınıflandırma yanlış" düzeltmeleri
 │   ├── ozet.py               Bulgu puanlama ve şablon cümleler
 │   ├── konu_sozlugu.json     7 konu için anahtar kelimeler
 │   └── aksiyonlar.json       Konu → önerilen aksiyon
@@ -51,6 +52,7 @@ nabiz/
 ├── testler/
 │   ├── test_analiz.py        Konu bulma ve yorum bölme testi
 │   ├── test_demo_veri.py     Demo verisi planlanan hikâyeyi taşıyor mu?
+│   ├── test_geri_bildirim.py Düzeltme modelin yerine geçiyor mu?
 │   ├── test_maskeleme.py     Telefon ve e-posta maskeleme testi
 │   ├── test_toplayici.py     Toplayıcının internetsiz testi
 │   └── test_uyari.py         Oran hesabı ve uyarı kuralı testi

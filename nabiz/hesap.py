@@ -10,20 +10,21 @@ from datetime import timedelta
 
 import pandas as pd
 
-from nabiz import analiz, veri
+from nabiz import analiz, geri_bildirim, veri
 
 KONULAR = list(analiz.konu_desenleri())  # 7 konu, sözlükteki sırayla
 AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
 
 
 def verileri_birlestir():
-    """Yorumları analiz sonuçlarıyla birleştirir. Analiz yoksa ya da eskiyse None."""
+    """Yorumları analiz sonuçları ve satıcı düzeltmeleriyle birleştirir. Analiz yoksa None."""
     yorumlar, sonuclar = veri.yorumlari_yukle(), analiz.analizi_oku()
     if yorumlar is None or sonuclar is None:
         return None
     tablo = yorumlar.merge(sonuclar, on="yorum_id")
     if tablo.empty:
         return None
+    tablo = geri_bildirim.uygula(tablo)
     tablo["tarih"] = pd.to_datetime(tablo["tarih"]).dt.date
     # "a|b" metnini listeye çevir; böylece konu aramak kolaylaşır
     for sutun in ("konular", "olumsuz_konular"):

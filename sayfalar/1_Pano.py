@@ -27,6 +27,23 @@ def grafik_goster(sekil, yukseklik):
     st.plotly_chart(sekil, theme=None, config={"displayModeBar": False})
 
 
+def uyari_seridi(uyarilar):
+    """Panonun en üstündeki kırmızı şerit: ürün, konu, eski oran -> yeni oran, yorum sayısı."""
+    if uyarilar.empty:
+        st.caption("Son 7 günde ani artış gösteren konu yok.")
+        return
+    for u in uyarilar.itertuples():
+        sol, sag = st.columns([7, 1], vertical_alignment="center")
+        yildiz = "\\*" if u.yeni_urun else ""
+        sol.error(f"**{u.urun_adi} · {u.konu}:** {hesap.yuzde(u.eski_oran)}{yildiz} → **{hesap.yuzde(u.yeni_oran)}** "
+                  f"({u.toplam} yorumun {u.olumsuz} tanesi)", icon=":material/warning:")
+        if sag.button("İncele", key=f"incele-{u.urun_adi}-{u.konu}"):
+            st.session_state["incelenecek_urun"] = u.urun_adi
+            st.switch_page("sayfalar/2_Urun_Detayi.py")
+    st.caption("Olumsuz oran: önceki 30 gün → son 7 gün."
+               + (" \\* Yeni ürün: önceki oran yerine mağaza ortalaması." if uyarilar["yeni_urun"].any() else ""))
+
+
 def isi_haritasi(tablo):
     """Ürün x konu ısı haritası; en sorunlu ürün en üstte."""
     sayilar = hesap.urun_konu_tablosu(tablo)
@@ -105,8 +122,11 @@ if tablo is None:
     st.info("Henüz analiz edilmiş yorum yok. Ana sayfada veriyi yükleyip \"Analiz et\" düğmesine basın.")
     st.stop()
 
-# Filtreler: aşağıdaki kutuları, ısı haritasını ve listeyi birlikte etkiler
 bugun, ilk_gun = hesap.bugun(tablo), tablo["tarih"].min()
+uyarilar = uyari.uyarilari_bul(tablo, bugun)
+uyari_seridi(uyarilar)
+
+# Filtreler: aşağıdaki kutuları, ısı haritasını ve listeyi birlikte etkiler
 f1, f2, f3 = st.columns([1, 1, 2])
 pazaryeri = f1.multiselect("Pazaryeri", sorted(tablo["pazaryeri"].unique()), placeholder="Tümü")
 kategori = f2.multiselect("Kategori", sorted(tablo["kategori"].unique()), placeholder="Tümü")
@@ -131,7 +151,7 @@ kutular = st.columns(4)
 kutular[0].metric("Toplam yorum", len(secilen), help="Seçilen tarih aralığında")
 kutular[1].metric("Olumsuz oran", hesap.yuzde(hesap.oran(olumsuz, len(secilen))), help="Seçilen tarih aralığında")
 kutular[2].metric("Bu hafta yeni", len(bu_hafta), help=f"{hesap.tarih_yaz(bugun)} dahil son 7 gün")
-kutular[3].metric("Aktif uyarı", len(uyari.uyarilari_bul(tablo, bugun)), help="Son 7 gün, önceki 30 günle karşılaştırılır")
+kutular[3].metric("Aktif uyarı", len(uyarilar), help="Bütün mağaza. Son 7 gün, önceki 30 günle karşılaştırılır")
 
 st.subheader("Hangi üründe, hangi konuda sorun var?")
 st.caption("Her hücre, ürünün seçilen dönemdeki yorumlarının yüzde kaçının o konuda olumsuz olduğunu gösterir. "

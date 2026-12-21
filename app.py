@@ -8,7 +8,7 @@ import time
 
 import streamlit as st
 
-from nabiz import analiz, toplayici, veri
+from nabiz import analiz, hesap, toplayici, veri
 
 # Sayfa ayarı tek yerde durur ve bütün sayfalar için geçerlidir.
 st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
@@ -206,14 +206,11 @@ def analiz_bolumu():
         else:
             st.info("Bütün yorumlar zaten analiz edilmiş; yeniden analiz gerekmedi.")
 
-    sonuc = analiz.analizi_oku()
+    sonuc = hesap.verileri_birlestir()  # satıcının düzeltmeleri dahil
     if sonuc is None:
         return
-    sonuc = sonuc[sonuc["yorum_id"].isin(yorumlar["yorum_id"])]
     if len(sonuc) < len(yorumlar):
         st.warning(f"{len(yorumlar) - len(sonuc)} yorum henüz analiz edilmedi.")
-    if sonuc.empty:
-        return
     kutular = st.columns(3)
     for kutu, duygu in zip(kutular, ["olumlu", "nötr", "olumsuz"]):
         adet = int((sonuc["duygu"] == duygu).sum())
