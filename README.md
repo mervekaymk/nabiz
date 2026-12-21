@@ -4,10 +4,18 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 sınıflandıran, olumsuz yorumlardaki ani artışı uyaran ve haftalık "bu hafta neyi
 düzeltmeliyim" özeti üreten demo uygulama.
 
-> **Durum:** Geliştiriliyor. Şu an veri yükleme, linkten toplama, maskeleme ve analiz çalışıyor.
 > Demo verileri temsilîdir, gerçek ürün ya da kişilere ait değildir.
 
-BİL 4009 Girişimcilik Odaklı İş Planı dersi için hazırlanmaktadır.
+BİL 4009 Girişimcilik Odaklı İş Planı dersi için hazırlandı.
+
+## Neler yapıyor?
+
+- **Ana Sayfa:** Demo verisi, CSV/Excel dosyası ya da Trendyol ürün linkinden yorum alır; telefon ve
+  e-postaları maskeler, yorumları analiz eder.
+- **Pano:** Ani artış uyarıları, ürün × konu ısı haritası, haftalık grafik ve filtreler.
+- **Ürün Detayı:** Konulara göre dağılım, kaynak yorumlar ve "Sınıflandırma yanlış" düzeltmesi.
+- **Haftalık Özet:** En önemli 5 bulgu, öneriler, "Yapıldı" takibi, etki grafiği ve indirilebilir e-posta.
+- **Ölçüm:** Hedefler ve gerçek sonuçlar yan yana.
 
 ## Kurulum (Windows, bir kez)
 
@@ -41,7 +49,8 @@ bırakıp Enter'a basın. Kapatmak için terminalde `Ctrl + C`.
 ## Demo verisi
 
 `data/demo_yorumlar.csv` temsilîdir: ürünler, yorumlar, adlar, telefonlar ve e-postalar
-uydurmadır. Aynı dosya her zaman şu komutla yeniden üretilir:
+uydurmadır. Sunumdan önce kenar çubuğundaki "Demo modu: verileri sıfırla" düğmesi her şeyi
+başlangıç hâline getirir. Aynı dosya her zaman şu komutla yeniden üretilir:
 
 ```powershell
 .venv\Scripts\python -m nabiz.demo_veri
@@ -70,12 +79,46 @@ yalnızca herkese açık yorum sayfasında hazır gelen fotoğraflı yorumlar ok
 en fazla 30), robots.txt'e uyulur, istekler arasında en az 2 saniye beklenir, kullanıcı adı
 alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.
 
-## Analiz
+## Analiz ve modeller
 
-- **Duygu:** `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased` (ilk
-  çalıştırmada yaklaşık 700 MB iner). Bu model giyim yorumlarında henüz güvenilir değildir;
-  kendi ince ayarlı modelimiz hazırlanıyor.
+- **Duygu:** BERTurk (`dbmdz/bert-base-turkish-cased`), TRSAv1 veri setiyle
+  (`maydogan/Turkish_SentimentAnalysis_TRSAv1`, 150 bin yorum) ince ayarlandı. Model dosyası büyük
+  olduğu için depoda yoktur; şu komut üretir (yaklaşık 450 MB iner; RTX 3050 ile 22 dakika sürdü):
+
+```powershell
+.venv\Scripts\python -m olcum.ince_ayar
+```
+
+- `models/berturk-nabiz` yoksa hazır model kullanılır:
+  `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased` (yaklaşık 700 MB iner).
 - **Konu:** `nabiz/konu_sozlugu.json` içindeki kelimeler. Sonu `*` olan kelime ek alabilir.
+- **İsteğe bağlı:** `ANTHROPIC_API_KEY` tanımlıysa özet cümleleri Claude'a daha doğal yazdırılabilir.
+  Yoksa şablon cümleler kullanılır.
+
+## Ölçüm sonuçları
+
+| Ölçüt | Hedef | Sonuç |
+|---|---|---|
+| Duygu, makro F1 (14.089 ayrılmış yorum) | ≥ 0,80 | **0,83** |
+| Konu, makro F1 | ≥ 0,70 | ölçülecek (elle etiketli küme bekleniyor) |
+| 5.000 yorumun süresi (RTX 3050 Laptop) | < 2 dakika | **15,2 saniye** |
+
+Aynı test kümesinde hazır modelin puanı 0,86; ancak o da TRSAv1 ile eğitildiği için bu
+yorumları önceden görmüş olabilir.
+
+**Giyimdeki fark:** TRSAv1 ağırlıkla kozmetik yorumudur ve içindeki giyim yorumlarının neredeyse
+tamamı olumsuzdur. Hazır model bu yüzden "Kumaşı çok güzel, bayıldım" cümlesine olumsuz diyor.
+Eğitim verisini dengeleyerek temsilî demo yorumlarındaki makro F1'i 0,53'ten 0,75'e çıkardık.
+
+```powershell
+.venv\Scripts\python -m olcum.olc
+```
+
+## Kontroller
+
+```powershell
+foreach ($t in "analiz","demo_veri","geri_bildirim","maskeleme","ozet","toplayici","uyari") { .venv\Scripts\python -m testler.test_$t }
+```
 
 ## Klasör yapısı
 
@@ -84,5 +127,6 @@ alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.
 | `app.py` | Ana sayfa ve menü |
 | `sayfalar/` | Pano, Ürün Detayı, Haftalık Özet, Ölçüm sayfaları |
 | `nabiz/` | Bütün hesaplar: veri temizleme, analiz, uyarı, özet |
+| `olcum/` | İnce ayar, ölçüm betiği ve sonuçlar |
 | `testler/` | Kontrol betikleri |
 | `data/` | CSV ve JSON dosyaları (veritabanı yok) |

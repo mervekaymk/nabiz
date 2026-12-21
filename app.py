@@ -8,7 +8,7 @@ import time
 
 import streamlit as st
 
-from nabiz import aksiyon, analiz, hesap, toplayici, veri
+from nabiz import aksiyon, analiz, geri_bildirim, hesap, toplayici, veri
 
 # Sayfa ayarı tek yerde durur ve bütün sayfalar için geçerlidir.
 st.set_page_config(page_title="Nabız", page_icon="💙", layout="wide")
@@ -41,15 +41,47 @@ def temizle_ve_kaydet(ham, eslestirme):
     st.session_state["rapor"] = rapor
 
 
+def demo_verisini_yukle():
+    """Demo verisini temizleyip kaydeder; aksiyon geçmişini demonun başlangıcına getirir."""
+    with open(veri.DEMO_DOSYASI, "rb") as dosya:
+        ham = veri.dosya_oku(dosya, veri.DEMO_DOSYASI.name)
+    temizle_ve_kaydet(ham, veri.sutunlari_tahmin_et(ham.columns))
+    aksiyon.demo_kaydini_yukle()
+
+
 def demo_yukleme():
     """Tek tıkla demo verisini yükler."""
     st.markdown("**Demo verisi**")
     st.write("Temsilî yorumlarla uygulamayı hemen deneyin.")
     if st.button("Demo verisini yükle", type="primary"):
-        with open(veri.DEMO_DOSYASI, "rb") as dosya:
-            ham = veri.dosya_oku(dosya, veri.DEMO_DOSYASI.name)
-        temizle_ve_kaydet(ham, veri.sutunlari_tahmin_et(ham.columns))
-        aksiyon.demo_kaydini_yukle()
+        demo_verisini_yukle()
+
+
+@st.dialog("Demo modu")
+def sifirlama_penceresi():
+    """Sunumdan önce her şeyi demonun başlangıç hâline getirir. Silmeden önce onay ister."""
+    st.write("Yüklediğiniz veri, analiz sonuçları, düzeltmeler ve \"Yapıldı\" işaretleri silinir; "
+             "demo verisi yeniden yüklenir. Bu işlem geri alınamaz.")
+    if st.button("Sıfırla ve demo verisini yükle", type="primary"):
+        analiz.ANALIZ_DOSYASI.unlink(missing_ok=True)
+        geri_bildirim.DOSYA.unlink(missing_ok=True)
+        demo_verisini_yukle()
+        st.switch_page(ana_sayfa_kaydi)
+
+
+def kenar_cubugu():
+    """Menünün altındaki demo modu düğmesi."""
+    if st.sidebar.button("Demo modu: verileri sıfırla", help="Demo verisini baştan yükler"):
+        sifirlama_penceresi()
+
+
+def veri_notu():
+    """Her sayfanın üstünde, gösterilen verinin ne olduğunu söyler."""
+    tablo = veri.yorumlari_yukle()
+    if tablo is None or veri.demo_mu(tablo):
+        st.caption("Veriler temsilîdir; gerçek ürün ya da kişilere ait değildir.")
+    else:
+        st.caption("Yüklediğiniz veri gösteriliyor.")
 
 
 def dosya_yukleme():
@@ -254,11 +286,15 @@ def ana_sayfa():
 # Soldaki menü. Dosya adlarında Türkçe harf kullanmıyoruz (Windows'ta sorun
 # çıkarabilir); ekranda görünecek adları burada veriyoruz. Klasörün adı "pages" değil,
 # çünkü Streamlit o adı görünce bu menü yerine dosya adlarını listeleyebiliyor.
+st.logo("gorsel/logo.svg", size="large")
+ana_sayfa_kaydi = st.Page(ana_sayfa, title="Ana Sayfa", default=True)
 menu = st.navigation([
-    st.Page(ana_sayfa, title="Ana Sayfa", default=True),
+    ana_sayfa_kaydi,
     st.Page("sayfalar/1_Pano.py", title="Pano"),
     st.Page("sayfalar/2_Urun_Detayi.py", title="Ürün Detayı"),
     st.Page("sayfalar/3_Haftalik_Ozet.py", title="Haftalık Özet"),
     st.Page("sayfalar/4_Olcum.py", title="Ölçüm"),
 ])
+kenar_cubugu()
+veri_notu()
 menu.run()

@@ -48,6 +48,7 @@ nabiz/
 │   └── aksiyonlar.json       Konu → önerilen aksiyon
 ├── olcum/
 │   ├── ince_ayar.py          BERTurk ince ayarı
+│   ├── olc.py                Duygu, konu ve hız ölçümü (sonuc.json'ı yazar)
 │   ├── test.csv              Eğitimde kullanılmayan test kümesi (git'e girmez)
 │   ├── konu_etiketli.csv     Elle etiketli konu kümesi (isteğe bağlı)
 │   └── sonuc.json            Ölçüm sonuçları
@@ -59,6 +60,7 @@ nabiz/
 │   ├── test_ozet.py          Bulgu, cümle, aksiyon ve etki testi
 │   ├── test_toplayici.py     Toplayıcının internetsiz testi
 │   └── test_uyari.py         Oran hesabı ve uyarı kuralı testi
+├── gorsel/logo.svg           Kenar çubuğundaki logo
 ├── data/
 │   ├── demo_yorumlar.csv     Üretilen temsilî veri
 │   ├── yorumlar.csv          Temizlenmiş, maskelenmiş yorumlar
@@ -78,11 +80,11 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 ## Alan kuralları
 
-**Duygu:** olumlu / olumsuz / nötr. `models/berturk-nabiz` varsa o kullanılır (temel model `dbmdz/bert-base-turkish-cased`, veri `maydogan/Turkish_SentimentAnalysis_TRSAv1`). Yoksa hazır model: `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased`. CUDA varsa ekran kartı, yoksa işlemci. Grup 32, en fazla 128 token.
+**Duygu:** olumlu / olumsuz / nötr. `models/berturk-nabiz` varsa o kullanılır (temel model `dbmdz/bert-base-turkish-cased`, veri `maydogan/Turkish_SentimentAnalysis_TRSAv1`). Yoksa hazır model: `incidelen/bert-base-multilingual-turkish-sentiment-analysis-cased`. TRSAv1 ağırlıkla kozmetiktir ve giyim yorumlarının neredeyse tamamı olumsuzdur (6.406'nın 6.372'si); bu yüzden `ince_ayar.py` olumlu ve nötr yorumları "giydirir", olumsuz giyim yorumlarını azaltır. Demo cümleleri eğitime asla girmez. Sonuç: test makro F1 0,83 (hazır 0,86, testi görmüş olabilir), demo 0,75 (hazır 0,53). CUDA varsa ekran kartı, yoksa işlemci. Grup 32, en fazla 128 token.
 
-**Karışık yorumlar:** Yorum cümle sonlarından ve "ama / fakat / ancak / lakin" bağlaçlarından bölünür; bir konu yalnızca kendi parçası olumsuzsa `olumsuz_konular` sütununa girer. Olumsuz oran bu sütundan hesaplanır.
+**Karışık yorumlar:** Yorum cümle sonlarından ve "ama / fakat / ancak / lakin" bağlaçlarından bölünür; bir konu yalnızca kendi parçası olumsuzsa `olumsuz_konular` sütununa girer. Yorumun geneli olumluysa hiçbir konu şikâyet sayılmaz (demo verisinde yanlış olumsuz konuyu 142'den 79'a indirdi). Olumsuz oran bu sütundan hesaplanır.
 
-**Analiz önbelleği:** `analiz.csv` içindeki `surum`, model adı ve sözlükten üretilir; ikisinden biri değişince yorumlar yeniden analiz edilir. `USE_HUB_KERNELS=NO` kalmalı: transformers aksi hâlde internetten kod indirir.
+**Analiz önbelleği:** `analiz.csv` içindeki `surum`, model, eğitim zamanı, sözlük ve `KURAL` sayısından üretilir; biri değişince yorumlar yeniden analiz edilir. `USE_HUB_KERNELS=NO` kalmalı: transformers aksi hâlde internetten kod indirir.
 
 **Konu (7):** beden-kalıp, kumaş-kalite, renk-görünüm, paketleme, kargo-teslimat, fiyat-değer, satıcı iletişimi. Sözlükle bulunur; bir yorum birden fazla konuya girebilir, hiçbirine girmezse "diğer". Eşleşen kelime saklanır. Küçük harfe çevirmeden önce `İ→i`, `I→ı` dönüşümü yapılır; düz `lower()` Türkçede yanlış sonuç verir.
 
@@ -90,7 +92,7 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **Uyarı:** Son 7 günün olumsuz oranı, önceki 30 günün oranının 2 katını geçerse ve son 7 günde o konuda en az 5 yorum varsa. Geçmişi 30 günden kısa üründe karşılaştırma değeri, tüm ürünlerin o konudaki ortalamasıdır.
 
-**Haftalık özet:** En önemli 5 bulgu. Seçilen haftanın sonundaki son 14 gün, ondan önceki 30 günle karşılaştırılır (iş planındaki "son 14 gündeki 38 yorumun 11'i, önceki ay %6" cümlesiyle aynı dönem). Puan = olumsuz yorum sayısı × (yeni oran / önceki oran), en az 3 şikâyet. Önceki oran 0 ise 1 şikâyet varmış gibi hesaplanır. Uyarı ve özet aynı fonksiyonu kullanır: `hesap.karsilastir`.
+**Haftalık özet:** En önemli 5 bulgu. Seçilen haftanın sonundaki son 14 gün, ondan önceki 30 günle karşılaştırılır (iş planındaki "son 14 gündeki 38 yorumun 11'i, önceki ay %6" cümlesiyle aynı dönem). Puan = olumsuz yorum sayısı × (yeni oran / önceki oran), en az 3 şikâyet. Kat en fazla 3 sayılır; yoksa önceki oranı çok küçük olan az şikâyetli konu öne geçiyordu. Önceki oran 0 ise 1 şikâyet varmış gibi hesaplanır. Uyarı ve özet aynı fonksiyonu kullanır: `hesap.karsilastir`.
 
 **Aksiyon ve etki:** "Yapıldı" tarihi verideki "bugün"dür. Etkide "sonra" dönemi aksiyonun ertesi günü başlar. Demo verisi yüklenince geçmiş, taytın 1 Aralık 2026 tarihli hazır kaydına döner.
 
@@ -106,7 +108,7 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **Dil modeli API'si:** İsteğe bağlı. `ANTHROPIC_API_KEY` yoksa şablon kullanılır ve uygulama eksiksiz çalışır. API'ye yalnızca maskelenmiş yorum ve hesaplanmış sayı gider.
 
-**Ölçüm hedefleri:** Duygu makro F1 ≥ 0,80; konu F1 ≥ 0,70; 5.000 yorum < 2 dakika.
+**Ölçüm hedefleri:** Duygu makro F1 ≥ 0,80; konu F1 ≥ 0,70; 5.000 yorum < 2 dakika. Hız, birbirinden farklı 5.000 yorumla ölçülür: aynı metin bir kez analiz edildiği için tekrarlı veri süreyi kısa gösterir. Konu ölçümü `olcum/konu_etiketli.csv` (yorum_metni, dogru_konular) gelince yapılır.
 
 ## Kapsam dışı (slaytta "sonraki sürüm")
 
@@ -136,5 +138,4 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 ## Açık noktalar
 
-- **Duygu modeli giyimde güvenilir değil (4b'de çözülecek):** TRSAv1 ağırlıkla kozmetik yorumudur; giyim kelimesi geçen 6.406 yorumun 6.372'si olumsuz. Hazır model bu yüzden "Kumaşı çok güzel, bayıldım" cümlesine olumsuz diyor (demo verisinde makro F1 0,53). İnce ayarda eğitim kümesi dengelenmeli: olumlu ve nötr yorumlarda kozmetik kelimeleri giyim kelimeleriyle değiştirilir, giyim geçen olumsuzlar azaltılır. 1 dakikalık denemede demo F1 0,53 → 0,65 oldu. Demo cümleleri eğitime asla girmez.
 - **Konu ölçümü:** İş planı 300, geliştirme planı 100 elle etiketli yorum diyor. Kaç yorum etiketlenirse sayfada o sayı yazılır.

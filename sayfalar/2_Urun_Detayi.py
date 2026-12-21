@@ -92,7 +92,10 @@ def konu_bolumu(tablo, konu, olumsuz, gecen):
             st.caption(f"Dönemdeki {len(tablo)} yorumun {hesap.yuzde(hesap.oran(olumsuz, len(tablo)))} kadarı "
                        "bu konuda olumsuz.")
         hepsi = gecen > ORNEK_SAYISI and st.toggle(f"{gecen} yorumun hepsini göster", key=f"hepsi-{konu}")
-        for yorum in ilgili.head(None if hepsi else ORNEK_SAYISI).itertuples():
+        if not hepsi:  # ilk 3 örnek + satıcının düzelttikleri (geri alabilsin diye)
+            ilk_uc = ilgili["yorum_id"].isin(ilgili["yorum_id"].head(ORNEK_SAYISI))
+            ilgili = ilgili[ilk_uc | ilgili["duzeltildi"]]
+        for yorum in ilgili.itertuples():
             yorum_goster(yorum, konu)
 
 
