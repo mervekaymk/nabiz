@@ -7,6 +7,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from nabiz import analiz
+
 SONUC_DOSYASI = Path(__file__).resolve().parent.parent / "olcum" / "sonuc.json"
 HEDEF_DUYGU, HEDEF_KONU, HEDEF_SANIYE = 0.80, 0.70, 120
 DUYGULAR = ["olumsuz", "nötr", "olumlu"]
@@ -50,11 +52,14 @@ if not SONUC_DOSYASI.exists():
     st.info("Henüz ölçüm yapılmadı. Ölçmek için: python -m olcum.olc")
     st.stop()
 sonuc = json.loads(SONUC_DOSYASI.read_text(encoding="utf-8"))
-modeller, hiz, konu = sonuc["modeller"], sonuc["hiz"], sonuc["konu"]
+modeller, hiz, konu_turlari = sonuc["modeller"], sonuc["hiz"], sonuc["konu"]
+konu = konu_turlari[-1] if konu_turlari else None  # en son işaretlenen yorumların sonucu
 bizim = modeller[0]
 tarih = ".".join(reversed(sonuc["tarih"].split("-")))
 test_sayisi = f"{sonuc['test_yorumu']:,}".replace(",", ".")
 hiz_sayisi = f"{hiz['yorum']:,}".replace(",", ".")
+
+guncel_liste = bool(konu) and konu["sozluk"] == analiz.sozluk_surumu()
 
 st.header("Hedefler ve sonuçlar")
 st.caption(f"Son ölçüm: {tarih}. Sonuçlar olduğu gibi yazılır; hedef tutmasa da değiştirilmez.")
@@ -64,7 +69,7 @@ olcut(kutular[0], "Duygu (makro F1)", ondalik(f1), "en az 0,80", f1 >= HEDEF_DUY
       f"{bizim['ad']}, eğitimde kullanılmayan {test_sayisi} yorum")
 if konu:
     olcut(kutular[1], "Konu (makro F1)", ondalik(konu["makro_f1"]), "en az 0,70", konu["makro_f1"] >= HEDEF_KONU,
-          f"Elle etiketlenmiş {konu['yorum']} yorum")
+          f"Elle etiketlenmiş {konu['yorum']} yorum" + ("" if guncel_liste else "; önceki kelime listesiyle"))
 else:
     olcut(kutular[1], "Konu (makro F1)", "–", "en az 0,70", None, "Elle etiketli küme bekleniyor")
 olcut(kutular[2], f"{hiz_sayisi} yorumun süresi", f"{ondalik(hiz['saniye'], 1)} sn", "2 dakikadan kısa",
@@ -101,6 +106,11 @@ st.caption(f"Demo yorumları: {sonuc['demo_yorumu']} temsilî yorum; eğitimde k
 
 if konu:
     st.header("Konu bazında sonuç")
+    if len(konu_turlari) > 1:  # kelime listesi geliştirildikten sonra yeni yorumlarla yapılan ölçümler
+        st.write(" → ".join(f"{k['tur']}. ölçüm: **{ondalik(k['makro_f1'])}** ({k['yorum']} yorum)" for k in konu_turlari)
+                 + ". Her ölçüm farklı yorumlarla yapıldı.")
+    if not guncel_liste:
+        st.info("Bu ölçümden sonra kelime listesi geliştirildi. Yeni liste, daha önce görmediği yorumlarla ölçülecek.")
     st.dataframe(pd.DataFrame([
         {"Konu": ad, "F1": ondalik(puan), "Konunun geçtiği yorum": konu["gecen_yorum"][ad]}
         for ad, puan in konu["konu_f1"].items()

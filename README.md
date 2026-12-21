@@ -115,7 +115,8 @@ Eğitim verisini dengeleyerek temsilî demo yorumlarındaki makro F1'i 0,53'ten 
 ```
 
 Konu ölçümü için önce işaretlenecek 100 yorumluk Excel dosyası üretilir
-(`olcum/konu_etiketleme.xlsx`), elle doldurulur, sonra yalnızca konu ölçülür:
+(`olcum/konu_etiketleme.xlsx`, sonraki turlarda `_2`, `_3`), elle doldurulur, sonra yalnızca
+konu ölçülür. Ölçülen yorumlarla yeniden ölçüm yapılmaz:
 
 ```powershell
 .venv\Scripts\python -m olcum.etiketle
@@ -126,6 +127,10 @@ Konu sözlüğü bir konuyu bulduğunda çoğunlukla haklıdır (119 bulgunun 93
 işaretlenen 171 konunun 78'ini kaçırır. En iyi sonuç kumaş-kalitede (0,79), en zayıfları
 paketleme (0,30) ve kargo-teslimatta (0,40). Satıcı iletişimi yalnızca 1 yorumda geçtiği için
 puanı (0,00) anlamlı değildir.
+
+Bu ölçümden sonra kelime listesi, eğitim bölümündeki yorumlara bakılarak genişletildi
+("elime çok hızlı ulaştı", "iç gösteriyor" gibi anlatımlar). Yeni liste, ilk ölçümde
+kullanılmamış 100 yorumla ayrıca ölçülecek; 0,49 önceki listenin sonucudur.
 
 ## Kontroller
 

@@ -17,7 +17,7 @@ from sklearn.metrics import confusion_matrix, f1_score
 
 from nabiz import analiz, hesap, veri
 from nabiz.demo_veri import demo_verisi_uret
-from olcum.etiketle import ETIKET_DOSYASI, etiketleri_oku
+from olcum.etiketle import etiket_dosyasi, etiketleri_oku, son_tur
 
 KLASOR = Path(__file__).resolve().parent
 TEST_DOSYASI = KLASOR / "test.csv"
@@ -74,9 +74,9 @@ def hiz_olc(metinler):
             "cihaz": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "İşlemci"}
 
 
-def konu_olc(dosya=ETIKET_DOSYASI):
-    """Elle işaretlenen yorumlarda konu bazında F1; işaretlenen yorum yoksa None."""
-    etiketler = etiketleri_oku(dosya) if dosya.exists() else []
+def konu_olc(tur):
+    """O turda elle işaretlenen yorumlarda konu bazında F1; işaretlenen yorum yoksa None."""
+    etiketler = etiketleri_oku(etiket_dosyasi(tur))
     bulunan = [set(analiz.konu_bul(metin)) for metin, _ in etiketler]
     konu_f1, gecen = {}, {}
     for konu in hesap.KONULAR:
@@ -87,20 +87,38 @@ def konu_olc(dosya=ETIKET_DOSYASI):
             gecen[konu] = sum(dogru)
     if not konu_f1:
         return None
-    return {"yorum": len(etiketler), "makro_f1": round(sum(konu_f1.values()) / len(konu_f1), 4),
+    return {"tur": tur, "sozluk": analiz.sozluk_surumu(), "yorum": len(etiketler), "makro_f1": round(sum(konu_f1.values()) / len(konu_f1), 4),
             "konu_f1": konu_f1, "gecen_yorum": gecen}
+
+
+def konulari_guncelle(kayitli):
+    """Ölçülmemiş turları ölçer, eski sonuçları olduğu gibi bırakır.
+
+    Ölçülen yorumlarla yeniden ölçüm yapılmaz: kelime listesi o yorumların hataları görüldükten
+    sonra değişmiş olabilir ve puan olduğundan iyi çıkar. İşaretlenen yorum sayısı artarsa ölçülür.
+    """
+    sonuclar = {sonuc["tur"]: sonuc for sonuc in kayitli}
+    for tur in range(1, son_tur() + 1):
+        isaretli = len(etiketleri_oku(etiket_dosyasi(tur)))
+        if isaretli and isaretli != sonuclar.get(tur, {}).get("yorum"):
+            sonuclar[tur] = konu_olc(tur)
+    return [sonuclar[tur] for tur in sorted(sonuclar) if sonuclar[tur]]
+
+
+def onceki_sonuc():
+    return json.loads(SONUC_DOSYASI.read_text(encoding="utf-8")) if SONUC_DOSYASI.exists() else {}
 
 
 def yalniz_konu():
     """Duygu ve hız sonuçlarına dokunmadan yalnızca konu sonucunu yeniler."""
-    sonuc = json.loads(SONUC_DOSYASI.read_text(encoding="utf-8"))
-    sonuc["konu"] = konu_olc()
+    sonuc = onceki_sonuc()
+    sonuc["konu"] = konulari_guncelle(sonuc["konu"])
     kaydet(sonuc)
 
 
 def kaydet(sonuc):
     SONUC_DOSYASI.write_text(json.dumps(sonuc, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Hız:", sonuc["hiz"], "| Konu:", sonuc["konu"] or "işaretlenmiş yorum yok, ölçülecek")
+    print("Hız:", sonuc["hiz"], "| Konu:", [(k["tur"], k["yorum"], k["makro_f1"]) for k in sonuc["konu"]] or "ölçülecek")
 
 
 def olc():
@@ -121,7 +139,7 @@ def olc():
             "yanlilik": yanlilik_sonucu,
         })
         print(ad, {kume: sonuc["modeller"][-1][kume]["makro_f1"] for kume in ("test", "demo", "yanlilik")}, flush=True)
-    sonuc["konu"] = konu_olc()
+    sonuc["konu"] = konulari_guncelle(onceki_sonuc().get("konu", []))
     kaydet(sonuc)
 
 

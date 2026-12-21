@@ -166,26 +166,30 @@
     "saniye": 15.2,
     "cihaz": "NVIDIA GeForce RTX 3050 Laptop GPU"
   },
-  "konu": {
-    "yorum": 100,
-    "makro_f1": 0.4934,
-    "konu_f1": {
-      "beden-kalıp": 0.7302,
-      "kumaş-kalite": 0.7879,
-      "renk-görünüm": 0.5085,
-      "paketleme": 0.3,
-      "kargo-teslimat": 0.4,
-      "fiyat-değer": 0.7273,
-      "satıcı iletişimi": 0.0
-    },
-    "gecen_yorum": {
-      "beden-kalıp": 39,
-      "kumaş-kalite": 59,
-      "renk-görünüm": 30,
-      "paketleme": 13,
-      "kargo-teslimat": 19,
-      "fiyat-değer": 10,
-      "satıcı iletişimi": 1
+  "konu": [
+    {
+      "tur": 1,
+      "sozluk": "31295fea",
+      "yorum": 100,
+      "makro_f1": 0.4934,
+      "konu_f1": {
+        "beden-kalıp": 0.7302,
+        "kumaş-kalite": 0.7879,
+        "renk-görünüm": 0.5085,
+        "paketleme": 0.3,
+        "kargo-teslimat": 0.4,
+        "fiyat-değer": 0.7273,
+        "satıcı iletişimi": 0.0
+      },
+      "gecen_yorum": {
+        "beden-kalıp": 39,
+        "kumaş-kalite": 59,
+        "renk-görünüm": 30,
+        "paketleme": 13,
+        "kargo-teslimat": 19,
+        "fiyat-değer": 10,
+        "satıcı iletişimi": 1
+      }
     }
-  }
+  ]
 }

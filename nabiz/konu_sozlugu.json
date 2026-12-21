@@ -1,32 +1,72 @@
 {
   "beden-kalıp": [
     "beden*", "kalıp*", "kalıb*", "dar", "dardı", "daracık", "çok bol", "bol kesim", "bol geldi",
-    "küçük geldi*", "küçük geliyor*", "büyük geldi*", "büyük geliyor*", "kısa geldi*", "uzun geldi*",
-    "oturmadı", "tam oldu*", "olmadı bana", "bana olmadı", "içine giremedim", "üstüme girmedi",
-    "kapanmadı", "sıkıyor", "sıkmıyor", "boyu", "ölçü*"
+    "küçük geldi*", "küçük geliyor*", "büyük geldi*", "büyük geliyor*", "kısa geldi*",
+    "uzun geldi*", "oturmadı", "tam oldu*", "olmadı bana", "bana olmadı", "içine giremedim",
+    "üstüme girmedi", "kapanmadı", "sıkıyor", "sıkmıyor", "boyu", "ölçü*", "küçücük*", "çok küçük",
+    "aşırı küçük", "küçük kal*", "küçük oldu*", "küçük al*", "küçük beden*", "büyük al*",
+    "aşırı büyük", "büyük oldu*", "kısa oldu*", "kısa kal*", "kısa dur*", "aşırı kısa",
+    "fazla kısa", "biraz kısa", "çok kısa ve", "çok kısa bir elbise", "kısacık*", "uzun oldu*",
+    "uzun kal*", "aşırı uzun", "bollaş*", "salaş*", "sığmadı*", "sığmıyor*", "üstüme olmadı*",
+    "üzerime olmadı*", "üzerime tam", "üstüme tam", "oturmuyor*", "oturuyor", "oturuşu*",
+    "geniş geldi*", "geniş oldu*", "çok geniş", "potluk*", "pot dur*", "pot yap*", "kesimi",
+    "kesim", "giyemedim", "dizde kal*", "bileğimde*", "vücuda otur*", "vücudu sar*", "toparlamı*",
+    "xs", "xxl", "darmış", "darlık", "dapdar", "aşırı bol", "fazla bol", "biraz bol", "bayağı bol",
+    "bol oldu*", "bol dur*", "bol bir", "bol olduğu*"
   ],
   "kumaş-kalite": [
-    "kumaş*", "kalite*", "pamuk*", "polyester*", "naylon*", "tüylen*", "dikiş*", "sökül*", "fermuar*",
-    "yumuşa*", "terlet*", "kaşındır*", "esnek*", "ince", "incecik", "kalın", "örgü*", "dokusu",
-    "yıkayınca çekti", "ipleri", "iç göstermiyor", "içini göstermiyor"
+    "kumaş*", "kalite*", "pamuk*", "polyester*", "naylon*", "tüylen*", "dikiş*", "sökül*",
+    "fermuar*", "yumuşa*", "terlet*", "kaşındır*", "esnek*", "ince", "incecik", "kalın", "örgü*",
+    "dokusu", "yıkayınca çekti", "ipleri", "iç göstermiyor", "içini göstermiyor", "dandik*",
+    "çok basit", "iç göster*", "içini göster*", "iç belli*", "içi belli*", "belli ediyor",
+    "şeffaf*", "transparan*", "penye*", "saten*", "tülbent*", "sentetik*", "koptu*", "kopuyor*",
+    "yıkamada", "yıkamadan sonra", "diz yap*", "dizlen*", "yünlen*", "tiftik*", "boncuklan*",
+    "esnedi*", "esniyor*", "defolu*", "dağıldı*", "delin*", "boya ver*", "buruş*", "kırışıyor",
+    "sağlam değil", "sağlam bir ürün", "bozuldu*", "terle*", "deforme*", "yırtıldı*", "dayanıksız*",
+    "dayanıklı*", "hemen çekti", "yıkamaya çekti", "çekme yap*", "malzemesi", "yırtıl*"
   ],
   "renk-görünüm": [
-    "renk*", "reng*", "soldu*", "solmadı*", "soluk*", "fotoğraf*", "görseldeki*", "desen*", "sarımsı",
-    "bej", "krem", "kırık beyaz", "bembeyaz", "parlak*", "şık*", "zarif", "duruşu", "göründüğü gibi"
+    "renk*", "reng*", "soldu*", "solmadı*", "soluk*", "fotoğraf*", "görseldeki*", "desen*",
+    "sarımsı", "bej", "kırık beyaz", "bembeyaz", "parlak*", "şık*", "zarif", "duruşu",
+    "göründüğü gibi", "görünüm*", "görüntü*", "görsel*", "resim*", "fotoda*", "fotodaki*",
+    "göründüğünden*", "göründüğü kadar", "göründü gibi", "göründüğüyle", "göründüğünle",
+    "güzel duru*", "güzel dur*", "kötü dur*", "hoş dur*", "güzel görün*", "kötü görün*", "duruş*",
+    "solmuş*", "soluyor*", "solgun*", "modeli", "tarzı", "estetik*"
   ],
   "paketleme": [
-    "paket*", "kutu*", "poşet*", "ambalaj*", "ezik*", "ezil*", "yırtık*", "yırtıl*", "kırık geldi*",
-    "kırık ulaştı*"
+    "paket*", "kutu*", "poşet*", "ambalaj*", "ezik*", "ezil*", "yırtık*", "kırık geldi*",
+    "kırık ulaştı*", "özenli*", "özensiz*", "hasarlı*", "hasarsız*", "dökülmüş*", "akmış*",
+    "patpat*", "balonlu*", "jelatin*", "kırılmış*", "kırıktı*", "patlamış*", "patlak*",
+    "kapağı açıl*", "kapağı açık*", "sızmış*", "sızdır*", "bozuk geldi*", "bozuk ulaş*",
+    "sağlam geldi*", "sağlam ulaş*", "sağlam bir şekilde", "zarar gör*", "koli*", "kırık gel*",
+    "kırık çık*", "kırık ulaş*", "kapağı kırık*", "paketi açılmış*"
   ],
   "kargo-teslimat": [
-    "kargo*", "teslimat*", "teslim edil*", "kurye*", "geç geldi*", "gecikti*", "gecikme*", "geç ulaş*",
-    "erken geldi*", "hızlı geldi*", "ertesi gün"
+    "kargo*", "teslimat*", "teslim edil*", "kurye*", "geç geldi*", "gecikti*", "gecikme*",
+    "geç ulaş*", "erken geldi*", "hızlı geldi*", "ertesi gün", "hızlı elime", "hızlı ulaş*",
+    "hızlı bir şekilde elime", "hızlı bir şekilde ulaş*", "hızlı bir şekilde geldi*",
+    "hızlı şekilde", "hızlı gönder*", "hızlıca elime", "hızlıca ulaş*", "hızlıca geldi*",
+    "hızlı bir gönder*", "elime hızlı*", "elime çok hızlı", "çabuk elime", "çabuk ulaş*",
+    "çabuk geldi*", "elime çabuk", "elime çok çabuk", "kısa sürede elime", "kısa sürede ulaş*",
+    "kısa sürede geldi*", "kısa sürede bana", "kısa zamanda", "günde geldi*", "günde elime",
+    "günde ulaş*", "gün sonra geldi*", "gün sonra elime", "gün içinde geldi*", "gün içinde elime",
+    "hafta sonra geldi*", "ay sonra geldi*", "geç elime", "geç de olsa", "geç olsa da",
+    "zamanında geldi*", "zamanında elime", "zamanında ulaş*", "hemen elime", "hemen ulaş*",
+    "hemen geldi*", "sorunsuz elime", "sorunsuz ulaş*", "sorunsuz bir şekilde elime", "gönderim*",
+    "gönderi", "ulaşım", "postac*", "tam zamanında"
   ],
   "fiyat-değer": [
-    "fiyat*", "ucuz*", "pahalı*", "indirim*", "kupon*", "parasının", "paramın", "değmez", "uyguna"
+    "fiyat*", "ucuz*", "pahalı*", "indirim*", "kupon*", "parasının", "paramın", "değmez", "uyguna",
+    "para", "paraya", "parama", "parasına", "paranız*", "paranıza", "paranın", "hesaplı*",
+    "kampanya*", "bedava*", "değmiyor", "değmeyen", "lira", "tl", "kazık*", "bütçe*"
   ],
   "satıcı iletişimi": [
     "satıcı*", "cevap ver*", "cevap yaz*", "cevap bile*", "ilgilenm*", "müşteri hizmet*",
-    "mağaza güven*", "yardımcı ol*"
+    "mağaza güven*", "yardımcı ol*", "firmaya*", "firmadan*", "bu firma", "mağazaya*",
+    "yanlış ürün*", "yanlış gönder*", "yanlış geldi*", "yanlış yolla*", "yanlış gelmiş*",
+    "eksik ürün*", "eksik geldi*", "eksik gönder*", "eksik çıktı*", "eksik yolla*", "muhatap*",
+    "iletişim*", "kimseye ulaşam*", "geri dönüş*", "farklı ürün gönder*", "başka ürün gönder*",
+    "başka ürün geldi*", "farklı bir ürün geldi*", "cevap al*", "cevap yok*", "ilgisiz*",
+    "mesaj at*", "mesajıma*", "mesajlarıma*"
   ]
 }

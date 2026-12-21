@@ -51,7 +51,7 @@ nabiz/
 │   ├── olc.py                Duygu, konu ve hız ölçümü (sonuc.json'ı yazar)
 │   ├── test.csv              Eğitimde kullanılmayan test kümesi (git'e girmez)
 │   ├── etiketle.py           Elle işaretlenecek 100 yorumluk Excel dosyasını hazırlar
-│   ├── konu_etiketleme.xlsx  Elle işaretlenen konular (git'e girmez)
+│   ├── konu_etiketleme*.xlsx Elle işaretlenen konular, her tur ayrı dosya (git'e girmez)
 │   └── sonuc.json            Ölçüm sonuçları
 ├── testler/
 │   ├── test_analiz.py        Konu bulma ve yorum bölme testi
@@ -139,4 +139,4 @@ Hepsiburada linkinden toplama, e-posta ve telefon bildirimi, otomatik pazartesi 
 
 ## Açık noktalar
 
-- **Konu hedefi tutmadı:** 21 Aralık 2026'da elle işaretlenmiş 100 yorumda makro F1 0,49 (hedef 0,70). İş planı 300 yorum diyor; sunumda "100 yorum" denir. Sözlük geliştirilirse örnekler eğitim bölümünden alınır ve sonuç yeni işaretlenmiş yorumlarla ölçülür; bu 100 yoruma göre ayar yapılmaz.
+- **Konu hedefi tutmadı:** 21 Aralık 2026'da elle işaretlenmiş 100 yorumda makro F1 0,49 (hedef 0,70). İş planı 300 yorum diyor; sunumda "100 yorum" denir. Sözlük aynı gün eğitim bölümündeki yorumlarla genişletildi; 2. tur (`konu_etiketleme_2.xlsx`) işaretlenince ölçülecek. İki sonuç da gösterilir, işaretli yorumlara göre ayar yapılmaz.

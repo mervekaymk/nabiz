@@ -141,6 +141,11 @@ def yorumlari_coz(metinler, ilerleme=None):
     return pd.DataFrame(satirlar)
 
 
+def sozluk_surumu():
+    """Kelime listesi değişince değişen kısa kod. Ölçüm sayfası sonucun hangi listeye ait olduğunu buradan anlar."""
+    return hashlib.sha1(SOZLUK_DOSYASI.read_text(encoding="utf-8").encode("utf-8")).hexdigest()[:8]
+
+
 def surum():
     """Model, sözlük ya da kural değişince değişen kısa kod; eski sonuçlar böylece yenilenir."""
     model = INCE_AYARLI_MODEL / "model.safetensors"

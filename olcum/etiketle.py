@@ -3,6 +3,8 @@
 Çalıştırma (proje klasöründe):  .venv\\Scripts\\python -m olcum.etiketle
 Yorumlar eğitimde kullanılmayan test.csv'den seçilir. Programın bulduğu konular dosyaya
 yazılmaz: işaretleyen kişi onları görürse etkilenir ve ölçüm olduğundan iyi çıkar.
+Kelime listesi geliştirilince komut yeniden çalıştırılır; daha önce kullanılmamış yorumlarla
+yeni bir dosya (2. tur) oluşur. Böylece liste, görmediği yorumlarla ölçülür.
 """
 
 from pathlib import Path
@@ -18,7 +20,6 @@ from nabiz import hesap, veri
 from nabiz.veri import kucuk_harf
 
 KLASOR = Path(__file__).resolve().parent
-ETIKET_DOSYASI = KLASOR / "konu_etiketleme.xlsx"
 HICBIRI = "hiçbiri"
 BASLIK_SATIRI = 3
 EN_UZUN = 300  # uzun yorumları işaretlemek zor
@@ -43,17 +44,32 @@ ACIKLAMALAR = {
 }
 
 
-def yorumlari_sec():
-    """Her gruptan istenen sayıda yorum seçer, maskeler ve karıştırır."""
+def etiket_dosyasi(tur):
+    return KLASOR / ("konu_etiketleme.xlsx" if tur == 1 else f"konu_etiketleme_{tur}.xlsx")
+
+
+def son_tur():
+    """Var olan son işaretleme dosyasının tur numarası; hiç yoksa 0."""
+    tur = 0
+    while etiket_dosyasi(tur + 1).exists():
+        tur += 1
+    return tur
+
+
+def yorumlari_sec(tur=1):
+    """Her gruptan istenen sayıda yorum seçer, maskeler ve karıştırır. Önceki turdaki yorumları almaz."""
+    kullanilan = {metin for onceki in range(1, tur)
+                  for metin in pd.read_excel(etiket_dosyasi(onceki), header=BASLIK_SATIRI - 1, dtype=str)["Yorum"]}
     test = pd.read_csv(KLASOR / "test.csv", usecols=["metin"]).astype(str).drop_duplicates()
     test = test[test["metin"].str.len() <= EN_UZUN]
+    test["metin"] = [veri.kisisel_veriyi_maskele(metin)[0] for metin in test["metin"]]
+    test = test[~test["metin"].isin(kullanilan)]
     kucuk = test["metin"].map(kucuk_harf)
     secilen = pd.Index([])
     for desen, adet in GRUPLAR:
         adaylar = test[kucuk.str.contains(desen)].drop(secilen, errors="ignore")
         secilen = secilen.append(adaylar.sample(adet, random_state=TOHUM).index)
-    metinler = test.loc[secilen, "metin"].sample(frac=1, random_state=TOHUM)
-    return [veri.kisisel_veriyi_maskele(metin)[0] for metin in metinler]
+    return test.loc[secilen, "metin"].sample(frac=1, random_state=TOHUM).tolist()
 
 
 def excel_yaz(metinler, dosya):
@@ -119,7 +135,7 @@ def excel_yaz(metinler, dosya):
     kitap.save(dosya)
 
 
-def etiketleri_oku(dosya=ETIKET_DOSYASI):
+def etiketleri_oku(dosya):
     """İşaretlenen yorumları (metin, konu kümesi) olarak döndürür; "hiçbiri" boş kümedir."""
     tablo = pd.read_excel(dosya, header=BASLIK_SATIRI - 1, dtype=str, keep_default_na=False)
     etiketler = []
@@ -134,8 +150,9 @@ def etiketleri_oku(dosya=ETIKET_DOSYASI):
 
 
 if __name__ == "__main__":
-    if ETIKET_DOSYASI.exists():  # işaretlenmiş emek silinmesin
-        print(f"{ETIKET_DOSYASI.name} zaten var; üzerine yazılmadı.")
+    tur = son_tur()
+    if tur and not etiketleri_oku(etiket_dosyasi(tur)):  # önce eldeki dosya işaretlensin
+        print(f"{etiket_dosyasi(tur).name} henüz işaretlenmemiş; yeni dosya oluşturulmadı.")
     else:
-        excel_yaz(yorumlari_sec(), ETIKET_DOSYASI)
-        print(f"Hazır: {ETIKET_DOSYASI}")
+        excel_yaz(yorumlari_sec(tur + 1), etiket_dosyasi(tur + 1))
+        print(f"Hazır: {etiket_dosyasi(tur + 1)}")
