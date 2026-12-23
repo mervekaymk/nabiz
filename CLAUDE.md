@@ -4,7 +4,7 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 
 - **Amaç:** BİL 4009 Girişimcilik Odaklı İş Planı dersi sunumu, 31 Aralık 2026. Yaklaşık 3 dakikalık canlı demo.
 - **Teslim:** Uygulama 24 Aralık 2026 akşamı bitmiş olmalı.
-- **Kaynaklar:** Adımların ayrıntısı `Nabız demo Claude Code geliştirme planı.pdf`, ürünün gerekçesi vize iş planında (`BIL4009_Vize_IsPlani_...pdf`, Bölüm 2 ve 3). İkisi de klasörde durur, git'e girmez. Sunum `Nabiz_Sunum_v2.pptx` da öyle; hocanın Hafta 5 şablonunu izler ve sonuçları `olcum/sonuc.json` ile aynıdır.
+- **Kaynaklar:** Adımların ayrıntısı `Nabız demo Claude Code geliştirme planı.pdf`, ürünün gerekçesi vize iş planında (`BIL4009_Vize_IsPlani_...pdf`, Bölüm 2 ve 3). İkisi de klasörde durur, git'e girmez. Sunum `Nabiz_Sunum_v4_kisa.pptx` da öyle (17 slayt + 6 ek slayt); hocanın Hafta 5 şablonunu izler ve sonuçları `olcum/sonuc.json` ile aynıdır.
 - **Değer önermesi:** "Pazaryeri satıcıları için, binlerce müşteri yorumunu her pazartesi tek sayfalık bir yapılacaklar listesine çeviriyoruz."
 - **Persona:** Elif, 34, İzmir; kadın giyim satıyor, 140 ürün, ayda 400–600 yeni yorum. Yorumları telefondan okuyor. Temsilîdir.
 
