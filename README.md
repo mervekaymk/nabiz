@@ -49,7 +49,7 @@ bırakıp Enter'a basın. Kapatmak için terminalde `Ctrl + C`.
 ## Demo verisi
 
 `data/demo_yorumlar.csv` temsilîdir: ürünler, yorumlar, adlar, telefonlar ve e-postalar
-uydurmadır. Sunumdan önce kenar çubuğundaki "Demo modu: verileri sıfırla" düğmesi her şeyi
+uydurmadır. Ana sayfadaki "Örnek mağazayı aç" (başka veri açıkken soldaki "Örnek mağazaya dön") her şeyi
 başlangıç hâline getirir. Aynı dosya her zaman şu komutla yeniden üretilir:
 
 ```powershell
@@ -74,7 +74,8 @@ yorumdaki telefon ve e-postalar `[TELEFON]` ve `[E-POSTA]` olur. Kontrol etmek i
 
 ## Trendyol linkinden toplama
 
-"Linkten topla" sekmesine ürün sayfasının adresi yapıştırılır. Teknik bir denemedir:
+"Ürün linki" sekmesine ürün sayfasının adresi yapıştırılır; toplanan yorumlar hemen analiz edilir
+ve yalnızca o ürün açılır. Teknik bir denemedir:
 yalnızca herkese açık yorum sayfasında hazır gelen fotoğraflı yorumlar okunur (ürün başına
 en fazla 30), robots.txt'e uyulur, istekler arasında en az 2 saniye beklenir, kullanıcı adı
 alınmaz. Toplanan gerçek yorumlar bu depoya yüklenmez.

@@ -26,7 +26,7 @@ Trendyol ve Hepsiburada satıcılarının Türkçe ürün yorumlarını duygu ve
 ```
 nabiz/
 ├── .streamlit/config.toml    Streamlit ayarları
-├── app.py                    Ana sayfa: veri yükleme, linkten toplama, "Analiz et"
+├── app.py                    Ana sayfa: ürün linki, örnek mağaza ya da dosya; tek düğmeyle açar ve analiz eder
 ├── sayfalar/                Adı bilerek "pages" değil: Streamlit o adla kendi menüsünü gösterir
 │   ├── 1_Pano.py             Uyarı şeridi, 4 kutu, ısı haritası, haftalık grafik, yorum listesi
 │   ├── 2_Urun_Detayi.py      Konu dağılımı, kaynak yorumlar, "Sınıflandırma yanlış"
@@ -85,7 +85,7 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **Karışık yorumlar:** Yorum cümle sonlarından ve "ama / fakat / ancak / lakin" bağlaçlarından bölünür; bir konu yalnızca kendi parçası olumsuzsa `olumsuz_konular` sütununa girer. Yorumun geneli olumluysa hiçbir konu şikâyet sayılmaz (demo verisinde yanlış olumsuz konuyu 142'den 79'a indirdi). Olumsuz oran bu sütundan hesaplanır.
 
-**Analiz önbelleği:** `analiz.csv` içindeki `surum`, model, eğitim zamanı, sözlük ve `KURAL` sayısından üretilir; biri değişince yorumlar yeniden analiz edilir. `USE_HUB_KERNELS=NO` kalmalı: transformers aksi hâlde internetten kod indirir.
+**Analiz önbelleği:** `analiz.csv` içindeki `surum`, model, eğitim zamanı, sözlük ve `KURAL` sayısından üretilir; biri değişince yorumlar yeniden analiz edilir. Başka veri açılınca eski sonuçlar dosyada kalır; örnek mağazaya dönmek yeniden analiz istemez. `USE_HUB_KERNELS=NO` kalmalı: transformers aksi hâlde internetten kod indirir.
 
 **Konu (7):** beden-kalıp, kumaş-kalite, renk-görünüm, paketleme, kargo-teslimat, fiyat-değer, satıcı iletişimi. Sözlükle bulunur; bir yorum birden fazla konuya girebilir, hiçbirine girmezse "diğer". Eşleşen kelime saklanır. Küçük harfe çevirmeden önce `İ→i`, `I→ı` dönüşümü yapılır; düz `lower()` Türkçede yanlış sonuç verir.
 
@@ -105,7 +105,7 @@ Sayfalar yalnızca gösterir; hesap `nabiz/` paketinde yapılır.
 
 **"Bugün":** Bilgisayarın tarihi değil, verideki en son yorum tarihidir. Böylece "son 7 gün" hesabı sunum günü de aynı sonucu verir.
 
-**Trendyol toplama:** Yalnızca `/yorumlar` sayfasının içindeki hazır JSON okunur: ürün başına en fazla 30 fotoğraflı yorum. robots.txt'e uyulur; `apigw.trendyol.com` (kalan yorumlar) ve mağaza ürün listesi (`?sst=`) otomatik erişime kapalı olduğu için kullanılmaz. Mağaza linki yerine birden fazla ürün linki yapıştırılır (en fazla 20). İstekler arası en az 2 saniye; kullanıcı adı okunmaz; varsayılan olarak yalnızca linkteki satıcının yorumları alınır. Site engellerse engeli aşmaya çalışma: Türkçe mesaj göster, "Son toplanan veriyi kullan" düğmesi önbelleği (`data/toplanan/`) açar. İş planındaki gerçek ürün yalnızca satıcının kendi ürünlerini toplar; demodaki kullanım teknik denemedir.
+**Trendyol toplama:** Yalnızca `/yorumlar` sayfasının içindeki hazır JSON okunur: ürün başına en fazla 30 fotoğraflı yorum. robots.txt'e uyulur; `apigw.trendyol.com` (kalan yorumlar) ve mağaza ürün listesi (`?sst=`) otomatik erişime kapalı olduğu için kullanılmaz. Mağaza linki yerine birden fazla ürün linki yapıştırılır (en fazla 20). İstekler arası en az 2 saniye; kullanıcı adı okunmaz; varsayılan olarak yalnızca linkteki satıcının yorumları alınır. Site engellerse engeli aşmaya çalışma: Türkçe mesaj göster, aynı ürün daha önce toplandıysa "Bu ürünün daha önce toplanan yorumlarını aç" düğmesi önbelleği (`data/toplanan/`) açar. Yalnızca linkteki ürünler açılır, eski toplamalar karışmaz. İş planındaki gerçek ürün yalnızca satıcının kendi ürünlerini toplar; demodaki kullanım teknik denemedir.
 
 **Dil modeli API'si:** İsteğe bağlı. `ANTHROPIC_API_KEY` yoksa şablon kullanılır ve uygulama eksiksiz çalışır. API'ye yalnızca maskelenmiş yorum ve hesaplanmış sayı gider.
 

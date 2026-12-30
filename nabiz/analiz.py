@@ -167,10 +167,12 @@ def analizi_oku():
 
 
 def analiz_et(yorumlar, ilerleme=None):
-    """Yeni yorumları analiz edip kaydeder. (bütün sonuçlar, yeni analiz edilen sayısı) döndürür."""
+    """Yeni yorumları analiz edip kaydeder. (bu yorumların sonuçları, yeni analiz edilen sayısı) döndürür.
+
+    Eski sonuçlar dosyada kalır; örnek mağazaya geri dönünce yeniden beklemek gerekmez.
+    """
     kayitli = analizi_oku()
     if kayitli is not None:
-        kayitli = kayitli[kayitli["yorum_id"].isin(yorumlar["yorum_id"])]
         yeni = yorumlar[~yorumlar["yorum_id"].isin(kayitli["yorum_id"])]
     else:
         yeni = yorumlar
@@ -181,4 +183,5 @@ def analiz_et(yorumlar, ilerleme=None):
         sonuc["surum"] = surum()
         kayitli = sonuc if kayitli is None else pd.concat([kayitli, sonuc])
         kayitli.to_csv(ANALIZ_DOSYASI, index=False, encoding="utf-8-sig")
-    return kayitli.reset_index(drop=True), len(yeni)
+    bu_yorumlar = kayitli[kayitli["yorum_id"].isin(yorumlar["yorum_id"])]
+    return bu_yorumlar.reset_index(drop=True), len(yeni)

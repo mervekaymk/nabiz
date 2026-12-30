@@ -91,9 +91,10 @@ def etki_bolumu(tablo):
 # ---------- Sayfa ----------
 
 st.title("Haftalık Özet")
+st.write("Bu hafta neyi düzeltmeliyim?")
 tablo = hesap.verileri_birlestir()
 if tablo is None:
-    st.info("Henüz analiz edilmiş yorum yok. Ana sayfada veriyi yükleyip \"Analiz et\" düğmesine basın.")
+    st.info("Henüz analiz edilmiş yorum yok. Ana sayfadan bir ürün linki, örnek mağaza ya da dosya açın.")
     st.stop()
 
 bugun = hesap.bugun(tablo)

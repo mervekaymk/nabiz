@@ -6,7 +6,7 @@ import json
 import plotly.graph_objects as go
 import streamlit as st
 
-from nabiz import geri_bildirim, hesap
+from nabiz import geri_bildirim, hesap, veri
 
 KIRMIZI, MAVI, YAZI = "#d64a49", "#2370cd", "#191919"
 DONEMLER = {"Son 7 gün": 7, "Son 30 gün": 30, "Tüm dönem": None}
@@ -74,7 +74,7 @@ def yorum_goster(yorum, konu):
     sol.html(f"<div style='font-size:1rem'>{vurgula(yorum.yorum_metni, kelimeler)}</div>")
     bilgi = f"{hesap.tarih_yaz(yorum.tarih)} · {yorum.pazaryeri} · {yorum.puan} yıldız · {yorum.duygu}"
     sol.caption(bilgi + (" · **düzeltildi**" if yorum.duzeltildi else ""))
-    if sag.button("Sınıflandırma yanlış", key=f"yanlis-{konu}-{yorum.yorum_id}"):
+    if sag.button("Sınıflandırma yanlış", key=f"yanlis-{konu}-{yorum.yorum_id}", type="tertiary"):
         duzeltme_penceresi(yorum)
     if yorum.duzeltildi and sag.button("Düzeltmeyi geri al", key=f"geri-{konu}-{yorum.yorum_id}", type="tertiary"):
         geri_bildirim.geri_al(yorum.yorum_id)
@@ -102,9 +102,10 @@ def konu_bolumu(tablo, konu, olumsuz, gecen):
 # ---------- Sayfa ----------
 
 st.title("Ürün Detayı")
+st.write("Müşteriler bu ürünün nesinden şikâyetçi?")
 tablo = hesap.verileri_birlestir()
 if tablo is None:
-    st.info("Henüz analiz edilmiş yorum yok. Ana sayfada veriyi yükleyip \"Analiz et\" düğmesine basın.")
+    st.info("Henüz analiz edilmiş yorum yok. Ana sayfadan bir ürün linki, örnek mağaza ya da dosya açın.")
     st.stop()
 
 sol, sag = st.columns([2, 1])
@@ -116,7 +117,7 @@ if istenen in urunler:
 elif st.session_state.get("detay_urun") not in urunler:
     st.session_state["detay_urun"] = urunler[0]
 urun = sol.selectbox("Ürün", urunler, key="detay_urun")
-gun = DONEMLER[sag.selectbox("Dönem", list(DONEMLER), index=1)]
+gun = DONEMLER[sag.selectbox("Dönem", list(DONEMLER), index=1 if veri.demo_mu(tablo) else 2)]
 
 # "Son 7 gün" bütün mağazanın son yorum tarihine göre sayılır; panoyla aynı dönem olsun diye
 secilen = tablo if gun is None else hesap.son_gunler(tablo, gun)

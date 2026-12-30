@@ -5,7 +5,7 @@ from datetime import timedelta
 import plotly.graph_objects as go
 import streamlit as st
 
-from nabiz import hesap, uyari
+from nabiz import hesap, uyari, veri
 
 LACIVERT = "#1f3a6e"
 YAZI, SOLUK_YAZI, IZGARA = "#191919", "#666666", "#e6e9ef"
@@ -117,9 +117,10 @@ def yorum_listesi(tablo):
 # ---------- Sayfa ----------
 
 st.title("Mağaza Panosu")
+st.write("Hangi ürün acil ilgi istiyor?")
 tablo = hesap.verileri_birlestir()
 if tablo is None:
-    st.info("Henüz analiz edilmiş yorum yok. Ana sayfada veriyi yükleyip \"Analiz et\" düğmesine basın.")
+    st.info("Henüz analiz edilmiş yorum yok. Ana sayfadan bir ürün linki, örnek mağaza ya da dosya açın.")
     st.stop()
 
 bugun, ilk_gun = hesap.bugun(tablo), tablo["tarih"].min()
@@ -127,11 +128,13 @@ uyarilar = uyari.uyarilari_bul(tablo, bugun)
 uyari_seridi(uyarilar)
 
 # Filtreler: aşağıdaki kutuları, ısı haritasını ve listeyi birlikte etkiler
-f1, f2, f3 = st.columns([1, 1, 2])
+f1, f2, f3 = st.expander("Filtrele: pazaryeri, kategori, tarih").columns([1, 1, 2])
 pazaryeri = f1.multiselect("Pazaryeri", sorted(tablo["pazaryeri"].unique()), placeholder="Tümü")
 kategori = f2.multiselect("Kategori", sorted(tablo["kategori"].unique()), placeholder="Tümü")
 if ilk_gun < bugun:
-    varsayilan = (max(ilk_gun, bugun - timedelta(days=29)), bugun)  # son 30 gün
+    # Örnek mağazada son 30 gün. Linkten gelen yorumlar aylara yayıldığı için orada hepsi açılır;
+    # yoksa son günlerde yorum almayan ürün panoda hiç görünmez.
+    varsayilan = (max(ilk_gun, bugun - timedelta(days=29)) if veri.demo_mu(tablo) else ilk_gun, bugun)
     baslangic, bitis = f3.slider("Tarih aralığı", ilk_gun, bugun, varsayilan, format="DD.MM.YYYY")
 else:
     baslangic = bitis = bugun
@@ -163,5 +166,5 @@ urun = st.selectbox("Ürün", sorted(tablo["urun_adi"].unique()))
 haftalik_grafik(tablo[tablo["urun_adi"] == urun])
 st.caption("Bu grafik, tarih filtresinden bağımsız olarak bütün haftaları gösterir.")
 
-st.subheader("Yorumlar")
-yorum_listesi(secilen)
+with st.expander("Bütün yorumları listele"):
+    yorum_listesi(secilen)
